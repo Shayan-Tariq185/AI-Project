@@ -107,19 +107,15 @@ The cache behavior is:
 
 ## Five-race pilot scope
 
-`collect_pilot.py` is intentionally limited to:
+`collect_m2_history.py` collects the Bahrain, Saudi Arabia, Australia, Japan,
+China, Miami, Emilia-Romagna, Monaco, Canada and Spain scope. The live run
+currently collected complete OpenF1 podium evidence for eight races; Miami and
+Emilia-Romagna remain unavailable and are not silently filled.
 
-- 2024 Bahrain
-- 2024 Saudi Arabia
-- 2024 Australia
-- 2024 Japan
-- 2024 China
-
-It does not expand to every race or season automatically.
-
-The five-race collection logic processes the same session types and meeting keys
-for every race. It selects a normal Grand Prix race and normal qualifying session
+The collection logic selects normal Grand Prix race and qualifying sessions
 from the same meeting. Sprint qualifying and sprint race sessions are excluded.
+It also requests practice and race `/stints`, practice `/weather`, and caches
+Jolpica results and qualifying by season/round.
 
 Bahrain uses:
 
@@ -236,7 +232,7 @@ modelling/data/<race>/quality_report.json
 modelling/data/<race>/raw/
 ```
 
-After the five-race pilot:
+After the collected 8-race pilot and successful lap build:
 
 ```text
 modelling/data/pilot_2024/post_qualifying_features.csv
@@ -427,7 +423,7 @@ Move to the modelling directory:
 cd "C:\Users\mahru\Downloads\FAST SE\SEMESTER 5\AI\project\AI-Project\modelling"
 ```
 
-Replay the five-race pilot without network access:
+Replay the collected pilot scope without network access:
 
 ```powershell
 py collect_pilot.py --offline
@@ -548,6 +544,9 @@ From the `modelling` directory:
 
 ```powershell
 py build_m2_deliverables.py
+py build_training_table.py
+py build_lap_table.py --max-weather-age-seconds 300
+py verify_m2.py
 ```
 
 This command generates:
@@ -562,5 +561,6 @@ This command generates:
 - `data/M2_REPORT_SECTION.md`
 - `data/upcoming/README.md`
 
-It does not create a lap table when `/stints` cache files are absent.
-It does not mark any race M2 approved.
+It creates real lap rows only when exact stint, weather, lap and session evidence
+is available. It does not invent compounds or tyre ages. It does not mark any
+race M2 approved.

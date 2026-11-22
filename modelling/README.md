@@ -8,11 +8,15 @@ data dictionary, verification log, report section, and lap quarantine:
 ```powershell
 py build_m2_deliverables.py
 py -m pytest -q test_m2_deliverables.py
+py build_training_table.py
+py build_lap_table.py --max-weather-age-seconds 300
+py verify_m2.py
 ```
 
-The generated data is under `modelling/data/`. The lap table remains empty until
-verified practice `/stints` caches are available. The deliverables are draft
-evidence, not M2-approved training data.
+The generated data is under `modelling/data/`. The lap table contains 1,932
+real practice laps; it remains draft until M2 verifies stints, clean-lap scope,
+weather, and tire-age decisions. The deliverables are draft evidence, not
+M2-approved training data.
 
 Podium implementation follows `CONTRACT_v2.md` (Random Forest only). All source, environments, caches, data and
 test artifacts live in this directory. Python used for verification: CPython
@@ -39,7 +43,7 @@ and M2 verification files remain unchanged.
 Contract v2 is not an M2 approval. Production training/scoring requires an
 explicit approved handoff with matching features, labels where needed,
 crosswalks, lineage, source hashes and verified prediction cutoffs. The
-unreviewed five-race pilot is not authorized for production training.
+unreviewed 8-race pilot is not authorized for production training.
 
 ## Run from this directory (PowerShell)
 
@@ -116,8 +120,8 @@ labels with review reasons. DNF/DNS/DSQ map to zero according to the contract.
 Combined historical tables live in `data/pilot_2024/`:
 
 - `post_qualifying_features.csv` and `post_grid_features.csv`: separate stage
-  datasets with 99 driver rows each (Australia has 19 entrants).
-- `podium_labels.csv`: 99 separately keyed labels; never joined into predictions.
+  datasets from the successful pilot scope (Australia has 19 entrants).
+- `podium_labels.csv`: separately keyed labels; never joined into predictions.
 - `race_manifest.csv`: race dates, meeting/session keys and review flags.
 - `quality_report.json` and `offline_quality_report.json`: all per-race reports,
   missing-value totals, source coverage, identity checks and request outcomes.

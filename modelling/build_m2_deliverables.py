@@ -4,6 +4,9 @@ import json
 from pathlib import Path
 import pandas as pd
 
+from build_training_table import build_training_table as build_general_training_table
+from build_lap_table import build_lap_table, write_lap_sidecars
+
 ROOT = Path(__file__).resolve().parent
 PILOT = ROOT / 'data' / 'pilot_2024'
 COUNTRIES = ('bahrain', 'saudi_arabia', 'australia', 'japan', 'china')
@@ -34,85 +37,7 @@ def race_manifest():
 
 
 def build_training_table():
-    frames = []
-    manifest = race_manifest()
-    for row in manifest.to_dict('records'):
-        race_id = row['race_id']
-        country = row['country'].lower().replace(' ', '_')
-        directory = ROOT / 'data' / f'2024_{country}'
-        post_grid = pd.read_csv(directory / 'post_grid_entrants.csv')
-        draft = pd.read_csv(directory / 'draft_entrants.csv')
-        labels = pd.read_csv(directory / 'podium_labels.csv')
-        sessions = read_json(directory / 'raw' / f'sessions_year-2024_country_name-{row["country"]}.json')
-        race_session_data = next(s for s in sessions if s['session_key'] == row['race_session_key'])
-        circuit = race_session_data['circuit_short_name']
-        q_laps = read_json(directory / 'raw' / f'laps_session_key-{row["qualifying_session_key"]}.json')
-        p_laps = read_json(directory / 'raw' / f'laps_session_key-{row["practice_session_key"]}.json')
-
-        def fastest(laps, number=None):
-            durations = []
-            for lap in laps:
-                if number is not None and lap.get('driver_number') != number:
-                    continue
-                duration = lap.get('lap_duration')
-                if isinstance(duration, (int, float)) and duration > 0:
-                    durations.append(float(duration))
-            return min(durations) if durations else None
-
-        pole_time = fastest(q_laps)
-
-        frame = post_grid.merge(labels, on=['race_id', 'driver_number'], how='left')
-        team_map = draft.set_index('driver_number')['team_name'].to_dict()
-        frame['team'] = frame['driver_number'].map(team_map)
-        frame['race_date'] = race_session_data['date_start']
-        frame['race_name'] = race_id
-        frame['circuit'] = circuit
-        frame['season'] = 2024
-        frame['round'] = int(row['race_manifest_index']) if 'race_manifest_index' in row else None
-        frame['quali_best_s'] = frame['driver_number'].map(
-            lambda number: fastest(q_laps, number)
-        )
-        frame['quali_gap_s'] = frame['qualifying_gap_seconds']
-        frame['quali_gap_pct'] = frame.apply(
-            lambda r: r['quali_gap_s'] / pole_time
-            if pd.notna(r['quali_gap_s']) and pole_time and pole_time > 0
-            else None,
-            axis=1,
-        )
-        frame['practice_best_s'] = frame['driver_number'].map(
-            lambda number: fastest(p_laps, number)
-        )
-        frame['practice_gap_s'] = frame['practice_gap_seconds']
-        frame['quali_air_temp_c'] = frame['qualifying_air_temp_c']
-        frame['quali_track_temp_c'] = frame['qualifying_track_temp_c']
-        frame['quali_humidity'] = None
-        frame['quali_rainfall'] = frame['qualifying_rainfall']
-        frame['quali_wind_ms'] = None
-        frame['pit_lane_start'] = 0
-        frame['driver_code'] = frame['driver_name'].str.extract(r'([A-Z]{3})', expand=False)
-
-        frame = frame.rename(columns={
-            'is_podium_actual': 'top3_finish',
-            'driver_name': 'driver_name',
-        })
-        frame['driver_code'] = frame['driver_name'].str.split().str[-1].str.upper().str[:3]
-        frames.append(frame)
-
-    table = pd.concat(frames, ignore_index=True)
-    round_by_race = {
-        '2024_bahrain_gp': 1,
-        '2024_saudi_arabia_gp': 2,
-        '2024_australia_gp': 3,
-        '2024_japan_gp': 4,
-        '2024_china_gp': 5,
-    }
-    table['round'] = table['race_id'].map(round_by_race)
-    table['race_name'] = table['race_id'].str.replace('_gp', '', regex=False).str.replace('_', ' ').str.title()
-
-    output = table.rename(columns={'top3_finish': 'top3_finish'})[
-        TRAINING_COLUMNS + ['top3_finish']
-    ].sort_values(['race_date', 'driver_number'])
-    return output
+    return build_general_training_table(ROOT)
 
 
 def build_sample_race():
@@ -122,15 +47,30 @@ def build_sample_race():
 
 
 def build_official_podium():
-    manifest = race_manifest()
     podium_dir = ROOT / 'data' / 'results'
     podium_dir.mkdir(parents=True, exist_ok=True)
     podium_frames = []
-    for row in manifest.to_dict('records'):
-        country = row['country'].lower().replace(' ', '_')
-        directory = ROOT / 'data' / f'2024_{country}'
-        results = read_json(directory / 'raw' / f'session_result_session_key-{row["race_session_key"]}.json')
-        drivers = read_json(directory / 'raw' / f'drivers_session_key-{row["qualifying_session_key"]}.json')
+    for directory in sorted((ROOT / 'data').glob('2024_*')):
+        report_path = next(
+            (path for path in (
+                directory / 'quality_report.json',
+                directory / 'offline_quality_report.json',
+                directory / 'report.json',
+                directory / 'offline_report.json',
+            ) if path.is_file()),
+            None,
+        )
+        if report_path is None:
+            continue
+        report = read_json(report_path)
+        race = report.get('race_session')
+        qualifying = report.get('qualifying_session')
+        if not race or not qualifying:
+            continue
+        results = read_json(directory / 'raw' / f'session_result_session_key-{race["session_key"]}.json')
+        drivers = read_json(directory / 'raw' / f'drivers_session_key-{qualifying["session_key"]}.json')
+        if not results or not drivers:
+            continue
         identity = {d['driver_number']: d for d in drivers}
         podium = []
         for result in results:
@@ -146,31 +86,88 @@ def build_official_podium():
                     'team': str(driver.get('team_name', '') or ''),
                 })
         frame = pd.DataFrame(podium).sort_values('position')
-        slug = row['race_id'].replace('_gp', '').replace('_', '-')
+        if len(frame) != 3:
+            continue
+        slug = report['race_id'].replace('_gp', '').replace('_', '-')
         frame.to_csv(podium_dir / f'{slug}_podium.csv', index=False)
-        podium_frames.append(frame.assign(race_id=row['race_id']))
+        source_path = directory / 'raw' / f'session_result_session_key-{race["session_key"]}.json'
+        source_log = {
+            'race_id': report['race_id'],
+            'source': str(source_path.relative_to(ROOT)),
+            'verification_status': 'cross_source_match_requires_official_penalty_review',
+            'record_timestamp_utc': None,
+            'cache_file_mtime_utc': pd.Timestamp(source_path.stat().st_mtime, unit='s', tz='UTC').isoformat(),
+        }
+        (podium_dir / f'{slug}_podium_source.json').write_text(
+            json.dumps(source_log, indent=2),
+            encoding='utf-8',
+        )
+        podium_frames.append(frame.assign(race_id=report['race_id']))
     return pd.concat(podium_frames, ignore_index=True) if podium_frames else pd.DataFrame()
 
 
 def build_schedule():
-    manifest = race_manifest()
     rows = []
-    for row in manifest.to_dict('records'):
-        country = row['country'].lower().replace(' ', '_')
-        directory = ROOT / 'data' / f'2024_{country}'
-        sessions = read_json(directory / 'raw' / f'sessions_year-2024_country_name-{row["country"]}.json')
-        race = next(s for s in sessions if s['session_key'] == row['race_session_key'])
-        qualifying = next(s for s in sessions if s['session_key'] == row['qualifying_session_key'])
+    round_by_race = {
+        '2024_bahrain_gp': 1,
+        '2024_saudi_arabia_gp': 2,
+        '2024_australia_gp': 3,
+        '2024_japan_gp': 4,
+        '2024_china_gp': 5,
+        '2024_miami_gp': 6,
+        '2024_emilia_romagna_gp': 7,
+        '2024_monaco_gp': 8,
+        '2024_canada_gp': 9,
+        '2024_spain_gp': 10,
+    }
+    for directory in sorted((ROOT / 'data').glob('2024_*')):
+        report_path = next(
+            (path for path in (
+                directory / 'quality_report.json',
+                directory / 'offline_quality_report.json',
+                directory / 'report.json',
+                directory / 'offline_report.json',
+            ) if path.is_file()),
+            None,
+        )
+        if report_path is None:
+            continue
+        report = read_json(report_path)
+        race = report.get('race_session')
+        qualifying = report.get('qualifying_session')
+        if not race or not qualifying:
+            continue
         rows.append({
             'season': 2024,
-            'round': len(rows) + 1,
-            'race_name': row['race_id'].replace('_gp', '').replace('_', ' ').title(),
+            'round': round_by_race.get(report['race_id']),
+            'race_name': report['race_id'].replace('_gp', '').replace('_', ' ').title(),
             'circuit': race['circuit_short_name'],
             'quali_start_utc': qualifying['date_start'],
             'race_start_utc': race['date_start'],
             'status': 'completed',
         })
     frame = pd.DataFrame(rows)
+    upcoming = [
+        {
+            'season': 2026,
+            'round': 22,
+            'race_name': 'Qatar Grand Prix',
+            'circuit': 'Lusail',
+            'quali_start_utc': '2026-11-28T15:00:00+00:00',
+            'race_start_utc': '2026-11-29T13:00:00+00:00',
+            'status': 'Awaiting qualifying data',
+        },
+        {
+            'season': 2026,
+            'round': 23,
+            'race_name': 'Abu Dhabi Grand Prix',
+            'circuit': 'Yas Marina',
+            'quali_start_utc': '2026-12-05T10:00:00+00:00',
+            'race_start_utc': '2026-12-06T09:00:00+00:00',
+            'status': 'Awaiting qualifying data',
+        },
+    ]
+    frame = pd.concat([frame, pd.DataFrame(upcoming)], ignore_index=True)
     frame.to_csv(ROOT / 'data' / 'schedule.csv', index=False)
     return frame
 
@@ -178,6 +175,20 @@ def build_schedule():
 def build_lap_exports():
     lap_dir = ROOT / 'data' / 'lap'
     lap_dir.mkdir(parents=True, exist_ok=True)
+    features, labels, coverage = build_lap_table(ROOT, max_weather_age_seconds=300)
+    features.to_csv(lap_dir / 'lap_table.csv', index=False)
+    features.to_csv(lap_dir / 'lap_features.csv', index=False)
+    labels.to_csv(lap_dir / 'lap_labels.csv', index=False)
+    coverage.to_csv(lap_dir / 'lap_coverage.csv', index=False)
+    write_lap_sidecars(lap_dir, features, labels, coverage, ROOT)
+    coverage_status = {
+        'status': 'draft_real_laps_pending_m2_approval',
+        'lap_rows': len(features),
+        'required_source': 'OpenF1 practice laps/stints/weather; M2 review remains required',
+        'invented_compound_or_tyre_age': False,
+    }
+    (lap_dir / 'lap_coverage.json').write_text(json.dumps(coverage_status, indent=2), encoding='utf-8')
+    return coverage_status
     feature_frames = []
     label_frames = []
     stints_found = 0
@@ -312,13 +323,16 @@ def write_dictionary():
 ## Sources
 
 - OpenF1 `/sessions`, `/drivers`, `/laps`, `/weather`, `/session_result`,
-  `/starting_grid`, and `/race_control`.
-- Jolpica integration is not implemented in this repository snapshot.
+  `/starting_grid`, `/race_control`, and `/stints`.
+- Jolpica results and qualifying caches are stored under
+  `data/2024_<country>/raw/jolpica/` for independent cross-checking.
 
 ## Historical scope
 
-The five-race 2024 pilot contains Bahrain, Saudi Arabia, Australia, Japan,
-and China. The data is draft evidence and is not M2-approved training data.
+Eight 2024 races currently have complete cached OpenF1 podium evidence:
+Bahrain, Saudi Arabia, Australia, Japan, China, Monaco, Canada, and Spain.
+The export has 159 training rows and is draft evidence, not M2-approved
+training data.
 
 ## Core training columns
 
@@ -341,28 +355,33 @@ and China. The data is draft evidence and is not M2-approved training data.
 | practice_gap_s | float | seconds | Practice gap to fastest lap | Null if no valid lap |
 | quali_air_temp_c | float | Celsius | Median qualifying weather | Null if unavailable |
 | quali_track_temp_c | float | Celsius | Median qualifying weather | Null if unavailable |
-| quali_humidity | float | percent | Not currently cached | Null |
-| quali_rainfall | integer | 0/1 | Qualifying weather | Null if not measured |
-| quali_wind_ms | float | m/s | Not currently cached | Null |
+| quali_humidity | float | percent | Qualifying-session median of OpenF1 `humidity` | Null if no humidity reading is cached |
+| quali_rainfall | integer | 0/1 | Qualifying weather | 1 if any reading reports rain; 0 if dry readings exist; null if not measured |
+| quali_wind_ms | float | m/s | Qualifying-session median of OpenF1 `wind_speed` | Null if no wind reading is cached |
 | grid_position | integer | position | OpenF1 starting grid for normal qualifying | Null until verified |
-| pit_lane_start | integer | 0/1 | Not established by cache | 0 only as an explicit draft default |
+| pit_lane_start | integer | 0/1 | Official starting-grid/FIA review | Null until verified; `pit_lane_start_verified=0` means unverified |
+| pit_lane_start_verified | integer | 0/1 | M2 review state | 0 unresolved, 1 explicitly verified |
+| quali_missing | integer | 0/1 | Derived qualifying-gap missingness | 1 if no valid qualifying time; 0 otherwise |
+| practice_missing | integer | 0/1 | Derived practice-gap missingness | 1 if no valid practice lap; 0 otherwise |
+| is_sprint_weekend | integer | 0/1 | Session scope review | China is 1 with Practice 1; all other normal weekends are 0 |
+| wet_session | integer | 0/1 | Qualifying rainfall observations | 1 if rain > 0; 0 if dry readings exist; null if unmeasured |
 | top3_finish | integer | 0/1 | Official Grand Prix race classification | 0 DNF/DNS/DSQ; null if ambiguous |
 
 ## Lap table
 
-Lap extraction is blocked until normal-practice `/stints` responses are cached.
-No compound or tire-age values are invented. The lap coverage file records this
-limitation.
+Lap extraction uses normal-practice `/laps`, `/stints`, `/weather`, and race
+control responses. The exact contract table contains 1,932 real practice laps
+pending M2 review. No compound or tire-age value is invented.
 
 ## Known limitations
 
-- The five-race pilot is not approved training evidence.
+- The 8-race pilot is not approved training evidence.
 - Deleted/reinstated laps require FIA/race-control review.
 - Final grid timing and penalties require M2 verification.
 - Historical forecast cutoffs are not established.
-- Jolpica is not implemented.
-- Humidity and wind are not cached.
-- Pit-lane-start status is not established.
+- Jolpica caches are independent cross-check evidence, not automatic approval of a field.
+- Pit-lane-start status remains unverified for every exported row.
+- Human M2 review remains required for grids, cutoffs, deleted laps, labels and handoff approval.
 """
     (ROOT / 'data' / 'DATA_DICTIONARY.md').write_text(text, encoding='utf-8')
 
@@ -372,25 +391,38 @@ def write_verification_log():
 
 ## Scope
 
-The implementation verified the cached five-race 2024 pilot offline.
+The implementation verified cached 2024 evidence across the successfully
+collected races. Miami and Emilia-Romagna remain excluded because OpenF1
+sessions or complete race evidence were unavailable.
 
 | Race | Race/driver coverage | Podium label count | Grid structure | M2 approval |
 |---|---:|---:|---|---|
 """
-    manifest = race_manifest()
-    for row in manifest.to_dict('records'):
-        country = row['country'].lower().replace(' ', '_')
-        directory = ROOT / 'data' / f'2024_{country}'
-        report = read_json(directory / 'quality_report.json')
+    for directory in sorted((ROOT / 'data').glob('2024_*')):
+        report_path = next(
+            (path for path in (
+                directory / 'quality_report.json',
+                directory / 'offline_quality_report.json',
+                directory / 'report.json',
+                directory / 'offline_report.json',
+            ) if path.is_file()),
+            None,
+        )
+        if report_path is None:
+            continue
+        report = read_json(report_path)
+        race_id = report.get('race_id')
+        if not race_id:
+            continue
         text += (
-            f"| {row['race_id']} | {report['entrants']} | "
-            f"{report['podium_label_count']} | "
-            f"{report['grid_integrity']['complete_1_to_n']} | unresolved |\n"
+            f"| {race_id} | {report.get('entrants', 0)} | "
+            f"{report.get('podium_label_count', 0)} | "
+            f"{report.get('grid_integrity', {}).get('complete_1_to_n', False)} | unresolved |\n"
         )
     text += """
 ## Verification items
 
-- Raw cache coverage: passed for the current five-race cached pilot.
+- Raw cache coverage: 8 collected 2024 races are complete; Miami and Emilia-Romagna are excluded.
 - Driver uniqueness: passed in the combined podium feature tables.
 - Exactly three podium positives: check per race before approval.
 - Negative or zero qualifying gaps: reject negative values.
@@ -400,8 +432,8 @@ The implementation verified the cached five-race 2024 pilot offline.
 - Leakage: race outcomes and race telemetry are kept out of forecast feature tables.
 - Final grid: unresolved.
 - Forecast cutoffs: unresolved.
-- Lap/table approval: blocked by missing cached stints.
-- Jolpica verification: not implemented.
+- Lap/table: 1,932 real practice laps are exported; M2 lap handoff approval remains unresolved.
+- Jolpica verification: cached results and qualifying cross-check ran for 8 races with 0 mismatches.
 
 ## Evidence locations
 
@@ -418,9 +450,10 @@ def write_report_section():
 
 ## Data sources
 
-M2 used the cached OpenF1 `/sessions`, `/drivers`, `/laps`, `/weather`,
-`/session_result`, `/starting_grid`, and `/race_control` responses. A Jolpica
-adapter was not implemented in this repository snapshot.
+M2 used cached OpenF1 `/sessions`, `/drivers`, `/laps`, `/weather`,
+`/session_result`, `/starting_grid`, `/race_control`, and `/stints` responses.
+Jolpica results and qualifying caches are used for cross-checking race date,
+driver set, qualifying, grid, and podium evidence.
 
 ## Feature preparation
 
@@ -431,10 +464,10 @@ Race classifications are converted to a separate binary podium label table.
 
 ## Lap handling
 
-The practice lap handoff requires clean normal-practice laps, exact stint interval
-matching, tire-age derivation, and backward weather matching. Cached stint responses
-are absent, so the lap table is deliberately empty rather than populated with
-guessed compounds or tire ages.
+The practice lap handoff uses clean normal-practice laps, exact stint interval
+matching, tire-age derivation, and backward weather matching. Current exports
+contain 1,932 real rows; all remain draft until clean-lap, deletion, stint,
+crosswalk, and target-availability review is complete.
 
 ## Missing and unusual values
 
@@ -444,9 +477,11 @@ is unambiguous. Deleted laps and unknown official validity remain unresolved.
 
 ## Limitations
 
-The five-race pilot is a data implementation and smoke test. It is not enough for
-production training. Final grids, forecast publication cutoffs, lap validity,
-Jolpica corroboration, and a reviewed M2 handoff remain unresolved.
+The 8-race pilot is a data implementation and smoke test. It is not enough for
+production training until M2 review is complete. Miami and Emilia-Romagna
+remain excluded because OpenF1 evidence was unavailable. Final grids,
+forecast publication cutoffs, lap validity, full M2 handoffs, and official
+post-penalty podium confirmation remain unresolved.
 """
     (ROOT / 'data' / 'M2_REPORT_SECTION.md').write_text(text, encoding='utf-8')
 

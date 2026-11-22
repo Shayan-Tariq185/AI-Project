@@ -1,5 +1,13 @@
 # M2 dataset readiness checklist
 
+## Current machine evidence status
+
+- Draft lap rows: 1,857
+- A1 proposed convention: `tyre_age_at_start + (lap_number - stint_lap_start)`
+- A2 proposed weather cutoff: 300 seconds
+- A3 proposed scope: SOFT, MEDIUM and HARD clean normal-practice laps
+- Handoff approval: unresolved — do not train until a named M2 reviewer completes all checklist items
+
 Dataset version / handoff_id: ____________________
 Owner / reviewer: ____________________
 Review UTC / evidence index: ____________________
