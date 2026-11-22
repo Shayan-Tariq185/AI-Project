@@ -1,0 +1,377 @@
+{
+  "race_id": "2024_spain_gp",
+  "entrants": 20,
+  "practice_session": {
+    "session_key": 9534,
+    "session_type": "Practice",
+    "session_name": "Practice 3",
+    "date_start": "2024-06-22T10:30:00+00:00",
+    "date_end": "2024-06-22T11:30:00+00:00",
+    "meeting_key": 1238,
+    "circuit_key": 15,
+    "circuit_short_name": "Catalunya",
+    "country_key": 1,
+    "country_code": "ESP",
+    "country_name": "Spain",
+    "location": "Barcelona",
+    "gmt_offset": "02:00:00",
+    "year": 2024,
+    "is_cancelled": false
+  },
+  "qualifying_session": {
+    "session_key": 9535,
+    "session_type": "Qualifying",
+    "session_name": "Qualifying",
+    "date_start": "2024-06-22T14:00:00+00:00",
+    "date_end": "2024-06-22T15:00:00+00:00",
+    "meeting_key": 1238,
+    "circuit_key": 15,
+    "circuit_short_name": "Catalunya",
+    "country_key": 1,
+    "country_code": "ESP",
+    "country_name": "Spain",
+    "location": "Barcelona",
+    "gmt_offset": "02:00:00",
+    "year": 2024,
+    "is_cancelled": false
+  },
+  "race_session": {
+    "session_key": 9539,
+    "session_type": "Race",
+    "session_name": "Race",
+    "date_start": "2024-06-23T13:00:00+00:00",
+    "date_end": "2024-06-23T15:00:00+00:00",
+    "meeting_key": 1238,
+    "circuit_key": 15,
+    "circuit_short_name": "Catalunya",
+    "country_key": 1,
+    "country_code": "ESP",
+    "country_name": "Spain",
+    "location": "Barcelona",
+    "gmt_offset": "02:00:00",
+    "year": 2024,
+    "is_cancelled": false
+  },
+  "grid_verified": false,
+  "grid_source_session_key": 9535,
+  "grid_integrity": {
+    "populated": 20,
+    "unique_driver_assignments": 20,
+    "positions": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20
+    ],
+    "complete_1_to_n": true
+  },
+  "race_result_rows": 20,
+  "race_control_rows": 25,
+  "entrant_source_session_key": 9535,
+  "qualifying_no_recorded_valid_lap_drivers": [],
+  "missing_columns_or_values": {},
+  "blocking": [
+    "Lap deletions and official qualifying classification require M2/FIA review.",
+    "Final starting grid and complete eligible entrant list require M2 verification.",
+    "Historical API retrieval does not establish availability at forecast cutoff; as_of_utc is the intended cutoff.",
+    "Race result statuses require review before creating training targets."
+  ],
+  "limitations": [
+    "Pace reflects track evolution; best laps across all qualifying segments are used.",
+    "Pit-out/incomplete laps excluded, but pit-in and deleted-lap validity are not fully established by this draft filter.",
+    "One race is a data smoke test only; no performance claim or production artifact."
+  ],
+  "requires_M2_verification": true,
+  "M2_approved": false,
+  "missing_by_feature": {
+    "qualifying_position": 0,
+    "qualifying_gap_seconds": 0,
+    "practice_gap_seconds": 0,
+    "qualifying_air_temp_c": 0,
+    "qualifying_track_temp_c": 0,
+    "qualifying_rainfall": 0,
+    "grid_position": 0
+  },
+  "duplicate_feature_driver_rows": 0,
+  "source_coverage": {
+    "qualifying_classification": {
+      "rows": 20,
+      "unique_drivers": 20,
+      "missing_entrant_drivers": [],
+      "source_only_drivers": [],
+      "duplicate_drivers": []
+    },
+    "qualifying_laps": {
+      "rows": 257,
+      "unique_drivers": 20,
+      "missing_entrant_drivers": [],
+      "source_only_drivers": []
+    },
+    "practice_laps": {
+      "rows": 371,
+      "unique_drivers": 20,
+      "missing_entrant_drivers": [],
+      "source_only_drivers": []
+    },
+    "starting_grid": {
+      "rows": 20,
+      "unique_drivers": 20,
+      "missing_entrant_drivers": [],
+      "source_only_drivers": [],
+      "duplicate_drivers": []
+    },
+    "race_classification": {
+      "rows": 20,
+      "unique_drivers": 20,
+      "missing_entrant_drivers": [],
+      "source_only_drivers": [],
+      "duplicate_drivers": []
+    }
+  },
+  "identity_review": [],
+  "race_completed": true,
+  "label_issues": [],
+  "labels_missing": 0,
+  "podium_label_count": 3,
+  "contract_smoke_checks": {
+    "post_qualifying": "passed",
+    "post_grid": "passed_with_smoke_only_grid_attestation"
+  },
+  "lap_quality": {
+    "qualifying": {
+      "raw_laps": 257,
+      "provisional_valid_driver_numbers": [
+        1,
+        2,
+        3,
+        4,
+        10,
+        11,
+        14,
+        16,
+        18,
+        20,
+        22,
+        23,
+        24,
+        27,
+        31,
+        44,
+        55,
+        63,
+        77,
+        81
+      ],
+      "rejected_laps": {
+        "pit_out_or_unknown": 87,
+        "invalid_or_missing_duration": 9,
+        "incomplete_sectors": 0
+      },
+      "lap_deletion_or_reinstatement_messages": [
+        {
+          "meeting_key": 1238,
+          "session_key": 9535,
+          "date": "2024-06-22T14:51:13+00:00",
+          "driver_number": null,
+          "lap_number": null,
+          "category": "Other",
+          "flag": null,
+          "scope": null,
+          "sector": null,
+          "qualifying_phase": null,
+          "message": "CAR 55 (SAI) TIME 16:05.442 DELETED - TRACK LIMITS AT TURN 11 LAP 8 16:50:42"
+        },
+        {
+          "meeting_key": 1238,
+          "session_key": 9535,
+          "date": "2024-06-22T14:52:38+00:00",
+          "driver_number": null,
+          "lap_number": null,
+          "category": "Other",
+          "flag": null,
+          "scope": null,
+          "sector": null,
+          "qualifying_phase": null,
+          "message": "CAR 81 (PIA) TIME 1:12.542 DELETED - TRACK LIMITS AT TURN 10 LAP 14 16:52:03"
+        },
+        {
+          "meeting_key": 1238,
+          "session_key": 9535,
+          "date": "2024-06-22T14:59:44+00:00",
+          "driver_number": null,
+          "lap_number": null,
+          "category": "Other",
+          "flag": null,
+          "scope": null,
+          "sector": null,
+          "qualifying_phase": null,
+          "message": "CAR 81 (PIA) LAP DELETED - TRACK LIMITS AT TURN 12 LAP 17 16:59:12"
+        }
+      ],
+      "fully_verified": false,
+      "review_required": "Pit-in/deleted/reinstated lap validity must be reviewed by M2; provisional filter is not official validity."
+    },
+    "practice": {
+      "raw_laps": 371,
+      "provisional_valid_driver_numbers": [
+        1,
+        2,
+        3,
+        4,
+        10,
+        11,
+        14,
+        16,
+        18,
+        20,
+        22,
+        23,
+        24,
+        27,
+        31,
+        44,
+        55,
+        63,
+        77,
+        81
+      ],
+      "rejected_laps": {
+        "pit_out_or_unknown": 98,
+        "invalid_or_missing_duration": 2,
+        "incomplete_sectors": 0
+      },
+      "lap_deletion_or_reinstatement_messages": [],
+      "fully_verified": false,
+      "review_required": "Pit-in/deleted/reinstated lap validity must be reviewed by M2; provisional filter is not official validity."
+    }
+  },
+  "forecast_cutoffs": {
+    "post_qualifying": "2024-06-22T15:00:00+00:00",
+    "post_grid": null
+  },
+  "cutoff_review": "Post-qualifying uses intended session-end cutoff; historical publication timing is unverified. Post-grid publication cutoff unknown; M2 must supply it.",
+  "classification_coverage_complete": true,
+  "collection_complete": true,
+  "collection_status": "collected_draft_requires_M2",
+  "requests": [
+    {
+      "url": "https://api.openf1.org/v1/sessions?year=2024&country_name=Spain",
+      "rows": 5,
+      "cached": false,
+      "http_status": 200,
+      "retrieved_at_utc": "2026-11-22T10:44:12.150314+00:00"
+    },
+    {
+      "url": "https://api.openf1.org/v1/drivers?session_key=9535",
+      "rows": 20,
+      "cached": false,
+      "http_status": 200,
+      "retrieved_at_utc": "2026-11-22T10:44:14.336828+00:00"
+    },
+    {
+      "url": "https://api.openf1.org/v1/laps?session_key=9535",
+      "rows": 257,
+      "cached": false,
+      "http_status": 200,
+      "retrieved_at_utc": "2026-11-22T10:44:17.137046+00:00"
+    },
+    {
+      "url": "https://api.openf1.org/v1/laps?session_key=9534",
+      "rows": 371,
+      "cached": false,
+      "http_status": 200,
+      "retrieved_at_utc": "2026-11-22T10:44:19.165511+00:00"
+    },
+    {
+      "url": "https://api.openf1.org/v1/weather?session_key=9535",
+      "rows": 76,
+      "cached": false,
+      "http_status": 200,
+      "retrieved_at_utc": "2026-11-22T10:44:20.800983+00:00"
+    },
+    {
+      "url": "https://api.openf1.org/v1/session_result?session_key=9535",
+      "rows": 20,
+      "cached": false,
+      "http_status": 200,
+      "retrieved_at_utc": "2026-11-22T10:44:22.745997+00:00"
+    },
+    {
+      "url": "https://api.openf1.org/v1/starting_grid?session_key=9535",
+      "rows": 20,
+      "cached": false,
+      "http_status": 200,
+      "retrieved_at_utc": "2026-11-22T10:44:24.786665+00:00"
+    },
+    {
+      "url": "https://api.openf1.org/v1/session_result?session_key=9539",
+      "rows": 20,
+      "cached": false,
+      "http_status": 200,
+      "retrieved_at_utc": "2026-11-22T10:44:26.895950+00:00"
+    },
+    {
+      "url": "https://api.openf1.org/v1/race_control?session_key=9535",
+      "rows": 25,
+      "cached": false,
+      "http_status": 200,
+      "retrieved_at_utc": "2026-11-22T10:44:28.926162+00:00"
+    },
+    {
+      "url": "https://api.openf1.org/v1/stints?session_key=9534",
+      "rows": 98,
+      "cached": false,
+      "http_status": 200,
+      "retrieved_at_utc": "2026-11-22T10:44:31.371863+00:00"
+    },
+    {
+      "url": "https://api.openf1.org/v1/weather?session_key=9534",
+      "rows": 80,
+      "cached": false,
+      "http_status": 200,
+      "retrieved_at_utc": "2026-11-22T10:44:33.440352+00:00"
+    },
+    {
+      "url": "https://api.openf1.org/v1/stints?session_key=9539",
+      "rows": 62,
+      "cached": false,
+      "http_status": 200,
+      "retrieved_at_utc": "2026-11-22T10:44:35.642792+00:00"
+    },
+    {
+      "url": "https://api.openf1.org/v1/drivers?session_key=9534",
+      "rows": 20,
+      "cached": false,
+      "http_status": 200,
+      "retrieved_at_utc": "2026-11-22T10:44:37.800337+00:00"
+    },
+    {
+      "url": "https://api.openf1.org/v1/race_control?session_key=9534",
+      "rows": 17,
+      "cached": false,
+      "http_status": 200,
+      "retrieved_at_utc": "2026-11-22T10:44:39.536962+00:00"
+    }
+  ],
+  "jolpica_crosscheck": {
+    "race": "C:\\Users\\mahru\\Downloads\\FAST SE\\SEMESTER 5\\AI\\project\\AI-Project\\modelling\\data\\2024_spain\\raw\\jolpica\\2024_10_results.json.json",
+    "qualifying": "C:\\Users\\mahru\\Downloads\\FAST SE\\SEMESTER 5\\AI\\project\\AI-Project\\modelling\\data\\2024_spain\\raw\\jolpica\\2024_10_qualifying.json.json"
+  },
+  "offline": false
+}

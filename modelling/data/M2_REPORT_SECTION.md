@@ -2,9 +2,10 @@
 
 ## Data sources
 
-M2 used the cached OpenF1 `/sessions`, `/drivers`, `/laps`, `/weather`,
-`/session_result`, `/starting_grid`, and `/race_control` responses. A Jolpica
-adapter was not implemented in this repository snapshot.
+M2 used cached OpenF1 `/sessions`, `/drivers`, `/laps`, `/weather`,
+`/session_result`, `/starting_grid`, `/race_control`, and `/stints` responses.
+Jolpica results and qualifying caches are used for cross-checking race date,
+driver set, qualifying, grid, and podium evidence.
 
 ## Feature preparation
 
@@ -15,10 +16,10 @@ Race classifications are converted to a separate binary podium label table.
 
 ## Lap handling
 
-The practice lap handoff requires clean normal-practice laps, exact stint interval
-matching, tire-age derivation, and backward weather matching. Cached stint responses
-are absent, so the lap table is deliberately empty rather than populated with
-guessed compounds or tire ages.
+The practice lap handoff uses clean normal-practice laps, exact stint interval
+matching, tire-age derivation, and backward weather matching. Current exports
+contain 1,932 real rows; all remain draft until clean-lap, deletion, stint,
+crosswalk, and target-availability review is complete.
 
 ## Missing and unusual values
 
@@ -28,6 +29,8 @@ is unambiguous. Deleted laps and unknown official validity remain unresolved.
 
 ## Limitations
 
-The five-race pilot is a data implementation and smoke test. It is not enough for
-production training. Final grids, forecast publication cutoffs, lap validity,
-Jolpica corroboration, and a reviewed M2 handoff remain unresolved.
+The 8-race pilot is a data implementation and smoke test. It is not enough for
+production training until M2 review is complete. Miami and Emilia-Romagna
+remain excluded because OpenF1 evidence was unavailable. Final grids,
+forecast publication cutoffs, lap validity, full M2 handoffs, and official
+post-penalty podium confirmation remain unresolved.

@@ -1,0 +1,473 @@
+{
+  "handoff_id": "M2-LAP-DRAFT-2024-300S-NOT-APPROVED",
+  "contract_version": "2.0",
+  "task": "lap_time",
+  "stage_or_mode": "historical",
+  "files": [
+    {
+      "role": "features",
+      "relative_path": "lap_features.csv",
+      "sha256": "1269a708480f21a632479bb2b585d77f7ac5cdf232399bb66e822be38355d48b",
+      "row_count": 1857,
+      "ordered_columns": [
+        "example_id",
+        "race_id",
+        "session_key",
+        "driver_number",
+        "driver_name",
+        "driver_id",
+        "circuit_id",
+        "lap_number",
+        "prediction_time_utc",
+        "compound",
+        "tyre_age_laps",
+        "track_temperature_c",
+        "weather_observed_at_utc"
+      ]
+    },
+    {
+      "role": "labels",
+      "relative_path": "lap_labels.csv",
+      "sha256": "25aa03567aadcdc93406b4cec4587bb32273db68c1635d4cff6be0073691db87",
+      "row_count": 1857,
+      "ordered_columns": [
+        "example_id",
+        "lap_time_actual_seconds"
+      ]
+    },
+    {
+      "role": "metadata",
+      "relative_path": "lap_coverage.csv",
+      "sha256": "54176d5b811cb78c471c8ae4d4154bb25c85fd2a340e507169dc461a47f1c2be",
+      "row_count": 8,
+      "ordered_columns": [
+        "race_id",
+        "session_key",
+        "session_name",
+        "raw_laps",
+        "opening_lap",
+        "pit_out",
+        "pit_in",
+        "flagged",
+        "deleted",
+        "wet",
+        "invalid_target",
+        "no_stint_match",
+        "missing_weather",
+        "accepted",
+        "slow_lap_115pct",
+        "slow_lap_107pct",
+        "unverified_flag_window_laps",
+        "flag_windows",
+        "unclosed_flag_windows",
+        "outlier_policy"
+      ]
+    },
+    {
+      "role": "metadata",
+      "relative_path": "quality.json",
+      "sha256": "cd7f49d045dcd02f689502b152162ba0b44e7b261d692e924901081d519d71ef",
+      "row_count": 1,
+      "ordered_columns": [
+        "unresolved_issues"
+      ]
+    },
+    {
+      "role": "crosswalk",
+      "relative_path": "drivers.csv",
+      "sha256": "7a02fd5238372b2cd1ffe59a2ea835cfbb8d7571c39368a4fef457cac8e7e3d4",
+      "row_count": 159,
+      "ordered_columns": [
+        "race_id",
+        "driver_id",
+        "driver_number",
+        "driver_name",
+        "openf1_driver_number",
+        "jolpica_driver_id",
+        "review_status"
+      ]
+    },
+    {
+      "role": "crosswalk",
+      "relative_path": "circuits.csv",
+      "sha256": "d7a3ebf6f629c0e8862964d06adcfc0c07f29dc92440139b04b9c33c6cdd818b",
+      "row_count": 8,
+      "ordered_columns": [
+        "race_id",
+        "circuit_id",
+        "openf1_circuit_key",
+        "jolpica_circuit_id",
+        "layout_version",
+        "review_status"
+      ]
+    },
+    {
+      "role": "lineage",
+      "relative_path": "lineage.csv",
+      "sha256": "4d38a4d1a721b902fbfa95b505b95de195f62c80b0a12d2f0173d7009f557019",
+      "row_count": 24141,
+      "ordered_columns": [
+        "task",
+        "row_key",
+        "field_name",
+        "selected_source",
+        "source_record_refs",
+        "derived_from",
+        "observed_at_utc",
+        "available_at_utc",
+        "retrieved_at_utc",
+        "review_status",
+        "reviewer",
+        "reviewed_at_utc",
+        "resolution_notes"
+      ]
+    },
+    {
+      "role": "metadata",
+      "relative_path": "weather.csv",
+      "sha256": "ab80e96e8742af443dcf44e0429dbd5e69064b15aedb67f399ac03c725d39991",
+      "row_count": 646,
+      "ordered_columns": [
+        "session_key",
+        "date",
+        "available_at_utc",
+        "track_temperature"
+      ]
+    },
+    {
+      "role": "metadata",
+      "relative_path": "policy_decisions.json",
+      "sha256": "d62e312976d56a5b6dd86e629792cf99b1696b03055c28fecddac8fefe3fb743",
+      "row_count": 1,
+      "ordered_columns": [
+        "A1",
+        "A2",
+        "A3"
+      ]
+    }
+  ],
+  "races": [
+    {
+      "race_id": "2024_australia_gp",
+      "race_start_utc": "2024-03-24T04:00:00+00:00",
+      "source_session_keys": {
+        "practice": [
+          9483
+        ],
+        "qualifying": 9484,
+        "race": 9488
+      },
+      "eligible_driver_ids": [
+        "openf1_driver_1",
+        "openf1_driver_10",
+        "openf1_driver_11",
+        "openf1_driver_14",
+        "openf1_driver_16",
+        "openf1_driver_18",
+        "openf1_driver_20",
+        "openf1_driver_22",
+        "openf1_driver_23",
+        "openf1_driver_24",
+        "openf1_driver_27",
+        "openf1_driver_3",
+        "openf1_driver_31",
+        "openf1_driver_4",
+        "openf1_driver_44",
+        "openf1_driver_55",
+        "openf1_driver_63",
+        "openf1_driver_77",
+        "openf1_driver_81"
+      ],
+      "prediction_cutoffs_utc": {}
+    },
+    {
+      "race_id": "2024_bahrain_gp",
+      "race_start_utc": "2024-03-02T15:00:00+00:00",
+      "source_session_keys": {
+        "practice": [
+          9467
+        ],
+        "qualifying": 9468,
+        "race": 9472
+      },
+      "eligible_driver_ids": [
+        "openf1_driver_1",
+        "openf1_driver_10",
+        "openf1_driver_11",
+        "openf1_driver_14",
+        "openf1_driver_16",
+        "openf1_driver_18",
+        "openf1_driver_2",
+        "openf1_driver_20",
+        "openf1_driver_22",
+        "openf1_driver_23",
+        "openf1_driver_24",
+        "openf1_driver_27",
+        "openf1_driver_3",
+        "openf1_driver_31",
+        "openf1_driver_4",
+        "openf1_driver_44",
+        "openf1_driver_55",
+        "openf1_driver_63",
+        "openf1_driver_77",
+        "openf1_driver_81"
+      ],
+      "prediction_cutoffs_utc": {}
+    },
+    {
+      "race_id": "2024_canada_gp",
+      "race_start_utc": "2024-06-09T18:00:00+00:00",
+      "source_session_keys": {
+        "practice": [
+          9526
+        ],
+        "qualifying": 9527,
+        "race": 9531
+      },
+      "eligible_driver_ids": [
+        "openf1_driver_1",
+        "openf1_driver_10",
+        "openf1_driver_11",
+        "openf1_driver_14",
+        "openf1_driver_16",
+        "openf1_driver_18",
+        "openf1_driver_2",
+        "openf1_driver_20",
+        "openf1_driver_22",
+        "openf1_driver_23",
+        "openf1_driver_24",
+        "openf1_driver_27",
+        "openf1_driver_3",
+        "openf1_driver_31",
+        "openf1_driver_4",
+        "openf1_driver_44",
+        "openf1_driver_55",
+        "openf1_driver_63",
+        "openf1_driver_77",
+        "openf1_driver_81"
+      ],
+      "prediction_cutoffs_utc": {}
+    },
+    {
+      "race_id": "2024_china_gp",
+      "race_start_utc": "2024-04-21T07:00:00+00:00",
+      "source_session_keys": {
+        "practice": [
+          9663
+        ],
+        "qualifying": 9664,
+        "race": 9673
+      },
+      "eligible_driver_ids": [
+        "openf1_driver_1",
+        "openf1_driver_10",
+        "openf1_driver_11",
+        "openf1_driver_14",
+        "openf1_driver_16",
+        "openf1_driver_18",
+        "openf1_driver_2",
+        "openf1_driver_20",
+        "openf1_driver_22",
+        "openf1_driver_23",
+        "openf1_driver_24",
+        "openf1_driver_27",
+        "openf1_driver_3",
+        "openf1_driver_31",
+        "openf1_driver_4",
+        "openf1_driver_44",
+        "openf1_driver_55",
+        "openf1_driver_63",
+        "openf1_driver_77",
+        "openf1_driver_81"
+      ],
+      "prediction_cutoffs_utc": {}
+    },
+    {
+      "race_id": "2024_japan_gp",
+      "race_start_utc": "2024-04-07T05:00:00+00:00",
+      "source_session_keys": {
+        "practice": [
+          9491
+        ],
+        "qualifying": 9492,
+        "race": 9496
+      },
+      "eligible_driver_ids": [
+        "openf1_driver_1",
+        "openf1_driver_10",
+        "openf1_driver_11",
+        "openf1_driver_14",
+        "openf1_driver_16",
+        "openf1_driver_18",
+        "openf1_driver_2",
+        "openf1_driver_20",
+        "openf1_driver_22",
+        "openf1_driver_23",
+        "openf1_driver_24",
+        "openf1_driver_27",
+        "openf1_driver_3",
+        "openf1_driver_31",
+        "openf1_driver_4",
+        "openf1_driver_44",
+        "openf1_driver_55",
+        "openf1_driver_63",
+        "openf1_driver_77",
+        "openf1_driver_81"
+      ],
+      "prediction_cutoffs_utc": {}
+    },
+    {
+      "race_id": "2024_monaco_gp",
+      "race_start_utc": "2024-05-26T13:00:00+00:00",
+      "source_session_keys": {
+        "practice": [
+          9518
+        ],
+        "qualifying": 9519,
+        "race": 9523
+      },
+      "eligible_driver_ids": [
+        "openf1_driver_1",
+        "openf1_driver_10",
+        "openf1_driver_11",
+        "openf1_driver_14",
+        "openf1_driver_16",
+        "openf1_driver_18",
+        "openf1_driver_2",
+        "openf1_driver_20",
+        "openf1_driver_22",
+        "openf1_driver_23",
+        "openf1_driver_24",
+        "openf1_driver_27",
+        "openf1_driver_3",
+        "openf1_driver_31",
+        "openf1_driver_4",
+        "openf1_driver_44",
+        "openf1_driver_55",
+        "openf1_driver_63",
+        "openf1_driver_81"
+      ],
+      "prediction_cutoffs_utc": {}
+    },
+    {
+      "race_id": "2024_saudi_arabia_gp",
+      "race_start_utc": "2024-03-09T17:00:00+00:00",
+      "source_session_keys": {
+        "practice": [
+          9475
+        ],
+        "qualifying": 9476,
+        "race": 9480
+      },
+      "eligible_driver_ids": [
+        "openf1_driver_1",
+        "openf1_driver_10",
+        "openf1_driver_11",
+        "openf1_driver_14",
+        "openf1_driver_16",
+        "openf1_driver_18",
+        "openf1_driver_20",
+        "openf1_driver_22",
+        "openf1_driver_23",
+        "openf1_driver_24",
+        "openf1_driver_27",
+        "openf1_driver_3",
+        "openf1_driver_31",
+        "openf1_driver_38",
+        "openf1_driver_4",
+        "openf1_driver_44",
+        "openf1_driver_63",
+        "openf1_driver_77",
+        "openf1_driver_81"
+      ],
+      "prediction_cutoffs_utc": {}
+    },
+    {
+      "race_id": "2024_spain_gp",
+      "race_start_utc": "2024-06-23T13:00:00+00:00",
+      "source_session_keys": {
+        "practice": [
+          9534
+        ],
+        "qualifying": 9535,
+        "race": 9539
+      },
+      "eligible_driver_ids": [
+        "openf1_driver_1",
+        "openf1_driver_10",
+        "openf1_driver_11",
+        "openf1_driver_14",
+        "openf1_driver_16",
+        "openf1_driver_18",
+        "openf1_driver_2",
+        "openf1_driver_20",
+        "openf1_driver_22",
+        "openf1_driver_23",
+        "openf1_driver_24",
+        "openf1_driver_27",
+        "openf1_driver_3",
+        "openf1_driver_31",
+        "openf1_driver_4",
+        "openf1_driver_44",
+        "openf1_driver_55",
+        "openf1_driver_63",
+        "openf1_driver_77",
+        "openf1_driver_81"
+      ],
+      "prediction_cutoffs_utc": {}
+    }
+  ],
+  "lineage_path": "lineage.csv",
+  "crosswalk_paths": [
+    "drivers.csv",
+    "circuits.csv"
+  ],
+  "quality_report_path": "quality.json",
+  "assumption_decisions": {
+    "A1": {
+      "status": "proposed",
+      "convention": "completed_laps_before_target",
+      "stint_lap_start_is_inclusive": true,
+      "formula": "tyre_age_at_start + (lap_number - stint_lap_start)",
+      "evidence": "OpenF1 stint lap_start/lap_end and tyre_age_at_start caches",
+      "review_required": true
+    },
+    "A2": {
+      "status": "proposed",
+      "matching": "latest_available_at_or_before_cutoff",
+      "max_age_seconds": 300,
+      "evidence": "5-minute cutoff because practice weather observations are roughly 1-minute cadence",
+      "review_required": true
+    },
+    "A3": {
+      "status": "proposed",
+      "scope": "clean_normal_practice_flying_laps",
+      "supported_compounds": [
+        "SOFT",
+        "MEDIUM",
+        "HARD"
+      ],
+      "excluded_compounds": [
+        "INTERMEDIATE",
+        "WET"
+      ],
+      "filter_order": [
+        "opening lap",
+        "pit-out lap",
+        "lap before a pit-out lap",
+        "deleted lap",
+        "overlap with verified race-control flag window",
+        "missing weather",
+        "rainfall",
+        "invalid duration/sector",
+        "unclosed flag window quarantined"
+      ],
+      "slow_lap_policy": "retain; mark 107% and 115% of practice fastest lap in coverage",
+      "review_required": true
+    }
+  },
+  "review_status": "unresolved",
+  "reviewer": "",
+  "reviewed_at_utc": null,
+  "approved_for_modeling": false
+}

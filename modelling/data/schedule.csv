@@ -1,6 +1,11 @@
 season,round,race_name,circuit,quali_start_utc,race_start_utc,status
-2024,1,2024 Bahrain,Sakhir,2024-03-01T16:00:00+00:00,2024-03-02T15:00:00+00:00,completed
-2024,2,2024 Saudi Arabia,Jeddah,2024-03-08T17:00:00+00:00,2024-03-09T17:00:00+00:00,completed
 2024,3,2024 Australia,Melbourne,2024-03-23T05:00:00+00:00,2024-03-24T04:00:00+00:00,completed
-2024,4,2024 Japan,Suzuka,2024-04-06T06:00:00+00:00,2024-04-07T05:00:00+00:00,completed
+2024,1,2024 Bahrain,Sakhir,2024-03-01T16:00:00+00:00,2024-03-02T15:00:00+00:00,completed
+2024,9,2024 Canada,Montreal,2024-06-08T20:00:00+00:00,2024-06-09T18:00:00+00:00,completed
 2024,5,2024 China,Shanghai,2024-04-20T07:00:00+00:00,2024-04-21T07:00:00+00:00,completed
+2024,4,2024 Japan,Suzuka,2024-04-06T06:00:00+00:00,2024-04-07T05:00:00+00:00,completed
+2024,8,2024 Monaco,Monte Carlo,2024-05-25T14:00:00+00:00,2024-05-26T13:00:00+00:00,completed
+2024,2,2024 Saudi Arabia,Jeddah,2024-03-08T17:00:00+00:00,2024-03-09T17:00:00+00:00,completed
+2024,10,2024 Spain,Catalunya,2024-06-22T14:00:00+00:00,2024-06-23T13:00:00+00:00,completed
+2026,22,Qatar Grand Prix,Lusail,2026-11-28T15:00:00+00:00,2026-11-29T13:00:00+00:00,Awaiting qualifying data
+2026,23,Abu Dhabi Grand Prix,Yas Marina,2026-12-05T10:00:00+00:00,2026-12-06T09:00:00+00:00,Awaiting qualifying data

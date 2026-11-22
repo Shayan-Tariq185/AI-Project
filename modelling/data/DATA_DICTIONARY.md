@@ -3,13 +3,16 @@
 ## Sources
 
 - OpenF1 `/sessions`, `/drivers`, `/laps`, `/weather`, `/session_result`,
-  `/starting_grid`, and `/race_control`.
-- Jolpica integration is not implemented in this repository snapshot.
+  `/starting_grid`, `/race_control`, and `/stints`.
+- Jolpica results and qualifying caches are stored under
+  `data/2024_<country>/raw/jolpica/` for independent cross-checking.
 
 ## Historical scope
 
-The five-race 2024 pilot contains Bahrain, Saudi Arabia, Australia, Japan,
-and China. The data is draft evidence and is not M2-approved training data.
+Eight 2024 races currently have complete cached OpenF1 podium evidence:
+Bahrain, Saudi Arabia, Australia, Japan, China, Monaco, Canada, and Spain.
+The export has 159 training rows and is draft evidence, not M2-approved
+training data.
 
 ## Core training columns
 
@@ -32,25 +35,30 @@ and China. The data is draft evidence and is not M2-approved training data.
 | practice_gap_s | float | seconds | Practice gap to fastest lap | Null if no valid lap |
 | quali_air_temp_c | float | Celsius | Median qualifying weather | Null if unavailable |
 | quali_track_temp_c | float | Celsius | Median qualifying weather | Null if unavailable |
-| quali_humidity | float | percent | Not currently cached | Null |
-| quali_rainfall | integer | 0/1 | Qualifying weather | Null if not measured |
-| quali_wind_ms | float | m/s | Not currently cached | Null |
+| quali_humidity | float | percent | Qualifying-session median of OpenF1 `humidity` | Null if no humidity reading is cached |
+| quali_rainfall | integer | 0/1 | Qualifying weather | 1 if any reading reports rain; 0 if dry readings exist; null if not measured |
+| quali_wind_ms | float | m/s | Qualifying-session median of OpenF1 `wind_speed` | Null if no wind reading is cached |
 | grid_position | integer | position | OpenF1 starting grid for normal qualifying | Null until verified |
-| pit_lane_start | integer | 0/1 | Not established by cache | 0 only as an explicit draft default |
+| pit_lane_start | integer | 0/1 | Official starting-grid/FIA review | Null until verified; `pit_lane_start_verified=0` means unverified |
+| pit_lane_start_verified | integer | 0/1 | M2 review state | 0 unresolved, 1 explicitly verified |
+| quali_missing | integer | 0/1 | Derived qualifying-gap missingness | 1 if no valid qualifying time; 0 otherwise |
+| practice_missing | integer | 0/1 | Derived practice-gap missingness | 1 if no valid practice lap; 0 otherwise |
+| is_sprint_weekend | integer | 0/1 | Session scope review | China is 1 with Practice 1; all other normal weekends are 0 |
+| wet_session | integer | 0/1 | Qualifying rainfall observations | 1 if rain > 0; 0 if dry readings exist; null if unmeasured |
 | top3_finish | integer | 0/1 | Official Grand Prix race classification | 0 DNF/DNS/DSQ; null if ambiguous |
 
 ## Lap table
 
-Lap extraction is blocked until normal-practice `/stints` responses are cached.
-No compound or tire-age values are invented. The lap coverage file records this
-limitation.
+Lap extraction uses normal-practice `/laps`, `/stints`, `/weather`, and race
+control responses. The exact contract table contains 1,932 real practice laps
+pending M2 review. No compound or tire-age value is invented.
 
 ## Known limitations
 
-- The five-race pilot is not approved training evidence.
+- The 8-race pilot is not approved training evidence.
 - Deleted/reinstated laps require FIA/race-control review.
 - Final grid timing and penalties require M2 verification.
 - Historical forecast cutoffs are not established.
-- Jolpica is not implemented.
-- Humidity and wind are not cached.
-- Pit-lane-start status is not established.
+- Jolpica caches are independent cross-check evidence, not automatic approval of a field.
+- Pit-lane-start status remains unverified for every exported row.
+- Human M2 review remains required for grids, cutoffs, deleted laps, labels and handoff approval.

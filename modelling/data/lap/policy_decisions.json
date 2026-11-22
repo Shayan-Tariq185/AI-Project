@@ -1,0 +1,43 @@
+{
+  "A1": {
+    "status": "proposed",
+    "convention": "completed_laps_before_target",
+    "stint_lap_start_is_inclusive": true,
+    "formula": "tyre_age_at_start + (lap_number - stint_lap_start)",
+    "evidence": "OpenF1 stint lap_start/lap_end and tyre_age_at_start caches",
+    "review_required": true
+  },
+  "A2": {
+    "status": "proposed",
+    "matching": "latest_available_at_or_before_cutoff",
+    "max_age_seconds": 300,
+    "evidence": "5-minute cutoff because practice weather observations are roughly 1-minute cadence",
+    "review_required": true
+  },
+  "A3": {
+    "status": "proposed",
+    "scope": "clean_normal_practice_flying_laps",
+    "supported_compounds": [
+      "SOFT",
+      "MEDIUM",
+      "HARD"
+    ],
+    "excluded_compounds": [
+      "INTERMEDIATE",
+      "WET"
+    ],
+    "filter_order": [
+      "opening lap",
+      "pit-out lap",
+      "lap before a pit-out lap",
+      "deleted lap",
+      "overlap with verified race-control flag window",
+      "missing weather",
+      "rainfall",
+      "invalid duration/sector",
+      "unclosed flag window quarantined"
+    ],
+    "slow_lap_policy": "retain; mark 107% and 115% of practice fastest lap in coverage",
+    "review_required": true
+  }
+}

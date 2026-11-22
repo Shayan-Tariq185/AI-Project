@@ -1,0 +1,23 @@
+{
+  "approved_for_modeling": false,
+  "lap_rows": 1857,
+  "compound_counts": {
+    "SOFT": 1166,
+    "MEDIUM": 525,
+    "HARD": 166
+  },
+  "circuits": {
+    "openf1_circuit_23": 321,
+    "openf1_circuit_49": 298,
+    "openf1_circuit_46": 277,
+    "openf1_circuit_22": 264,
+    "openf1_circuit_10": 199,
+    "openf1_circuit_15": 186,
+    "openf1_circuit_149": 161,
+    "openf1_circuit_63": 151
+  },
+  "tyre_age_min": 2,
+  "tyre_age_max": 23,
+  "track_temperature_min_c": 24.7,
+  "track_temperature_max_c": 48.5
+}

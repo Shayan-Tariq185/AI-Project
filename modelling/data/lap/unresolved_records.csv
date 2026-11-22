@@ -1,0 +1,9 @@
+candidate_id,race_id,session_key,driver_number,lap_number,field_name,original_values,source_record_refs,reason,status,disposition,owner,proposed_action,resolution,evidence_path,reviewer,reviewed_at_utc
+2024_australia_gp-9483-invalid_target,2024_australia_gp,9483,,,invalid_target,45,[],45 laps quarantined or excluded by invalid_target,unresolved,quarantine,M2,Human review against cached evidence,,data/lap/lap_coverage.csv,,
+2024_bahrain_gp-9467-invalid_target,2024_bahrain_gp,9467,,,invalid_target,2,[],2 laps quarantined or excluded by invalid_target,unresolved,quarantine,M2,Human review against cached evidence,,data/lap/lap_coverage.csv,,
+2024_canada_gp-9526-invalid_target,2024_canada_gp,9526,,,invalid_target,70,[],70 laps quarantined or excluded by invalid_target,unresolved,quarantine,M2,Human review against cached evidence,,data/lap/lap_coverage.csv,,
+2024_china_gp-9663-invalid_target,2024_china_gp,9663,,,invalid_target,17,[],17 laps quarantined or excluded by invalid_target,unresolved,quarantine,M2,Human review against cached evidence,,data/lap/lap_coverage.csv,,
+2024_japan_gp-9491-invalid_target,2024_japan_gp,9491,,,invalid_target,1,[],1 laps quarantined or excluded by invalid_target,unresolved,quarantine,M2,Human review against cached evidence,,data/lap/lap_coverage.csv,,
+2024_monaco_gp-9518-invalid_target,2024_monaco_gp,9518,,,invalid_target,49,[],49 laps quarantined or excluded by invalid_target,unresolved,quarantine,M2,Human review against cached evidence,,data/lap/lap_coverage.csv,,
+2024_saudi_arabia_gp-9475-invalid_target,2024_saudi_arabia_gp,9475,,,invalid_target,3,[],3 laps quarantined or excluded by invalid_target,unresolved,quarantine,M2,Human review against cached evidence,,data/lap/lap_coverage.csv,,
+2024_spain_gp-9534-invalid_target,2024_spain_gp,9534,,,invalid_target,2,[],2 laps quarantined or excluded by invalid_target,unresolved,quarantine,M2,Human review against cached evidence,,data/lap/lap_coverage.csv,,
