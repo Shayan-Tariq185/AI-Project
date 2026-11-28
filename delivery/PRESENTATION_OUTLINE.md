@@ -1,39 +1,47 @@
 # APEX · AI2002 presentation
 
-## Two prediction problems
+## APEX · F1 Race Prediction and Analytics
 
-- Random Forest picks three drivers for an unordered race podium.
-- Linear Regression estimates a clean, dry practice flying lap.
-- Both are experimental historical workflows. The synthetic demos and gated Contract v2 path remain separate.
+- AI2002 final project · 6 December 2026
+- Two retrospective academic experiments with saved-model inference in Streamlit
 
 ## Sources and architecture
 
-![Historical data and inference flow](architecture.png)
+![Figure 1 · APEX team diagram based on the tracked historical snapshot and feature builders](architecture.png)
 
-## Podium experiment
+## Training and frozen splits
 
-- 46 completed 2023–2024 weekends. Whole-weekend split of 22 train, 14 validation and 10 test.
-- Qualifying rank and gap, practice gap, and session weather. Post-grid adds a numeric slot or explicit pit-lane status.
-- Each richer forest averaged 1.80/3 correct test picks, versus 1.70/3 from the matched rank-only RF and applicable grid or qualifying rules.
-- Post-qualifying AP and Brier slightly worsened. Post-grid AP 0.6184 and Brier 0.08041 slightly improved. Ten test races limit the conclusion.
+- 46 race weekends. Both 300-tree Random Forests fit 22 weekends in 2023, tune on 14 in early 2024 and test on 10 in late 2024.
+- Qualifying rank and pace gap, practice pace and session weather. Post-grid adds grid slot and pit-lane status. Median imputation and missingness indicators are fit on training.
+- LR uses 4,126 fast, dry practice laps from 40 weekends. It one-hot encodes circuit and compound, scales numeric inputs and uses a quadratic age term.
+- Same-session dry track temperature comes from the latest observation at or before lap start, within 300 seconds.
 
-## Demo · podium stages
+## Podium results and failure cases
 
-![Fitted Random Forest inference in Streamlit](screenshots/podium.png)
+- Both richer forests score 18/30 picks versus 17/30 for each matched rank-only RF and applicable rank rule. The one additional hit is Singapore.
+- Paired race bootstrap range for the mean gain, 0.00–0.30 hits/race. One non-tied weekend leaves weak evidence.
+- Post-qualifying AP/Brier worsened slightly. Post-grid improved to 0.6184 / 0.08041. Scores are uncalibrated.
+- São Paulo 0/3 and Qatar 1/3. Drop-practice and drop-weather variants each tied at 1.80 hits/race. The drop-grid variant scored 1.90 on the same post-grid roster, an exploratory result.
 
-## Practice-lap experiment
+## Demo · both historical podium stages
 
-- 4,126 retained fast laps across 40 practice weekends. 983 test laps across nine repeated circuits.
-- Circuit, dry compound, reused-tyre age and latest track temperature observed before lap start.
-- Held-out MAE 2.72 s, RMSE 3.52 s, R² 0.843 and signed bias +2.49 s.
-- The training circuit mean scored 2.44 s MAE. The training global mean scored 7.26 s.
+![Post-qualifying replay · Dutch GP 2024 · APEX browser capture](screenshots/podium.png)
+![Post-grid replay · Dutch GP 2024 · APEX browser capture](screenshots/podium_grid.png)
 
-## Demo · practice-lap regression
+## Lap error and UI coverage
 
-![Fitted Linear Regression inference in Streamlit](screenshots/lap.png)
+- All repeat-circuit test laps (983): MAE 2.721 s LR, 2.438 s circuit mean and 7.257 s global mean. LR bias +2.489 s.
+- Legacy circuit-wide policy accepted 119/983. Its LR and circuit-mean MAEs were 2.075 and 2.077 s.
+- Current joint policy accepts 36/983 across three circuits. MAE 1.439 s LR, 1.831 s circuit mean and 3.582 s global mean.
+- Coverage depends on training support for the same circuit, compound and tyre age. Subset errors apply to those 36 laps. All 175 Lusail laps are outside UI support.
 
-## Rebuild and scope
+## Demo · supported practice lap
 
-- CPU-only, source snapshot and saved-package hash checks, grouped temporal splits and fresh-process reload parity.
-- Held-out scores describe archived data. Point-in-time source publication and production review remain open.
-- The original rank-only replay and synthetic formula remain available in their own workspaces.
+![Austin · HARD · age 1 · 37.90 °C · APEX capture using the fitted LR](screenshots/lap.png)
+
+## Upcoming event packets and release limits
+
+- A future, complete operator-checked packet can run either saved RF and archive immutable picks before race start.
+- The archive can compare a separately supplied official classification. Live data access, independent provenance review and Contract v2 approval remain open.
+- Sources [F1Archive API](https://f1archive.org/api/docs), [Formula 1 historical grids](https://www.formula1.com/en/results/2024/races), [OpenF1 data definitions](https://openf1.org/docs/).
+- Rebuild from the pinned environment and tracked 2023–2024 snapshot. See README and supplemental evaluation JSON.

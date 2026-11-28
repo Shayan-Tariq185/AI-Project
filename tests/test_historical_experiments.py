@@ -94,3 +94,165 @@ def test_tampered_package_fails_closed(packages, tmp_path, monkeypatch):
     app = stage_page("Experimental lap regression", tmp_path, monkeypatch)
     assert not app.exception and not app.metric
     assert any("hash mismatch" in item.value for item in app.error)
+
+def test_joint_support_and_frozen_metrics(packages):
+    import json
+    from modelling.lap_support import lap_rejection_reasons
+
+    folder = packages / "lap"
+    _, metadata = load_artifact(packages, "lap")
+    support = metadata["training_support"]
+    joint = json.loads((folder / "joint_support.json").read_text())
+    results = json.loads((folder / "supplemental_evaluation.json").read_text())
+    test = pd.read_csv(folder / "test_predictions.csv", float_precision="round_trip")
+    assert len(test) == 983
+    assert (results["test"]["legacy_marginal"]["accepted"], results["test"]["legacy_marginal"]["rejected"]) == (119, 864)
+    accepted = []
+    for row in test.itertuples():
+        args = (support, row.circuit, row.compound, row.tyre_age_laps, row.track_temperature_c)
+        if lap_rejection_reasons(*args, joint=joint):
+            with pytest.raises(ValueError):
+                historical_page.lap_input(*args, joint=joint)
+        else:
+            historical_page.lap_input(*args, joint=joint)
+            accepted.append(row.Index)
+    summary = results["test"]["joint_ui"]
+    assert (summary["accepted"], summary["rejected"]) == (len(accepted), len(test) - len(accepted))
+    assert len(accepted) == 36
+    for model, column in {"lr": "prediction_s", "circuit_mean": "train_circuit_mean_s",
+                          "global_mean": "train_global_mean_s"}.items():
+        errors = test.loc[accepted, column] - test.loc[accepted, "duration_s"]
+        assert summary["accepted_only"][model]["mae"] == pytest.approx(errors.abs().mean())
+        assert summary["accepted_only"][model]["rmse"] == pytest.approx((errors.pow(2).mean()) ** .5)
+    for stage in (*RF_FEATURES, "lap"):
+        _, meta = load_artifact(packages, stage)
+        frozen = json.loads((ROOT / "delivery" / "HELD_OUT_RESULTS.json").read_text())[stage]
+        assert frozen == {key: meta[key] for key in frozen}
+        published = json.loads((ROOT / "delivery" / "SUPPLEMENTAL_EVALUATION.json").read_text())[stage]
+        assert published == json.loads((packages / stage / "supplemental_evaluation.json").read_text())
+
+
+def test_joint_lap_boundary_rules():
+    from modelling.lap_support import lap_rejection_reasons
+
+    support = {"Venue": {"compounds": ["SOFT"], "age_min": 1, "age_max": 5,
+                         "temp_min": 20, "temp_max": 35}}
+    joint = {"Venue": {"SOFT": {"2": {"min": 25, "max": 28, "n": 2}}}}
+    for temp in (25, 28):
+        assert lap_rejection_reasons(support, "Venue", "SOFT", 2, temp, joint=joint) == ()
+    assert lap_rejection_reasons(support, "Venue", "SOFT", 2, 28.01, joint=joint) == (
+        "temperature_outside_circuit_compound_age",)
+    assert lap_rejection_reasons(support, "Venue", "SOFT", 3, 26, joint=joint) == (
+        "unseen_circuit_compound_age",)
+    assert lap_rejection_reasons(support, "Venue", "HARD", 2.5, float("nan"), joint=joint) == (
+        "unseen_compound", "age_outside_circuit", "temperature_outside_circuit")
+
+
+def event_packet(stage):
+    """Synthetic test-only complete field; never published as race evidence."""
+    from f1_dashboard.forecast_page import packet_template
+
+    packet = packet_template(stage, True)
+    packet["race"] = dict(race_id="test-only", name="Test-only event", circuit="Example",
+                          local_date="2099-12-03", start_utc="2099-12-03T12:00:00Z")
+    packet["cutoff_utc"] = "2025-02-02T12:00:00Z"
+    packet["entrant_numbers"] = list(range(1, 21))
+    packet["weather"].update(qualifying_air_temp_c=25, qualifying_track_temp_c=30, qualifying_rainfall=0)
+    for section in packet["sources"]:
+        packet["sources"][section] = dict(
+            url=f"https://www.fia.com/test-only/{section}",
+            observed_through_utc="2025-02-02T10:00:00Z", published_utc="2025-02-02T11:00:00Z")
+    packet["drivers"] = [
+        dict(driver_number=n, driver_name=f"Fixture {n}", qualifying_position=n,
+             qualifying_gap_seconds=n - 1, practice_gap_seconds=None)
+        for n in packet["entrant_numbers"]
+    ]
+    if stage == "post_grid":
+        for row in packet["drivers"]:
+            n = row["driver_number"]
+            row.update(grid_position=n if n < 20 else None, pit_lane=int(n == 20))
+    return packet
+
+
+def test_packet_validation_and_saved_model_result_join(packages, tmp_path):
+    from copy import deepcopy
+    from f1_dashboard import archive
+    from f1_dashboard.academic_forecast import compare_official_result, predict_event, validate_packet
+    from f1_dashboard.contracts import utc
+
+    now = utc("2026-01-01T12:00:00Z")
+    for stage in RF_FEATURES:
+        packet = event_packet(stage)
+        frame = validate_packet(packet, stage, prospective=True, now=now)
+        assert len(frame) == 20 and list(frame.columns) == RF_FEATURES[stage]
+        if stage == "post_grid":
+            assert pd.isna(frame.iloc[-1].grid_position) and frame.iloc[-1].pit_lane == 1
+        model, _ = load_artifact(packages, stage)
+        snapshot = predict_event(packet, stage, prospective=True, now=now, directory=packages)
+        assert list(snapshot["scores"][str(n)] for n in range(1, 21)) == pytest.approx(
+            model.predict_proba(frame)[:, 1])
+        first = archive.save_snapshot(snapshot, tmp_path)
+        assert archive.save_snapshot(snapshot, tmp_path) == first
+        assert snapshot in archive.load_snapshots(tmp_path)[0]
+        bad = deepcopy(packet)
+        bad["drivers"].pop()
+        with pytest.raises(ValueError, match="roster"):
+            validate_packet(bad, stage, prospective=True, now=now)
+        bad = deepcopy(packet)
+        bad["sources"]["qualifying"]["published_utc"] = "2025-02-03T10:00:00Z"
+        with pytest.raises(ValueError, match="published by the cutoff"):
+            validate_packet(bad, stage, prospective=True, now=now)
+        bad = deepcopy(packet)
+        bad["cutoff_utc"] = "2025-02-02T12:00:00"
+        with pytest.raises(ValueError, match="UTC"):
+            validate_packet(bad, stage, prospective=True, now=now)
+        bad = deepcopy(packet)
+        del bad["drivers"][0]["qualifying_gap_seconds"]
+        with pytest.raises(ValueError, match="Entrant requires"):
+            validate_packet(bad, stage, prospective=True, now=now)
+        result = dict(race_id="test-only", start_utc=packet["race"]["start_utc"],
+                      published_utc="2099-12-03T15:00:00Z", source_url="https://www.fia.com/test-only/result",
+                      podium=list(map(int, snapshot["picks"])))
+        with pytest.raises(ValueError, match="available now"):
+            compare_official_result(snapshot, result, now=now)
+        assert compare_official_result(snapshot, result, now=utc("2099-12-03T16:00:00Z")) == 3
+        assert archive.load_snapshots(tmp_path)[1] == []
+
+
+def test_packet_forecast_apptest(packages, monkeypatch, tmp_path):
+    import json
+    from f1_dashboard import academic_forecast, archive
+
+    monkeypatch.setattr(academic_forecast, "OUTPUT", packages)
+    save = archive.save_snapshot
+    monkeypatch.setattr(archive, "save_snapshot", lambda snapshot: save(snapshot, tmp_path))
+    app = AppTest.from_file(str(ROOT / "app.py"), default_timeout=30).run()
+    app.selectbox(key="forecast_mode").select("Source-backed upcoming packet").run()
+    assert any("Awaiting verified upcoming data" in item.value for item in app.warning)
+    app.text_area(key="event_packet").set_value(json.dumps(event_packet("post_qualifying"))).run()
+    assert app.button(key="run_event_rf").disabled
+    app.checkbox[0].check().run()
+    app.button(key="run_event_rf").click().run()
+    assert not app.exception and not app.error
+    app.button(key="save_event_rf").click().run()
+    assert len(list(tmp_path.glob("*.json"))) == 1
+    app.selectbox(key="packet_stage").select("Post-grid").run()
+    assert any("stage does not match" in item.value for item in app.error)
+    app.text_area(key="event_packet").set_value(json.dumps(event_packet("post_grid"))).run()
+    app.checkbox[0].check().run()
+    app.button(key="run_event_rf").click().run()
+    assert not app.exception and not app.error
+    assert app.session_state["academic_forecast"][1]["mode"] == "academic-post-grid"
+    app.selectbox(key="forecast_mode").select("User-entered RF scenario").run()
+    app.button(key="run_event_rf").click().run()
+    assert not app.exception and not app.error
+    assert app.session_state["academic_forecast"][1]["input_kind"] == "scenario"
+    assert not any(item.key == "save_event_rf" for item in app.button)
+
+    load = archive.load_snapshots
+    monkeypatch.setattr(archive, "load_snapshots", lambda: load(tmp_path))
+    app.radio(key="page").set_value("Forecast archive").run()
+    assert not app.exception and not app.error
+    assert app.subheader[0].value == "Test-only event"
+    assert any("Experimental pre-race snapshot" in item.value for item in app.info)
+    assert any("Experimental podium pick" in item.proto.body for item in app.get("html"))

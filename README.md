@@ -8,21 +8,31 @@ The APEX interface uses a racing-inspired dark theme, locally bundled Barlow Con
 
 - **Experimental podium stages** runs fitted Random Forests with editable historical inputs and three unordered picks. The post-grid stage adds official grid slots and explicit pit-lane status.
 - **Experimental lap regression** predicts a clean dry practice lap in seconds from circuit, compound, tyre age and track temperature. The page shows held-out error context.
-- **Podium forecast**, **Forecast archive** and **Lap-time estimator** retain the demo scenarios, snapshot workflow and illustrative lap formula.
+- **Podium forecast** offers synthetic demos, manually prepared source-backed upcoming packets and user-entered saved-RF scenarios. Retrospective replays remain in their historical workspaces.
+- **Forecast archive** supports saved prospective academic packets and a separate official result comparison. **Lap-time estimator** retains its illustrative formula.
 
 ## Prototype status
 
-**The forecast, archive and lap estimator remain demo-only; no live race feed or approved production model is connected.** A separate **Experimental podium replay** runs the real saved development RandomForestClassifier on historical qualifying-rank inputs. It is clearly marked retrospective and unverified for production. The selector uses a small static calendar snapshot checked on **13 November 2026**: Las Vegas, Qatar and Abu Dhabi. Dates/start times come from the [official calendar](https://www.formula1.com/en/racing/2026) and [official local start times](https://www.formula1.com/en/latest/article/official-grand-prix-start-times-for-2026-f1-season-confirmed.2UgPfArqH76tzlOYh21jSG). Race dates are venue-local; timestamps are UTC. Refresh this fixture before a later demo. It is not a full/live calendar.
+**No live race feed or approved production model is connected.** The synthetic forecast and fictional archive entry are still available. A separate **Experimental podium replay** runs the real saved development RandomForestClassifier on historical qualifying-rank inputs. It is clearly marked retrospective and unverified for production. The selector uses a small static calendar snapshot checked on **13 November 2026**: Las Vegas, Qatar and Abu Dhabi. Dates/start times come from the [official calendar](https://www.formula1.com/en/racing/2026) and [official local start times](https://www.formula1.com/en/latest/article/official-grand-prix-start-times-for-2026-f1-season-confirmed.2UgPfArqH76tzlOYh21jSG). Race dates are venue-local; timestamps are UTC. Refresh this fixture before a later demo. It is not a full/live calendar.
 
 The forecast page starts at **Awaiting qualifying data.** Change **Demo readiness scenario** to demonstrate qualifying-ready, official-grid-ready or missing-weather states. These scenarios do not report actual readiness. Practice is optional. An illustrative heuristic selects three drivers; no calibrated probabilities or predicted finishing positions are produced. Equal-sized cards display names alphabetically, never P1/P2/P3.
 
-The archive includes a **fictional Sample Grand Prix**, fictional result and a **2 / 3** match example. New saves remain pending until a matching result is supplied. Snapshots persist across local app restarts under ignored `data/saved_forecasts/`; download JSON for a portable copy. Hosted local storage may be ephemeral and must be replaced with durable shared storage for deployment. No official result ingestion or scheduler exists yet. The lap formula has no measured test error; the UI says so.
+The archive includes a **fictional Sample Grand Prix**, fictional result and a **2 / 3** match example. Academic saves remain pending until an independently sourced result is supplied for comparison. Snapshots persist across local app restarts under ignored `data/saved_forecasts/`; download JSON for a portable copy. Hosted local storage may be ephemeral and must be replaced with durable shared storage for deployment. Official classification comparison accepts a manually entered packet. The app does not retrieve or authenticate results. The lap formula has no measured test error; the UI says so.
 
 M3's modelling code and `integration_adapter.py` are included under `modelling/`. **Integration status** retains the fail-closed production bridge. The academic models have separate schemas, artifacts and pages. See [M3 handoff](docs/M3_HANDOFF.md) and [academic feature contracts](modelling/HISTORICAL_EXPERIMENTS.md).
 
+## Use a saved RF for an upcoming event
+
+1. Open **Podium forecast → Source-backed upcoming packet**, select the stage and download the blank JSON packet. Fill it manually and paste the result. **User-entered RF scenario** uses the same model and feature checks without source review or prospective archiving. Use **Experimental podium stages** for historical replays.
+2. Use an official schedule, complete qualifying-entry or final-start roster, final normal qualifying classification, qualifying-session air/track temperatures and observed rainfall. Supply pace gaps in seconds, rainfall as 0/1, and keep rank/gap null together for unclassified drivers. Practice is optional. Supply its source entry if any practice feature is available. Include all drivers in the stage roster, including pit-lane starters. Add grid slot and binary pit-lane status only post-grid. Pit-lane rows have a null slot.
+3. Each source entry records its HTTPS URL, latest observation time and publication time in UTC. Check these against the actual event documents. Every included source must be published by the cutoff, and inference and saving must occur before race start. A missing packet shows **Awaiting verified upcoming data**. The app validates the packet and timestamps mechanically. The operator checks authenticity and completeness.
+4. Save before race start. The local snapshot records the full packet, picks, scores, creation time, stage and SHA-256 model identity. Later, in **Forecast archive**, paste the separate FIA or Formula 1 classification packet using the same race ID, start time and driver numbers. A comparison leaves the snapshot intact.
+
+See the [event packet contract](docs/INTEGRATION.md#academic-event-packets) and [OpenF1 access documentation](https://openf1.org/docs/). Automatic live feeds, independently authenticated provenance and a real prospective event demonstration are pending.
+
 ## Historical academic results
 
-Both richer podium forests use 46 completed weekends in 2023–2024. Each averaged **1.80/3** correct picks across 10 test races versus **1.70/3** for its matched rank-only RF and the applicable rank heuristics. Post-qualifying average precision and Brier were slightly worse than rank-only. The lap Linear Regression averaged **2.72 s MAE** on 983 repeat-circuit test laps versus **2.44 s** for a training-only circuit mean. These retrospective scores are reported with scope, split and coverage in the [final acceptance record](delivery/FINAL_TWO_MODEL_ACCEPTANCE.md).
+Both richer podium forests use 46 completed weekends in 2023–2024. Each averaged **1.80/3** correct picks across 10 test races versus **1.70/3** for its matched rank-only RF and the applicable rank heuristics. Post-qualifying average precision and Brier were slightly worse than rank-only. The lap Linear Regression averaged **2.72 s MAE** on 983 repeat-circuit test laps versus **2.44 s** for a training-only circuit mean. The legacy marginal policy accepts 119/983 test laps. The current UI requires an observed circuit/compound/age combination and a temperature within that combination's 2023 range. It accepts 36/983, with MAE 1.439 s LR, 1.831 s circuit mean and 3.582 s global mean on those same rows. The 36-lap result characterizes three circuits only. [Frozen results](delivery/HELD_OUT_RESULTS.json) · [Supplemental comparisons, coverage and ablations](delivery/SUPPLEMENTAL_EVALUATION.json).
 
 ## Original rank-only replay
 
@@ -85,7 +95,7 @@ Behavior checks:
 
 | File | Purpose |
 | --- | --- |
-| `app.py` | Forecast/archive/lap demos, Integration status and three experimental workspaces |
+| `app.py` | Forecast and archive modes, lap demo, Integration status and three experimental workspaces |
 | `f1_dashboard/ui.py`, `assets/` | Shared UI components, theme, original illustration and local fonts/licenses |
 | `f1_dashboard/demo.py` | Replaceable calendar, synthetic inputs and archive/result fixtures |
 | `f1_dashboard/predictions.py` | Replaceable demo prediction functions |

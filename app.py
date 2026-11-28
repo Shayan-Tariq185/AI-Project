@@ -22,6 +22,18 @@ ui.topline(page)
 if page == "Podium forecast":
     ui.hero("01 / RACE FORECAST", "Read the race.", "Call the podium.",
             "Qualifying pace. Session weather. Starting grid. Explore the three-driver podium set, in any finishing order.")
+    mode = st.selectbox("Forecast input mode", ["Synthetic demo", "Source-backed upcoming packet",
+                                               "User-entered RF scenario"], key="forecast_mode")
+    if mode != "Synthetic demo":
+        try:
+            from f1_dashboard import forecast_page
+        except ImportError:
+            st.error("Install requirements-models.txt to enable saved RF inference.")
+        else:
+            forecast_page.render(st, prospective=mode == "Source-backed upcoming packet")
+        ui.footer(experimental=True, packet=True)
+        st.stop()
+    st.session_state.pop("academic_forecast", None)
     st.caption("Real calendar entries · demo readiness, inputs and outputs. Scenarios do not report live race status.")
     races = demo.upcoming_races()
     if not races:
@@ -86,7 +98,7 @@ if page == "Podium forecast":
 elif page == "Forecast archive":
     ui.hero("02 / FORECAST ARCHIVE", "Before the lights.", "After the flag.",
             "The original call, on the record. Revisit saved forecasts and compare the three-driver set with the actual podium.")
-    st.info("DEMO archive · the Sample Grand Prix and its actual podium are fictional. New saves await a matching result.")
+    st.info("Local archive for synthetic and experimental forecasts. The Sample Grand Prix and its result are fictional.")
     try:
         records, errors = archive.load_snapshots()
     except OSError as error:
@@ -100,11 +112,15 @@ elif page == "Forecast archive":
                             key="archive_record")
     record = records[selected]
     st.subheader(record["race"]["name"])
-    ui.picks_cards(record["picks"], record["driver_names"])
+    ui.picks_cards(record["picks"], record["driver_names"], experimental=not record["demo"])
     st.caption(f"Mode: {record['mode']} · Model: {record['model_version']}")
     st.caption(f"Created {record['created_at_utc']} · Input cutoff {record['cutoff_utc']}")
-    result = demo.DEMO_RESULTS.get(record["race"]["race_id"])
-    if result:
+    result = demo.DEMO_RESULTS.get(record["race"]["race_id"]) if record["demo"] else None
+    if not record["demo"]:
+        from f1_dashboard import forecast_page
+
+        forecast_page.render_result(st, record)
+    elif result:
         st.metric("Podium picks matched (any order)", f"{matched_picks(record['picks'], result['podium'])} / 3")
         st.write("Actual podium — fictional demo result")
         st.write(" · ".join(f"P{position}: {code}" for position, code in enumerate(result["podium"], start=1)))
@@ -119,7 +135,7 @@ elif page == "Forecast archive":
 elif page == "Integration status":
     ui.hero("04 / TEAM GARAGE", "Built to connect.", "Ready for handoff.",
             "A clear view of model deliveries and the data needed to move from the prototype to real predictions.")
-    st.warning("Approved production-model inference is not enabled. The forecast and lap-estimator screens still use demo functions.")
+    st.warning("Approved production-model inference is not enabled. The main forecast offers a separate academic packet mode. The original synthetic forecast and lap formula remain available.")
     st.info("Experimental podium replay runs the historical rank-only RF. Experimental podium stages and Experimental lap regression use separate academic artifacts.")
     ui.section("Model delivery", "File presence / not approval")
     model_rows = m3_bridge.artifact_status()
@@ -143,9 +159,12 @@ elif page == "Experimental podium replay":
     experimental_page.render(st)
 
 elif page in {"Experimental podium stages", "Experimental lap regression"}:
-    from f1_dashboard import historical_page
-
-    historical_page.render(st, "lap" if page == "Experimental lap regression" else "podium")
+    try:
+        from f1_dashboard import historical_page
+    except ImportError:
+        st.error("Install requirements-models.txt to enable academic inference.")
+    else:
+        historical_page.render(st, "lap" if page == "Experimental lap regression" else "podium")
 
 else:
     ui.hero("03 / LAP-TIME LAB", "Every millisecond.", "A little clearer.",

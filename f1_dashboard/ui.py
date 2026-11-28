@@ -97,6 +97,8 @@ def pipeline_cards(rows):
     st.html('<div class="pipeline-grid">' + "".join(cards) + '</div>')
 
 
-def footer(*, experimental=False):
+def footer(*, experimental=False, packet=False):
     scope = "HISTORICAL ACADEMIC INFERENCE" if experimental else "DEMO INPUTS &amp; OUTPUTS · NOT LIVE"
+    if packet:
+        scope = "EXPERIMENTAL EVENT PACKET INFERENCE"
     st.html(f'<footer class="apex-footer"><span><strong>APEX</strong> &nbsp; / &nbsp; AI2002</span><span>QUALIFYING → GRID → PODIUM</span><span>{scope}</span></footer>')

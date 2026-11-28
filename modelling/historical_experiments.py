@@ -18,6 +18,7 @@ from sklearn.metrics import (average_precision_score, brier_score_loss, f1_score
 from sklearn.pipeline import Pipeline, make_pipeline
 from sklearn.preprocessing import OneHotEncoder, PolynomialFeatures, StandardScaler
 
+from modelling.supplemental_evaluation import evaluate_lap_support, joint_lap_support, rf_comparison
 from modelling.historical_data import DATA, KEYS, LAP_FEATURES, RF_FEATURES, build_tables, digest
 
 
@@ -90,6 +91,16 @@ def train_rf(stage, frame, output):
         models[name] = best[3]
         tuning[name] = {"selected": [best[0], best[1]],
                         "candidates": [{"depth": d, "leaf": l, **m} for d, l, m, _ in candidates]}
+    # Freeze the full model's validation-selected settings for every ablation.
+    depth, leaf = tuning["rich_rf"]["selected"]
+    omitted = {"without_practice": {"practice_gap_seconds"},
+               "without_weather": {f for f in features if f.endswith(("temp_c", "rainfall"))}}
+    if stage == "post_grid":
+        omitted["without_grid"] = {"grid_position", "pit_lane"}
+    ablations = {}
+    for name, drop in omitted.items():
+        inputs = [field for field in features if field not in drop]
+        ablations[name] = (inputs, forest(depth, leaf).fit(train[inputs], train.podium))
     results = {}
     for split in ("validation", "test"):
         rows = splits[split].copy()
@@ -104,6 +115,20 @@ def train_rf(stage, frame, output):
                 picks = top_flags(rows, field, True)
                 rows[f"{field}_pick"] = picks
                 results[split][field] = rf_metrics(rows, picks)
+        if split == "test":
+            evaluation_rows = rows.copy()
+            evaluation = results[split].copy()
+            for name, (inputs, model) in ablations.items():
+                scores = model.predict_proba(rows[inputs])[:, 1]
+                picks = top_flags(rows.assign(score=scores), "score", False)
+                evaluation_rows[f"{name}_pick"] = picks
+                evaluation[name] = rf_metrics(rows, picks, scores)
+            write_json(output / "supplemental_evaluation.json", {
+                **rf_comparison(evaluation_rows, evaluation),
+                "ablation_metrics": {name: evaluation[name] for name in ablations},
+                "ablation_inputs": {name: inputs for name, (inputs, _) in ablations.items()},
+                "fixed_depth_leaf": [depth, leaf],
+            })
         rows.to_csv(output / f"{split}_predictions.csv", index=False)
     frame[KEYS + ["race_start_utc", "driver_name", *features]].to_csv(output / "inputs.csv", index=False)
     frame[KEYS + ["podium"]].to_csv(output / "labels.csv", index=False)
@@ -139,6 +164,8 @@ def train_lr(frame, output):
         temp_min=("track_temperature_c", "min"), temp_max=("track_temperature_c", "max"),
         compounds=("compound", lambda series: sorted(set(series))),
     ).to_dict(orient="index")
+    joint = joint_lap_support(train)
+    coverage = {}
     candidates = []
     known_validation = validation.loc[validation.circuit.isin(support)]
     for quadratic in (False, True):
@@ -172,6 +199,12 @@ def train_lr(frame, output):
             "by_compound": {k: lr_metrics(g.duration_s, g.prediction_s) for k, g in evaluated.groupby("compound")},
         }
         rows.to_csv(output / f"{split}_predictions.csv", index=False)
+        coverage[split] = {
+            "legacy_marginal": evaluate_lap_support(rows, support),
+            "joint_ui": evaluate_lap_support(rows, support, joint=joint),
+        }
+    write_json(output / "supplemental_evaluation.json", coverage)
+    write_json(output / "joint_support.json", joint)
     return model, LAP_FEATURES, groups, results, tuning, support
 
 
@@ -217,7 +250,7 @@ def train(output):
                     "python": platform.python_version(), "dependencies": {k: version(k) for k in DEPENDENCIES},
                     "source_manifest_sha256": digest(DATA / "manifest.json"),
                     "hashes": {p.name: digest(p) for p in sorted(root.iterdir())
-                               if p.suffix in {".csv", ".joblib"}}}
+                               if p.suffix in {".csv", ".joblib", ".json"} and p.name != "metadata.json"}}
         write_json(root / "metadata.json", manifest)
         print(f"{stage}: {len(table)} source rows, race split {[len(s) for s in groups.values()]}", flush=True)
 

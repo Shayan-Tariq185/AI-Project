@@ -68,7 +68,7 @@ M3 tests generate synthetic evidence/models under ignored `modelling/.test-work/
 
 Do not silently choose a driver or drop driver_id from a fitted lap model. Preserve the four-input demo until the team agrees a model/context policy. M3 estimates conditional clean **normal practice flying-lap** duration, not race or qualifying pace.
 
-The current archive is explicitly demo-only. Before real saves, introduce a model-backed schema that retains canonical driver identities, input/translation context, model version, cutoff and evidence hashes. Qualifying/grid updates must remain separate snapshots. Display hypothetical and numeric-extrapolation flags on model-backed lap outputs, and populate UI categories/ranges from model metadata.
+The production archive handoff still requires canonical driver identities, input/translation context, model version, cutoff and evidence hashes. The separate academic archive accepts manually sourced experimental snapshots as described in docs/INTEGRATION.md. Qualifying/grid updates must remain separate snapshots. Display hypothetical and numeric-extrapolation flags on model-backed lap outputs, and populate UI categories/ranges from model metadata.
 
 The production M1/M3 bridge still does not feed the demo forecast or four-input lap screens. The independent experimental workspace runs the saved historical rank-only RF and remains physically and logically separate from approved Contract v2 model discovery.
 

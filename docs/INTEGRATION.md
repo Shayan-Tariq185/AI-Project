@@ -2,7 +2,7 @@
 
 This proposed contract is implemented by the prototype. Agree on feature definitions, transformations, missingness and units before substituting real adapters/models.
 
-**M3 merge update:** M3 now supplies its own contract-v2 pipelines. The differences from this original M1 proposal, optional callable bridge and remaining handoffs are documented in [M3_HANDOFF.md](M3_HANDOFF.md). In particular, M3 requires qualifying position/air temperature and a full driver/race context for lap inference. No production artifacts or model-backed dashboard forecasts are supplied yet.
+**M3 merge update:** M3 now supplies its own contract-v2 pipelines. The differences from this original M1 proposal, optional callable bridge and remaining handoffs are documented in [M3_HANDOFF.md](M3_HANDOFF.md). In particular, M3 requires qualifying position/air temperature and a full driver/race context for lap inference. Production artifacts and a certified production route remain pending. The separate academic path is described under Academic event packets.
 
 ## M2: upcoming-race adapter
 
@@ -56,7 +56,7 @@ Report held-out **MAE in seconds** as typical test error, plus test dates/groupi
 2. `RaceInputs` carries no result labels. The prototype checks timestamps and finite inputs; M2 remains responsible for row-level availability and complete-field coverage.
 3. Save an immutable snapshot with race identity, creation time, cutoff, qualifying/grid mode, model version, three driver IDs and exact input snapshot. Add source/data/artifact versions for real integration. Grid updates create new snapshots and preserve qualifying snapshots.
 4. Join official results only afterward. Compute set overlap (0–3), independent of order. Never regenerate historical predictions after seeing a result.
-5. Local JSON archives are ignored by Git and downloadable. A deployed shared app needs durable storage, concurrency handling, backups and retention. No official result ingestion or scheduler is connected yet.
+5. Local JSON archives are ignored by Git and downloadable. A deployed shared app needs durable storage, concurrency handling, backups and retention. The original production result adapter and scheduler are still open. The academic archive can compare a manually supplied official result.
 
 ## Integration acceptance examples
 
@@ -66,3 +66,23 @@ Report held-out **MAE in seconds** as typical test error, plus test dates/groupi
 - Input after cutoff or new inference after race start → rejected.
 - Saved NOR/LEC/VER vs actual VER/NOR/PIA → 2/3, original prediction preserved.
 - Invalid/unseen lap inputs → explicit validation, no silent default estimate.
+
+## Academic event packets
+
+The primary forecast page supports manual, source-backed academic RF inference via `f1_dashboard/academic_forecast.py`. This route uses the historical sklearn packages. The older Contract v2 production adapter and approval gates are unchanged.
+
+| Field | Contract |
+|---|---|
+| `schema`, `stage` | `apex-event-v1` and either `post_qualifying` or `post_grid`. Grid fields are rejected in qualifying mode. |
+| `race` | `race_id`, `name`, `circuit`, `local_date` (YYYY-MM-DD), `start_utc`. Reuse the same event ID and UTC start in result comparisons. |
+| `cutoff_utc` | Latest information allowed. UTC with Z or +00:00. Prospective forecasts run at or after cutoff and strictly before start. |
+| `entrant_numbers`, `drivers` | Declared complete roster and exactly one row per driver. Supported size 18–22. A number is an event-scoped identity. Use the publicly declared qualifying roster or final start roster respectively. |
+| Entrant fields | `driver_number`, `driver_name`, `qualifying_position`, `qualifying_gap_seconds`, `practice_gap_seconds`. An unclassified entrant has null qualifying rank and gap. Optional practice uses the best eligible final normal practice lap relative to the session best. |
+| Grid entrant fields | `grid_position` and binary `pit_lane`. Use a null slot for pit-lane starters and unique positive slots otherwise. Account for confirmed withdrawals when preparing the final roster. |
+| `weather` | Qualifying and practice keys ending `_air_temp_c`, `_track_temp_c`, `_rainfall`. Use session medians and whether any rain was observed. All three qualifying fields are required. Unknown practice values are null. |
+| `sources` | Required keys `schedule`, `roster`, `qualifying`, `qualifying_weather`, plus `grid` post-grid and `practice` when any practice feature is supplied. Each contains `url`, `observed_through_utc`, `published_utc`. Use official FIA or Formula 1 links for schedule and final grid. Use timestamped evidence as actually available before the cutoff. |
+| Independent result | JSON fields `race_id`, `start_utc`, `published_utc`, `source_url`, and `podium` (three driver numbers in official finishing order). Use the separate FIA or Formula 1 classification after publication. The archive shows unordered overlap without altering the save. |
+
+The app checks consistency, availability order and source domains where required. It neither downloads source documents nor authenticates operator assertions. Confirm observation windows, roster, publication times, revisions and correct document identity independently. Do not substitute archived values for missing contemporary evidence. OpenF1 documents authenticated live access. An access token and a verified complete event packet were unavailable for this milestone. [OpenF1 API](https://openf1.org/docs/) · [FIA decision documents](https://www.fia.com/documents/champions).
+
+The user-entered scenario mode accepts the same feature packet, allows an empty sources object and cannot save a prospective forecast. Archived model replays use a separate route. Local academic snapshots publish a complete JSON file without overwriting an existing snapshot, using a same-directory hard link on the local filesystem.

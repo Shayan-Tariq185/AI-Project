@@ -10,9 +10,9 @@ We found no official course brief or rubric in the checkout. The evaluation foll
 
 ## Architecture and model flow
 
-![Architecture diagram](architecture.png)
+![Figure 1. APEX team architecture diagram based on the code and archived sources [1–2].](architecture.png)
 
-Public archives supply qualifying, practice laps and session weather. The Formula 1 official starting-grid archive supplies grid positions and notes. Race classifications contribute the podium label only. The build verifies source integrity, creates stage-specific inputs, partitions entire weekends, fits preprocessing and estimators on 2023, selects using early 2024, and scores late 2024. Hash-checked local packages feed the experimental pages. M1’s synthetic demo functions and the Contract v2 integration bridge are separate paths.
+F1Archive [1] supplies qualifying, practice laps and session weather. The Formula 1 official starting-grid archive [2] supplies grid positions and notes. Race classifications contribute the podium label only. The build verifies source integrity, creates stage-specific inputs, partitions entire weekends, fits preprocessing and estimators on 2023, selects using early 2024, and scores late 2024. Hash-checked local packages feed the experimental pages. M1’s synthetic demo functions and the Contract v2 integration bridge are separate paths.
 
 ## Data, schema and preprocessing
 
@@ -51,9 +51,22 @@ The lap pipeline one-hot encodes circuit and compound and scales numeric inputs 
 | Matched qualifying-rank RF, post-grid | 1.70 | 0% | 0.5977 | 0.08144 | 0.567 / 0.567 / 0.567 |
 | Qualifying and grid rules, where applicable | 1.70 | 0% | — | — | 0.567 / 0.567 / 0.567 |
 
-Each model selects exactly three drivers. The richer models each match one more driver across the ten test races. Post-qualifying AP and Brier are slightly worse than rank-only, while post-grid is slightly better on both. This is a small retrospective sample with uncalibrated scores and mixed evidence for a general improvement. Per-race results and predictions are exported alongside each artifact.
+Each model selects exactly three drivers. The richer models each match one more driver across the ten test races. Post-qualifying AP and Brier are slightly worse than rank-only, while post-grid is slightly better on both. This is a small retrospective sample with uncalibrated scores and mixed evidence for a general improvement. The paired race bootstrap (10,000 draws, seed 42) gives a descriptive 95% percentile interval of 0.00 to 0.30 hits per race for each richer RF versus its matched RF, with one win, nine ties and a two-sided sign-test p value of 1.0. The interval is unstable with ten races and one non-tie. Neither stage establishes an improvement out of sample.
+
+In São Paulo both richer forests and matched RFs picked Norris, Russell and Tsunoda. Verstappen, Ocon and Gasly actually finished in the top three. In Qatar all four RFs picked Verstappen, Norris and Russell, with only Verstappen matching the actual set of Verstappen, Leclerc and Piastri. The models inherited the matched RF's misses on these events. Pre-race pace and conditions cannot capture in-race incidents, timing or strategy.
+
+| Omitted inputs | Post-qualifying hits/race | Post-grid hits/race |
+|---|---|---|
+| None | 1.80 | 1.80 |
+| Practice gap | 1.80 | 1.80 |
+| All session weather | 1.80 | 1.80 |
+| Grid slot and pit-lane flag | Not applicable | 1.90 |
+
+Ablations use the same stage roster and split, validation-selected full-model depth and leaf size, and training-only fits. “Practice gap” retains practice weather. “All session weather” removes both qualifying and practice weather. The grid ablation retains the post-grid roster, so it does not represent a post-qualifying workflow. These comparisons are descriptive and do not identify causal feature effects. The supplemental evaluation JSON records matched picks, baseline comparisons and score metrics for all ten races.
 
 ## Held-out lap evaluation
+
+All repeat-circuit test laps (983, nine weekends).
 
 | Estimator | MAE (s) | RMSE (s) | R² | Median absolute error (s) | Bias, predicted − actual (s) |
 |---|---|---|---|---|---|
@@ -61,7 +74,15 @@ Each model selects exactly three drivers. The richer models each match one more 
 | Training circuit mean | 2.438 | 3.031 | 0.884 | 2.142 | +2.283 |
 | Training global mean | 7.257 | 8.926 | −0.006 | 7.207 | −0.691 |
 
-Regression improves on the global mean and trails the circuit mean on MAE, RMSE and R². It tends to overpredict durations. Pooled test absolute error at the 90th percentile is 6.60 seconds. This empirical error context is shown in the app. It does not establish an individual prediction interval.
+Regression improves on the global mean and trails the circuit mean on MAE, RMSE and R². It tends to overpredict durations. Pooled test absolute error at the 90th percentile is 6.60 seconds. This empirical error context is shown in the app. The P90 is descriptive, without individual prediction coverage. Seven of nine within-circuit R² values are negative, indicating poorer squared error than the held-out within-circuit mean reference used by R². That reference differs from the deployable 2023 circuit-mean baseline. Pooled R² also credits between-circuit differences in lap length.
+
+| Evaluation cohort | Accepted / total | LR MAE / RMSE (s) | Circuit mean MAE / RMSE (s) | Global mean MAE / RMSE (s) |
+|---|---|---|---|---|
+| All repeat-circuit test | 983 / 983 | 2.721 / 3.525 | 2.438 / 3.031 | 7.257 / 8.926 |
+| Legacy circuit-wide ranges | 119 / 983 | 2.075 / 2.384 | 2.077 / 2.393 | 7.133 / 8.296 |
+| Current UI-supported subset | 36 / 983 | 1.439 / 1.733 | 1.831 / 2.273 | 3.582 / 5.342 |
+
+The current form accepts an observed training circuit, dry compound and integer tyre age combination. Temperature must lie inside the observed training bounds for that exact combination. Interpolation within the interval is allowed, including for sparsely sampled combinations. The policy uses only 2023 training support and performs no refit. It accepts only 3.7% of test laps: Austin 2, Singapore 15 and Yas Marina 19. Legacy limits excluded 864 laps, including 860 temperature violations with overlapping reasons. The joint policy excludes 947 laps. Reports use identical accepted rows for each estimator; the subset cannot characterize results across the entire test set. Validation covers 27/871 repeat-circuit laps with the joint policy and 124/871 under the legacy policy. Unseen-circuit validation has 344 laps and global-mean MAE of 11.542 s; LR abstains.
 
 | Compound | Test laps | MAE (s) | RMSE (s) | Bias (s) |
 |---|---|---|---|---|
@@ -69,27 +90,33 @@ Regression improves on the global mean and trails the circuit mean on MAE, RMSE 
 | MEDIUM | 391 | 3.19 | 4.15 | +3.00 |
 | SOFT | 412 | 1.96 | 2.51 | +1.61 |
 
-| Circuit | Laps | MAE (s) |
-|---|---|---|
-| Austin | 175 | 2.75 |
-| Baku | 29 | 1.18 |
-| Interlagos | 180 | 1.00 |
-| Las Vegas | 46 | 1.30 |
-| Lusail | 175 | 6.74 |
-| Mexico City | 112 | 2.75 |
-| Monza | 101 | 1.06 |
-| Singapore | 79 | 2.33 |
-| Yas Marina Circuit | 86 | 1.64 |
+| Circuit | Test laps | UI accepted | LR MAE (s) | Train circuit MAE (s) | LR bias (s) |
+|---|---|---|---|---|---|
+| Austin | 175 | 2 | 2.75 | 2.37 | +2.67 |
+| Baku | 29 | 0 | 1.18 | 1.63 | +0.66 |
+| Interlagos | 180 | 0 | 1.00 | 1.29 | +0.46 |
+| Las Vegas | 46 | 0 | 1.30 | 1.60 | +0.55 |
+| Lusail | 175 | 0 | 6.74 | 5.23 | +6.74 |
+| Mexico City | 112 | 0 | 2.75 | 1.78 | +2.75 |
+| Monza | 101 | 0 | 1.06 | 2.01 | +0.47 |
+| Singapore | 79 | 15 | 2.33 | 2.32 | +2.24 |
+| Yas Marina Circuit | 86 | 19 | 1.64 | 1.50 | +1.63 |
+
+Lusail dominates the large overprediction tail, with +6.74 s signed LR bias and 6.74 s MAE versus 5.23 s circuit-mean MAE. All 175 laps miss the UI support. Lusail's training temperatures were 38.2–40.7 °C versus 24.5–25.9 °C on test. Baku, Interlagos, Las Vegas, Mexico City and Monza also had disjoint temperature ranges. This supports an observed shift in the captured sessions. It does not identify the cause of the shift. These residuals do not isolate a causal temperature or tyre effect.
 
 ## Dashboard and acceptance
 
-![Random Forest podium replay in APEX](screenshots/podium.png)
+![Figure 2. Dutch GP 2024 post-qualifying replay. Source: APEX browser capture from the fitted model.](screenshots/podium.png)
+
+![Figure 3. Dutch GP 2024 post-grid replay. Source: APEX browser capture from the fitted model.](screenshots/podium_grid.png)
 
 Users select a historical weekend and stage, edit pace, weather or eligible grid data and run prediction. Driver identities stay fixed to the historical roster. The actual podium is disclosed after inference. Artifact failures surface in the page without substituted predictions.
 
-![Practice-lap inference in APEX](screenshots/lap.png)
+![Figure 4. Austin dry practice inference. Source: APEX browser capture from the fitted model.](screenshots/lap.png)
 
-Users select a supported circuit/compound and provide tyre age and temperature within observed marginal bounds. Results display in seconds and mm:ss.sss. Qualifying and race laps, wet conditions and unseen circuit layouts are outside this model’s evaluated scope.
+Users select a supported circuit/compound and provide tyre age and temperature within the observed joint training support. Results display in seconds and mm:ss.sss. Qualifying and race laps, wet conditions and unseen circuit layouts are outside this model’s evaluated scope.
+
+The primary Podium forecast offers source-backed upcoming packet entry and a separate user-entered RF scenario, alongside the preserved synthetic demo. The packet requires a full stage roster, qualifying pace gap and rank and qualifying-session weather. Post-grid also requires a published final grid and pit-lane disposition. Practice is optional with provenance for any supplied values. Operator-provided observation and publication times must be at or before the cutoff, and inference and saving must precede race start. An independent operator-supplied FIA or Formula 1 result packet can be compared later without editing the original snapshot. Network retrieval, official source authentication and a prospective race demonstration remain open. Scenarios and retrospective replays cannot be archived as upcoming forecasts.
 
 Acceptance covered the original dashboard and gates, actual model inference in Streamlit AppTest, hash tamper rejection, whole-weekend chronology, the M2 validator and M3 adapter/model tests. The acceptance record lists exact runs and clean-build evidence. [Final two-model acceptance](FINAL_TWO_MODEL_ACCEPTANCE.md)
 
@@ -101,6 +128,6 @@ The source snapshot, code, saved model paths, recorded test predictions and buil
 
 ## Source references
 
-- F1Archive public API, session timing, weather, qualifying, and classification records. [API reference](https://f1archive.org/api/docs)
-- Formula 1 official historical starting grids, linked from the results index. [2023 index](https://www.formula1.com/en/results/2023/races) · [2024 index](https://www.formula1.com/en/results/2024/races)
-- OpenF1 data definitions used by the original M2 handoff. [OpenF1 documentation](https://openf1.org/docs/)
+- [1] F1Archive public API, session timing, weather, qualifying, and classification records. [API reference](https://f1archive.org/api/docs)
+- [2] Formula 1 official historical starting grids, linked from the results index. [2023 index](https://www.formula1.com/en/results/2023/races) · [2024 index](https://www.formula1.com/en/results/2024/races)
+- [3] OpenF1 data definitions used by the original M2 handoff. [OpenF1 documentation](https://openf1.org/docs/)
