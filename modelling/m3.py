@@ -222,8 +222,11 @@ def _fit(data, stage):
     return pipeline(stage).fit(data[features(stage)], data[TARGET])
 
 
-def train(data, grid_verified=False):
-    """Train two fixed Random Forests on approved handoffs; never tune on test."""
+def train(data, grid_verified=False, *, stage=None):
+    """Train both stages by default, or one explicitly selected approved stage."""
+    if stage is not None:
+        features(stage)  # Validate the stage before processing data or creating files.
+    selected_stages = STAGES if stage is None else (stage,)
     if not {'race_id', 'race_date', TARGET}.issubset(data.columns):
         raise ValueError('training requires race_id, race_date and is_podium_actual')
     if not data[TARGET].isin([0, 1]).all():
@@ -242,13 +245,13 @@ def train(data, grid_verified=False):
     reviewed = data.copy()
     reviewed.attrs['grid_verified'] = grid_verified
     handoffs = {}
-    # Complete review/schema checks for both stages before fitting/writing anything.
-    for stage in STAGES:
+    # Check every requested handoff before fitting or writing anything.
+    for selected in selected_stages:
         for _, group in reviewed.groupby('race_id'):
-            validate(_race(reviewed, group), stage)
-        handoffs[stage] = verify_handoff(reviewed, stage, features(stage), training=True)
+            validate(_race(reviewed, group), selected)
+        handoffs[selected] = verify_handoff(reviewed, selected, features(selected), training=True)
         initial = reviewed[reviewed.race_id.isin(groups[0].index)]
-        empty = [c for c in features(stage) if initial[c].isna().all()]
+        empty = [c for c in features(selected) if initial[c].isna().all()]
         if empty:
             raise ValueError(f'all-null training features require an explicit modeling decision: {empty}')
     report = {'contract_version': CONTRACT_VERSION, 'task': 'podium', 'model_name': MODEL_NAME,
@@ -256,21 +259,21 @@ def train(data, grid_verified=False):
                                  'start': str(g.min()), 'end': str(g.max())}
                              for k, g in zip(['train', 'validation', 'test'], groups)}}
     ARTIFACTS.mkdir(parents=True, exist_ok=True)
-    for stage in STAGES:
+    for selected in selected_stages:
         parts = [_race(reviewed, reviewed[reviewed.race_id.isin(g.index)]) for g in groups]
-        initial = _fit(parts[0], stage)
-        validation_metrics = evaluate(parts[1], stage, initial)
+        initial = _fit(parts[0], selected)
+        validation_metrics = evaluate(parts[1], selected, initial)
         history = _race(reviewed, pd.concat(parts[:2]))
-        model = _fit(history, stage)
-        test_metrics = evaluate(parts[2], stage, model)
+        model = _fit(history, selected)
+        test_metrics = evaluate(parts[2], selected, model)
         evaluation = {'model_name': MODEL_NAME, 'validation': validation_metrics, 'test': test_metrics}
-        path = ARTIFACTS / f'{stage}.joblib'
+        path = ARTIFACTS / f'{selected}.joblib'
         joblib.dump(model, path)
-        handoff = handoffs[stage]
-        model_version = f'podium-{stage}-v2-{sha256(path)[:16]}'
-        meta = {'contract_version': CONTRACT_VERSION, 'task': 'podium', 'stage': stage,
-                'stage_or_scope': stage, 'model_name': MODEL_NAME, 'model_version': model_version,
-                'features': features(stage), 'training_race_cutoff': str(groups[1].max()),
+        handoff = handoffs[selected]
+        model_version = f'podium-{selected}-v2-{sha256(path)[:16]}'
+        meta = {'contract_version': CONTRACT_VERSION, 'task': 'podium', 'stage': selected,
+                'stage_or_scope': selected, 'model_name': MODEL_NAME, 'model_version': model_version,
+                'features': features(selected), 'training_race_cutoff': str(groups[1].max()),
                 'versions': versions(), 'partitions': report['partitions'],
                 'training_handoff_ids': [handoff['handoff_id']],
                 'source_hashes': handoff['source_hashes'], 'handoff_sha256': handoff['handoff_sha256'],
@@ -278,26 +281,40 @@ def train(data, grid_verified=False):
                 'preprocessing': {'numeric': 'training-only median imputation', 'scaling': None,
                                   'categorical_features': []},
                 'supported_domains': {'circuit': None, 'driver': None, 'compound': None},
-                'numeric_training_ranges': {c: {'min': float(history[c].min()), 'max': float(history[c].max())} for c in features(stage)},
+                'numeric_training_ranges': {c: {'min': float(history[c].min()), 'max': float(history[c].max())} for c in features(selected)},
                 'forest_parameters': FOREST_PARAMETERS, 'random_seed': 42,
                 'evaluation': evaluation, 'artifact_sha256': sha256(path)}
         path.with_suffix('.json').write_text(json.dumps(meta, indent=2, allow_nan=False), encoding='utf-8')
-        report[stage] = evaluation
+        report[selected] = evaluation
         for _, group in parts[2].groupby('race_id'):
             race = _race(reviewed, group).drop(columns=[TARGET])
-            pd.testing.assert_frame_equal(score(race, stage, model), predict_podium(race, stage))
-    (ARTIFACTS / 'evaluation.json').write_text(json.dumps(report, indent=2, allow_nan=False), encoding='utf-8')
+            pd.testing.assert_frame_equal(score(race, selected, model), predict_podium(race, selected))
+    evaluation_name = 'evaluation.json' if stage is None else f'{stage}_evaluation.json'
+    (ARTIFACTS / evaluation_name).write_text(json.dumps(report, indent=2, allow_nan=False), encoding='utf-8')
     return report
 
 
-if __name__ == '__main__':
+def main(argv=None):
     import argparse
+
     parser = argparse.ArgumentParser(description='Train contract-v2 podium Random Forests from M2-approved history')
     parser.add_argument('csv', help='Training-workflow table including race_date and separate-label join')
+    parser.add_argument('--stage', choices=STAGES, help='Train one approved stage. Default: train both stages.')
     parser.add_argument('--grid-verified', action='store_true', help='Explicit M2 grid attestation; approved hashed handoffs are also required')
-    parser.add_argument('--post-qualifying-handoff', required=True)
-    parser.add_argument('--post-grid-handoff', required=True)
-    args = parser.parse_args()
+    parser.add_argument('--post-qualifying-handoff')
+    parser.add_argument('--post-grid-handoff')
+    args = parser.parse_args(argv)
+    handoffs = {'post_qualifying': args.post_qualifying_handoff, 'post_grid': args.post_grid_handoff}
+    selected = STAGES if args.stage is None else (args.stage,)
+    for stage in selected:
+        if not handoffs[stage]:
+            parser.error(f'--{stage.replace("_", "-")}-handoff is required for {stage}')
+    if 'post_grid' in selected and not args.grid_verified:
+        parser.error('--grid-verified is required when training post_grid')
     data = pd.read_csv(args.csv)
-    data.attrs['m2_handoffs'] = {'post_qualifying': args.post_qualifying_handoff, 'post_grid': args.post_grid_handoff}
-    print(json.dumps(train(data, args.grid_verified), indent=2))
+    data.attrs['m2_handoffs'] = {stage: handoffs[stage] for stage in selected}
+    print(json.dumps(train(data, args.grid_verified, stage=args.stage), indent=2))
+
+
+if __name__ == '__main__':
+    main()

@@ -1,0 +1,26 @@
+{
+  "unresolved_issues": [
+    "Actual production cutoff, identity and cutoff-eligible roster need M2 attestation",
+    "Qualifying weather publication is unproven",
+    "Practice lap validity and timing-source gaps require disposition",
+    "Null gaps require reviewed absence or supported source",
+    "Per-field availability, raw anchors and reviewer signoff pending"
+  ],
+  "candidate_rows": 239,
+  "candidate_weekends": 12,
+  "approved_weekends": 0,
+  "quarantined_weekends": [
+    "2024_bahrain_gp",
+    "2024_saudi_arabia_gp",
+    "2024_australia_gp",
+    "2024_japan_gp",
+    "2024_china_gp",
+    "2024_monaco_gp",
+    "2024_canada_gp",
+    "2024_spain_gp",
+    "2024_austria_gp",
+    "2024_great_britain_gp",
+    "2024_belgium_gp",
+    "2024_singapore_gp"
+  ]
+}

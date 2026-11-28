@@ -1,0 +1,13 @@
+race_id,candidate_podium_cars,fia_final_podium_matches,fia_classified_position_conflict_cars
+2024_australia_gp,4;16;55,True,
+2024_austria_gp,55;63;81,True,
+2024_bahrain_gp,1;11;55,True,
+2024_belgium_gp,16;44;81,True,
+2024_canada_gp,1;4;63,True,
+2024_china_gp,1;4;11,True,
+2024_great_britain_gp,1;4;44,True,
+2024_japan_gp,1;11;55,True,
+2024_monaco_gp,16;55;81,True,
+2024_saudi_arabia_gp,1;11;16,True,
+2024_singapore_gp,1;4;81,True,
+2024_spain_gp,1;4;44,True,

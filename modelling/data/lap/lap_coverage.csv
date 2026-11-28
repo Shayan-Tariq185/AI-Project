@@ -1,0 +1,9 @@
+race_id,session_key,session_name,raw_laps,opening_lap,pit_out,pit_in,flagged,deleted,wet,invalid_target,no_stint_match,missing_weather,accepted,slow_lap_115pct,slow_lap_107pct,unverified_flag_window_laps,flag_windows,unclosed_flag_windows,outlier_policy
+2024_australia_gp,9483,Practice 3,397,19,67,45,4,0,0,19,0,0,243,109,133,0,3,1,retain_slow_laps; mark for M3 review
+2024_bahrain_gp,9467,Practice 3,311,20,64,54,0,0,0,2,0,0,171,82,90,0,0,0,retain_slow_laps; mark for M3 review
+2024_canada_gp,9526,Practice 3,578,20,74,57,19,0,0,21,0,0,387,134,241,0,8,1,retain_slow_laps; mark for M3 review
+2024_china_gp,9663,Practice 1,453,20,51,47,0,0,0,0,0,0,335,123,174,0,1,0,retain_slow_laps; mark for M3 review
+2024_japan_gp,9491,Practice 3,435,20,56,52,16,0,0,1,0,0,290,95,192,0,2,0,retain_slow_laps; mark for M3 review
+2024_monaco_gp,9518,Practice 3,496,20,53,43,57,0,0,22,0,0,301,165,175,0,8,1,retain_slow_laps; mark for M3 review
+2024_saudi_arabia_gp,9475,Practice 3,280,20,44,32,0,0,0,1,0,0,183,87,91,0,3,0,retain_slow_laps; mark for M3 review
+2024_spain_gp,9534,Practice 3,371,20,78,65,0,0,0,2,0,0,206,73,121,0,0,0,retain_slow_laps; mark for M3 review

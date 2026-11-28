@@ -1,0 +1,9 @@
+race_id,round,openf1_race_rows,openf1_grid_rows,openf1_quali_rows,jolpica_race_available,jolpica_quali_available,mismatch_count
+2024_australia_gp,3,19,19,19,True,True,0
+2024_bahrain_gp,1,20,20,20,True,True,0
+2024_canada_gp,9,20,20,20,True,True,0
+2024_china_gp,5,20,20,20,True,True,0
+2024_japan_gp,4,20,20,20,True,True,0
+2024_monaco_gp,8,20,20,20,True,True,0
+2024_saudi_arabia_gp,2,20,20,20,True,True,0
+2024_spain_gp,10,20,20,20,True,True,0

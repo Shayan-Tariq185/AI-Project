@@ -33,7 +33,7 @@ def brand():
 
 
 def sidebar_note():
-    st.html('<div class="sidebar-note"><span class="apex-pill">DEMO ENVIRONMENT</span><p>Synthetic session data. Illustrative predictions. No live inputs or trained models connected.</p><div class="sidebar-signature">BUILT BY THE TEAM<br>M1 / SHAYAN · INTERFACE &amp; INTEGRATION</div></div>')
+    st.html('<div class="sidebar-note"><span class="apex-pill">DEMO / EXPERIMENTAL</span><p>The forecast, archive and lap estimator use demo data. Experimental workspaces run historical podium and practice-lap models. Production inference is disabled.</p><div class="sidebar-signature">BUILT BY THE TEAM<br>M1 / SHAYAN · INTERFACE &amp; INTEGRATION</div></div>')
 
 
 def topline(page):
@@ -70,11 +70,12 @@ def readiness_cards(inputs):
     st.html('<div class="readiness-grid" aria-label="Demo data readiness">' + "".join(cards) + '</div>')
 
 
-def picks_cards(picks, names):
+def picks_cards(picks, names, *, experimental=False):
     cards = []
+    label = "Experimental podium pick" if experimental else "Demo podium pick"
     for code in sorted(picks, key=lambda value: names[value]):
         first, _, last = names[code].rpartition(" ")
-        cards.append(f'<article class="driver-card" aria-label="Demo podium pick: {escape(names[code], quote=True)}"><div class="driver-watermark" aria-hidden="true">{escape(code)}</div><small>DEMO PODIUM PICK / UNORDERED</small><div class="driver-first">{escape(first)}</div><div class="driver-last">{escape(last)}</div><div class="driver-bottom"><b>{escape(code)}</b><span>TOP-THREE SET</span></div></article>')
+        cards.append(f'<article class="driver-card" aria-label="{label}: {escape(names[code], quote=True)}"><div class="driver-watermark" aria-hidden="true">{escape(code)}</div><small>{label.upper()} / UNORDERED</small><div class="driver-first">{escape(first)}</div><div class="driver-last">{escape(last)}</div><div class="driver-bottom"><b>{escape(code)}</b><span>TOP-THREE SET</span></div></article>')
     st.html('<div class="driver-grid">' + "".join(cards) + '</div>')
 
 
@@ -96,5 +97,8 @@ def pipeline_cards(rows):
     st.html('<div class="pipeline-grid">' + "".join(cards) + '</div>')
 
 
-def footer():
-    st.html('<footer class="apex-footer"><span><strong>APEX</strong> &nbsp; / &nbsp; AI2002</span><span>QUALIFYING → GRID → PODIUM</span><span>DEMO INPUTS &amp; OUTPUTS · NOT LIVE</span></footer>')
+def footer(*, experimental=False, packet=False):
+    scope = "HISTORICAL ACADEMIC INFERENCE" if experimental else "DEMO INPUTS &amp; OUTPUTS · NOT LIVE"
+    if packet:
+        scope = "EXPERIMENTAL EVENT PACKET INFERENCE"
+    st.html(f'<footer class="apex-footer"><span><strong>APEX</strong> &nbsp; / &nbsp; AI2002</span><span>QUALIFYING → GRID → PODIUM</span><span>{scope}</span></footer>')

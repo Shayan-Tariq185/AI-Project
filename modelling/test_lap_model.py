@@ -259,6 +259,35 @@ def test_latest_weather_and_staleness_are_verified(make_data):
     lap_handoff.historical(lm.validate(data),lm.INPUT_COLUMNS)
 
 
+def test_a3_requires_dry_weather_and_only_flags_slow_laps(make_data):
+    data, _ = make_data()
+    path = Path(data.attrs['m2_handoff_path'])
+    weather_path = path.parent / 'weather.csv'
+    weather = pd.read_csv(weather_path)
+    weather.loc[0, 'rainfall'] = 1
+    weather.to_csv(weather_path, index=False)
+    update_record(data, 'weather.csv')
+    with pytest.raises(ValueError, match='A3 requires source-supported dry'):
+        lap_handoff.historical(lm.validate(data), lm.INPUT_COLUMNS)
+    assert lap_handoff.a3_review_flags(107.0, 100.0) == ['review_at_or_above_107_percent']
+    assert lap_handoff.a3_review_flags(115.0, 100.0) == [
+        'review_at_or_above_107_percent', 'review_at_or_above_115_percent']
+    assert lap_handoff.a3_review_flags(106.9, 100.0) == []
+
+
+def test_a2_rejects_conflicting_simultaneous_weather(make_data):
+    data, _ = make_data()
+    path = Path(data.attrs['m2_handoff_path'])
+    weather_path = path.parent / 'weather.csv'
+    weather = pd.read_csv(weather_path)
+    conflict = weather.iloc[[0]].copy()
+    conflict['track_temperature'] += 1
+    pd.concat([weather, conflict], ignore_index=True).to_csv(weather_path, index=False)
+    update_record(data, 'weather.csv')
+    with pytest.raises(ValueError, match='Conflicting simultaneous practice weather'):
+        lap_handoff.historical(lm.validate(data), lm.INPUT_COLUMNS)
+
+
 def test_future_lineage_and_bad_hash_are_rejected(make_data):
     data, _ = make_data()
     directory = Path(data.attrs['m2_handoff_path']).parent

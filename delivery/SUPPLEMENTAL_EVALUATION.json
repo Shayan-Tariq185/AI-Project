@@ -1,0 +1,5942 @@
+{
+  "post_qualifying": {
+    "per_race": {
+      "2024-abu-dhabi": {
+        "actual": [
+          4,
+          16,
+          55
+        ],
+        "driver_names": {
+          "4": "Lando NORRIS",
+          "81": "Oscar PIASTRI",
+          "55": "Carlos SAINZ",
+          "27": "Nico HULKENBERG",
+          "1": "Max VERSTAPPEN",
+          "10": "Pierre GASLY",
+          "63": "George RUSSELL",
+          "14": "Fernando ALONSO",
+          "77": "Valtteri BOTTAS",
+          "11": "Sergio PEREZ",
+          "22": "Yuki TSUNODA",
+          "30": "Liam LAWSON",
+          "18": "Lance STROLL",
+          "16": "Charles LECLERC",
+          "20": "Kevin MAGNUSSEN",
+          "23": "Alexander ALBON",
+          "24": "ZHOU Guanyu",
+          "44": "Lewis HAMILTON",
+          "43": "Franco COLAPINTO",
+          "61": "Jack DOOHAN"
+        },
+        "rich_rf": {
+          "picks": [
+            4,
+            55,
+            81
+          ],
+          "hits": 2
+        },
+        "rank_only_rf": {
+          "picks": [
+            4,
+            55,
+            81
+          ],
+          "hits": 2
+        },
+        "qualifying_position": {
+          "picks": [
+            4,
+            55,
+            81
+          ],
+          "hits": 2
+        },
+        "without_practice": {
+          "picks": [
+            4,
+            55,
+            81
+          ],
+          "hits": 2
+        },
+        "without_weather": {
+          "picks": [
+            4,
+            55,
+            81
+          ],
+          "hits": 2
+        }
+      },
+      "2024-azerbaijan": {
+        "actual": [
+          16,
+          63,
+          81
+        ],
+        "driver_names": {
+          "16": "Charles LECLERC",
+          "81": "Oscar PIASTRI",
+          "55": "Carlos SAINZ",
+          "11": "Sergio PEREZ",
+          "63": "George RUSSELL",
+          "1": "Max VERSTAPPEN",
+          "44": "Lewis HAMILTON",
+          "14": "Fernando ALONSO",
+          "43": "Franco COLAPINTO",
+          "23": "Alexander ALBON",
+          "50": "Oliver BEARMAN",
+          "22": "Yuki TSUNODA",
+          "27": "Nico HULKENBERG",
+          "18": "Lance STROLL",
+          "10": "Pierre GASLY",
+          "3": "Daniel RICCIARDO",
+          "4": "Lando NORRIS",
+          "77": "Valtteri BOTTAS",
+          "24": "ZHOU Guanyu",
+          "31": "Esteban OCON"
+        },
+        "rich_rf": {
+          "picks": [
+            16,
+            55,
+            81
+          ],
+          "hits": 2
+        },
+        "rank_only_rf": {
+          "picks": [
+            16,
+            55,
+            81
+          ],
+          "hits": 2
+        },
+        "qualifying_position": {
+          "picks": [
+            16,
+            55,
+            81
+          ],
+          "hits": 2
+        },
+        "without_practice": {
+          "picks": [
+            16,
+            55,
+            81
+          ],
+          "hits": 2
+        },
+        "without_weather": {
+          "picks": [
+            16,
+            55,
+            81
+          ],
+          "hits": 2
+        }
+      },
+      "2024-dutch": {
+        "actual": [
+          1,
+          4,
+          16
+        ],
+        "driver_names": {
+          "4": "Lando NORRIS",
+          "1": "Max VERSTAPPEN",
+          "81": "Oscar PIASTRI",
+          "63": "George RUSSELL",
+          "11": "Sergio PEREZ",
+          "16": "Charles LECLERC",
+          "14": "Fernando ALONSO",
+          "18": "Lance STROLL",
+          "10": "Pierre GASLY",
+          "23": "Alexander ALBON",
+          "55": "Carlos SAINZ",
+          "44": "Lewis HAMILTON",
+          "22": "Yuki TSUNODA",
+          "27": "Nico HULKENBERG",
+          "20": "Kevin MAGNUSSEN",
+          "3": "Daniel RICCIARDO",
+          "31": "Esteban OCON",
+          "77": "Valtteri BOTTAS",
+          "24": "ZHOU Guanyu",
+          "2": "Logan SARGEANT"
+        },
+        "rich_rf": {
+          "picks": [
+            1,
+            4,
+            81
+          ],
+          "hits": 2
+        },
+        "rank_only_rf": {
+          "picks": [
+            1,
+            4,
+            81
+          ],
+          "hits": 2
+        },
+        "qualifying_position": {
+          "picks": [
+            1,
+            4,
+            81
+          ],
+          "hits": 2
+        },
+        "without_practice": {
+          "picks": [
+            1,
+            4,
+            81
+          ],
+          "hits": 2
+        },
+        "without_weather": {
+          "picks": [
+            1,
+            4,
+            81
+          ],
+          "hits": 2
+        }
+      },
+      "2024-italian": {
+        "actual": [
+          4,
+          16,
+          81
+        ],
+        "driver_names": {
+          "4": "Lando NORRIS",
+          "81": "Oscar PIASTRI",
+          "63": "George RUSSELL",
+          "16": "Charles LECLERC",
+          "55": "Carlos SAINZ",
+          "44": "Lewis HAMILTON",
+          "1": "Max VERSTAPPEN",
+          "11": "Sergio PEREZ",
+          "23": "Alexander ALBON",
+          "27": "Nico HULKENBERG",
+          "14": "Fernando ALONSO",
+          "3": "Daniel RICCIARDO",
+          "20": "Kevin MAGNUSSEN",
+          "10": "Pierre GASLY",
+          "31": "Esteban OCON",
+          "22": "Yuki TSUNODA",
+          "18": "Lance STROLL",
+          "43": "Franco COLAPINTO",
+          "77": "Valtteri BOTTAS",
+          "24": "ZHOU Guanyu"
+        },
+        "rich_rf": {
+          "picks": [
+            4,
+            63,
+            81
+          ],
+          "hits": 2
+        },
+        "rank_only_rf": {
+          "picks": [
+            4,
+            63,
+            81
+          ],
+          "hits": 2
+        },
+        "qualifying_position": {
+          "picks": [
+            4,
+            63,
+            81
+          ],
+          "hits": 2
+        },
+        "without_practice": {
+          "picks": [
+            4,
+            63,
+            81
+          ],
+          "hits": 2
+        },
+        "without_weather": {
+          "picks": [
+            4,
+            63,
+            81
+          ],
+          "hits": 2
+        }
+      },
+      "2024-las-vegas": {
+        "actual": [
+          44,
+          55,
+          63
+        ],
+        "driver_names": {
+          "63": "George RUSSELL",
+          "55": "Carlos SAINZ",
+          "10": "Pierre GASLY",
+          "16": "Charles LECLERC",
+          "1": "Max VERSTAPPEN",
+          "4": "Lando NORRIS",
+          "22": "Yuki TSUNODA",
+          "81": "Oscar PIASTRI",
+          "27": "Nico HULKENBERG",
+          "44": "Lewis HAMILTON",
+          "31": "Esteban OCON",
+          "20": "Kevin MAGNUSSEN",
+          "24": "ZHOU Guanyu",
+          "43": "Franco COLAPINTO",
+          "30": "Liam LAWSON",
+          "11": "Sergio PEREZ",
+          "14": "Fernando ALONSO",
+          "23": "Alexander ALBON",
+          "77": "Valtteri BOTTAS",
+          "18": "Lance STROLL"
+        },
+        "rich_rf": {
+          "picks": [
+            10,
+            55,
+            63
+          ],
+          "hits": 2
+        },
+        "rank_only_rf": {
+          "picks": [
+            10,
+            55,
+            63
+          ],
+          "hits": 2
+        },
+        "qualifying_position": {
+          "picks": [
+            10,
+            55,
+            63
+          ],
+          "hits": 2
+        },
+        "without_practice": {
+          "picks": [
+            10,
+            55,
+            63
+          ],
+          "hits": 2
+        },
+        "without_weather": {
+          "picks": [
+            10,
+            55,
+            63
+          ],
+          "hits": 2
+        }
+      },
+      "2024-mexico-city": {
+        "actual": [
+          4,
+          16,
+          55
+        ],
+        "driver_names": {
+          "55": "Carlos SAINZ",
+          "1": "Max VERSTAPPEN",
+          "4": "Lando NORRIS",
+          "16": "Charles LECLERC",
+          "63": "George RUSSELL",
+          "44": "Lewis HAMILTON",
+          "20": "Kevin MAGNUSSEN",
+          "10": "Pierre GASLY",
+          "23": "Alexander ALBON",
+          "27": "Nico HULKENBERG",
+          "22": "Yuki TSUNODA",
+          "30": "Liam LAWSON",
+          "14": "Fernando ALONSO",
+          "18": "Lance STROLL",
+          "77": "Valtteri BOTTAS",
+          "43": "Franco COLAPINTO",
+          "81": "Oscar PIASTRI",
+          "11": "Sergio PEREZ",
+          "31": "Esteban OCON",
+          "24": "ZHOU Guanyu"
+        },
+        "rich_rf": {
+          "picks": [
+            1,
+            4,
+            55
+          ],
+          "hits": 2
+        },
+        "rank_only_rf": {
+          "picks": [
+            1,
+            4,
+            55
+          ],
+          "hits": 2
+        },
+        "qualifying_position": {
+          "picks": [
+            1,
+            4,
+            55
+          ],
+          "hits": 2
+        },
+        "without_practice": {
+          "picks": [
+            1,
+            4,
+            55
+          ],
+          "hits": 2
+        },
+        "without_weather": {
+          "picks": [
+            1,
+            4,
+            55
+          ],
+          "hits": 2
+        }
+      },
+      "2024-qatar": {
+        "actual": [
+          1,
+          16,
+          81
+        ],
+        "driver_names": {
+          "1": "Max VERSTAPPEN",
+          "63": "George RUSSELL",
+          "4": "Lando NORRIS",
+          "81": "Oscar PIASTRI",
+          "16": "Charles LECLERC",
+          "44": "Lewis HAMILTON",
+          "55": "Carlos SAINZ",
+          "14": "Fernando ALONSO",
+          "11": "Sergio PEREZ",
+          "20": "Kevin MAGNUSSEN",
+          "10": "Pierre GASLY",
+          "24": "ZHOU Guanyu",
+          "77": "Valtteri BOTTAS",
+          "22": "Yuki TSUNODA",
+          "18": "Lance STROLL",
+          "23": "Alexander ALBON",
+          "30": "Liam LAWSON",
+          "27": "Nico HULKENBERG",
+          "43": "Franco COLAPINTO",
+          "31": "Esteban OCON"
+        },
+        "rich_rf": {
+          "picks": [
+            1,
+            4,
+            63
+          ],
+          "hits": 1
+        },
+        "rank_only_rf": {
+          "picks": [
+            1,
+            4,
+            63
+          ],
+          "hits": 1
+        },
+        "qualifying_position": {
+          "picks": [
+            1,
+            4,
+            63
+          ],
+          "hits": 1
+        },
+        "without_practice": {
+          "picks": [
+            1,
+            4,
+            63
+          ],
+          "hits": 1
+        },
+        "without_weather": {
+          "picks": [
+            1,
+            4,
+            63
+          ],
+          "hits": 1
+        }
+      },
+      "2024-sao-paulo": {
+        "actual": [
+          1,
+          10,
+          31
+        ],
+        "driver_names": {
+          "4": "Lando NORRIS",
+          "63": "George RUSSELL",
+          "22": "Yuki TSUNODA",
+          "31": "Esteban OCON",
+          "30": "Liam LAWSON",
+          "16": "Charles LECLERC",
+          "23": "Alexander ALBON",
+          "81": "Oscar PIASTRI",
+          "14": "Fernando ALONSO",
+          "18": "Lance STROLL",
+          "77": "Valtteri BOTTAS",
+          "1": "Max VERSTAPPEN",
+          "11": "Sergio PEREZ",
+          "55": "Carlos SAINZ",
+          "10": "Pierre GASLY",
+          "44": "Lewis HAMILTON",
+          "50": "Oliver BEARMAN",
+          "43": "Franco COLAPINTO",
+          "27": "Nico HULKENBERG",
+          "24": "ZHOU Guanyu"
+        },
+        "rich_rf": {
+          "picks": [
+            4,
+            22,
+            63
+          ],
+          "hits": 0
+        },
+        "rank_only_rf": {
+          "picks": [
+            4,
+            22,
+            63
+          ],
+          "hits": 0
+        },
+        "qualifying_position": {
+          "picks": [
+            4,
+            22,
+            63
+          ],
+          "hits": 0
+        },
+        "without_practice": {
+          "picks": [
+            4,
+            22,
+            63
+          ],
+          "hits": 0
+        },
+        "without_weather": {
+          "picks": [
+            4,
+            22,
+            63
+          ],
+          "hits": 0
+        }
+      },
+      "2024-singapore": {
+        "actual": [
+          1,
+          4,
+          81
+        ],
+        "driver_names": {
+          "4": "Lando NORRIS",
+          "1": "Max VERSTAPPEN",
+          "44": "Lewis HAMILTON",
+          "63": "George RUSSELL",
+          "81": "Oscar PIASTRI",
+          "27": "Nico HULKENBERG",
+          "14": "Fernando ALONSO",
+          "22": "Yuki TSUNODA",
+          "16": "Charles LECLERC",
+          "55": "Carlos SAINZ",
+          "23": "Alexander ALBON",
+          "43": "Franco COLAPINTO",
+          "11": "Sergio PEREZ",
+          "20": "Kevin MAGNUSSEN",
+          "31": "Esteban OCON",
+          "3": "Daniel RICCIARDO",
+          "18": "Lance STROLL",
+          "10": "Pierre GASLY",
+          "77": "Valtteri BOTTAS",
+          "24": "ZHOU Guanyu"
+        },
+        "rich_rf": {
+          "picks": [
+            1,
+            4,
+            81
+          ],
+          "hits": 3
+        },
+        "rank_only_rf": {
+          "picks": [
+            1,
+            4,
+            44
+          ],
+          "hits": 2
+        },
+        "qualifying_position": {
+          "picks": [
+            1,
+            4,
+            44
+          ],
+          "hits": 2
+        },
+        "without_practice": {
+          "picks": [
+            1,
+            4,
+            81
+          ],
+          "hits": 3
+        },
+        "without_weather": {
+          "picks": [
+            1,
+            4,
+            81
+          ],
+          "hits": 3
+        }
+      },
+      "2024-united-states": {
+        "actual": [
+          1,
+          16,
+          55
+        ],
+        "driver_names": {
+          "4": "Lando NORRIS",
+          "1": "Max VERSTAPPEN",
+          "55": "Carlos SAINZ",
+          "16": "Charles LECLERC",
+          "81": "Oscar PIASTRI",
+          "63": "George RUSSELL",
+          "10": "Pierre GASLY",
+          "14": "Fernando ALONSO",
+          "20": "Kevin MAGNUSSEN",
+          "11": "Sergio PEREZ",
+          "22": "Yuki TSUNODA",
+          "27": "Nico HULKENBERG",
+          "31": "Esteban OCON",
+          "18": "Lance STROLL",
+          "30": "Liam LAWSON",
+          "23": "Alexander ALBON",
+          "43": "Franco COLAPINTO",
+          "77": "Valtteri BOTTAS",
+          "44": "Lewis HAMILTON",
+          "24": "ZHOU Guanyu"
+        },
+        "rich_rf": {
+          "picks": [
+            1,
+            4,
+            55
+          ],
+          "hits": 2
+        },
+        "rank_only_rf": {
+          "picks": [
+            1,
+            4,
+            55
+          ],
+          "hits": 2
+        },
+        "qualifying_position": {
+          "picks": [
+            1,
+            4,
+            55
+          ],
+          "hits": 2
+        },
+        "without_practice": {
+          "picks": [
+            1,
+            4,
+            55
+          ],
+          "hits": 2
+        },
+        "without_weather": {
+          "picks": [
+            1,
+            4,
+            55
+          ],
+          "hits": 2
+        }
+      }
+    },
+    "paired_race_comparisons": {
+      "rank_only_rf": {
+        "delta_hits_per_race": 0.1,
+        "wins": 1,
+        "losses": 0,
+        "ties": 9,
+        "race_bootstrap_95": [
+          0.0,
+          0.3
+        ],
+        "paired_sign_p": 1.0
+      },
+      "qualifying_position": {
+        "delta_hits_per_race": 0.1,
+        "wins": 1,
+        "losses": 0,
+        "ties": 9,
+        "race_bootstrap_95": [
+          0.0,
+          0.3
+        ],
+        "paired_sign_p": 1.0
+      },
+      "without_practice": {
+        "delta_hits_per_race": 0.0,
+        "wins": 0,
+        "losses": 0,
+        "ties": 10,
+        "race_bootstrap_95": [
+          0.0,
+          0.0
+        ],
+        "paired_sign_p": 1.0
+      },
+      "without_weather": {
+        "delta_hits_per_race": 0.0,
+        "wins": 0,
+        "losses": 0,
+        "ties": 10,
+        "race_bootstrap_95": [
+          0.0,
+          0.0
+        ],
+        "paired_sign_p": 1.0
+      }
+    },
+    "ablation_metrics": {
+      "without_practice": {
+        "correct_picks_per_race": 1.8,
+        "exact_three_rate": 0.1,
+        "per_race_correct": {
+          "2024-abu-dhabi": 2,
+          "2024-azerbaijan": 2,
+          "2024-dutch": 2,
+          "2024-italian": 2,
+          "2024-las-vegas": 2,
+          "2024-mexico-city": 2,
+          "2024-qatar": 1,
+          "2024-sao-paulo": 0,
+          "2024-singapore": 3,
+          "2024-united-states": 2
+        },
+        "precision_at_3": 0.6,
+        "recall_at_3": 0.6,
+        "f1_at_3": 0.6,
+        "average_precision": 0.6178088002713955,
+        "brier": 0.08182478248765383
+      },
+      "without_weather": {
+        "correct_picks_per_race": 1.8,
+        "exact_three_rate": 0.1,
+        "per_race_correct": {
+          "2024-abu-dhabi": 2,
+          "2024-azerbaijan": 2,
+          "2024-dutch": 2,
+          "2024-italian": 2,
+          "2024-las-vegas": 2,
+          "2024-mexico-city": 2,
+          "2024-qatar": 1,
+          "2024-sao-paulo": 0,
+          "2024-singapore": 3,
+          "2024-united-states": 2
+        },
+        "precision_at_3": 0.6,
+        "recall_at_3": 0.6,
+        "f1_at_3": 0.6,
+        "average_precision": 0.6392264768460819,
+        "brier": 0.07951382236209024
+      }
+    },
+    "ablation_inputs": {
+      "without_practice": [
+        "qualifying_position",
+        "qualifying_gap_seconds",
+        "qualifying_air_temp_c",
+        "qualifying_track_temp_c",
+        "qualifying_rainfall",
+        "practice_air_temp_c",
+        "practice_track_temp_c",
+        "practice_rainfall"
+      ],
+      "without_weather": [
+        "qualifying_position",
+        "qualifying_gap_seconds",
+        "practice_gap_seconds"
+      ]
+    },
+    "fixed_depth_leaf": [
+      3,
+      3
+    ]
+  },
+  "post_grid": {
+    "per_race": {
+      "2024-abu-dhabi": {
+        "actual": [
+          4,
+          16,
+          55
+        ],
+        "driver_names": {
+          "4": "Lando NORRIS",
+          "81": "Oscar PIASTRI",
+          "55": "Carlos SAINZ",
+          "27": "Nico HULKENBERG",
+          "1": "Max VERSTAPPEN",
+          "10": "Pierre GASLY",
+          "63": "George RUSSELL",
+          "14": "Fernando ALONSO",
+          "77": "Valtteri BOTTAS",
+          "11": "Sergio PEREZ",
+          "22": "Yuki TSUNODA",
+          "30": "Liam LAWSON",
+          "18": "Lance STROLL",
+          "16": "Charles LECLERC",
+          "20": "Kevin MAGNUSSEN",
+          "23": "Alexander ALBON",
+          "24": "ZHOU Guanyu",
+          "44": "Lewis HAMILTON",
+          "43": "Franco COLAPINTO",
+          "61": "Jack DOOHAN"
+        },
+        "rich_rf": {
+          "picks": [
+            4,
+            55,
+            81
+          ],
+          "hits": 2
+        },
+        "rank_only_rf": {
+          "picks": [
+            4,
+            55,
+            81
+          ],
+          "hits": 2
+        },
+        "qualifying_position": {
+          "picks": [
+            4,
+            55,
+            81
+          ],
+          "hits": 2
+        },
+        "grid_position": {
+          "picks": [
+            4,
+            55,
+            81
+          ],
+          "hits": 2
+        },
+        "without_practice": {
+          "picks": [
+            4,
+            55,
+            81
+          ],
+          "hits": 2
+        },
+        "without_weather": {
+          "picks": [
+            4,
+            55,
+            81
+          ],
+          "hits": 2
+        },
+        "without_grid": {
+          "picks": [
+            4,
+            55,
+            81
+          ],
+          "hits": 2
+        }
+      },
+      "2024-azerbaijan": {
+        "actual": [
+          16,
+          63,
+          81
+        ],
+        "driver_names": {
+          "16": "Charles LECLERC",
+          "81": "Oscar PIASTRI",
+          "55": "Carlos SAINZ",
+          "11": "Sergio PEREZ",
+          "63": "George RUSSELL",
+          "1": "Max VERSTAPPEN",
+          "44": "Lewis HAMILTON",
+          "14": "Fernando ALONSO",
+          "43": "Franco COLAPINTO",
+          "23": "Alexander ALBON",
+          "50": "Oliver BEARMAN",
+          "22": "Yuki TSUNODA",
+          "27": "Nico HULKENBERG",
+          "18": "Lance STROLL",
+          "10": "Pierre GASLY",
+          "3": "Daniel RICCIARDO",
+          "4": "Lando NORRIS",
+          "77": "Valtteri BOTTAS",
+          "24": "ZHOU Guanyu",
+          "31": "Esteban OCON"
+        },
+        "rich_rf": {
+          "picks": [
+            16,
+            55,
+            81
+          ],
+          "hits": 2
+        },
+        "rank_only_rf": {
+          "picks": [
+            16,
+            55,
+            81
+          ],
+          "hits": 2
+        },
+        "qualifying_position": {
+          "picks": [
+            16,
+            55,
+            81
+          ],
+          "hits": 2
+        },
+        "grid_position": {
+          "picks": [
+            16,
+            55,
+            81
+          ],
+          "hits": 2
+        },
+        "without_practice": {
+          "picks": [
+            16,
+            55,
+            81
+          ],
+          "hits": 2
+        },
+        "without_weather": {
+          "picks": [
+            16,
+            55,
+            81
+          ],
+          "hits": 2
+        },
+        "without_grid": {
+          "picks": [
+            16,
+            63,
+            81
+          ],
+          "hits": 3
+        }
+      },
+      "2024-dutch": {
+        "actual": [
+          1,
+          4,
+          16
+        ],
+        "driver_names": {
+          "4": "Lando NORRIS",
+          "1": "Max VERSTAPPEN",
+          "81": "Oscar PIASTRI",
+          "63": "George RUSSELL",
+          "11": "Sergio PEREZ",
+          "16": "Charles LECLERC",
+          "14": "Fernando ALONSO",
+          "18": "Lance STROLL",
+          "10": "Pierre GASLY",
+          "23": "Alexander ALBON",
+          "55": "Carlos SAINZ",
+          "44": "Lewis HAMILTON",
+          "22": "Yuki TSUNODA",
+          "27": "Nico HULKENBERG",
+          "20": "Kevin MAGNUSSEN",
+          "3": "Daniel RICCIARDO",
+          "31": "Esteban OCON",
+          "77": "Valtteri BOTTAS",
+          "24": "ZHOU Guanyu",
+          "2": "Logan SARGEANT"
+        },
+        "rich_rf": {
+          "picks": [
+            1,
+            4,
+            81
+          ],
+          "hits": 2
+        },
+        "rank_only_rf": {
+          "picks": [
+            1,
+            4,
+            81
+          ],
+          "hits": 2
+        },
+        "qualifying_position": {
+          "picks": [
+            1,
+            4,
+            81
+          ],
+          "hits": 2
+        },
+        "grid_position": {
+          "picks": [
+            1,
+            4,
+            81
+          ],
+          "hits": 2
+        },
+        "without_practice": {
+          "picks": [
+            1,
+            4,
+            81
+          ],
+          "hits": 2
+        },
+        "without_weather": {
+          "picks": [
+            1,
+            4,
+            81
+          ],
+          "hits": 2
+        },
+        "without_grid": {
+          "picks": [
+            1,
+            4,
+            81
+          ],
+          "hits": 2
+        }
+      },
+      "2024-italian": {
+        "actual": [
+          4,
+          16,
+          81
+        ],
+        "driver_names": {
+          "4": "Lando NORRIS",
+          "81": "Oscar PIASTRI",
+          "63": "George RUSSELL",
+          "16": "Charles LECLERC",
+          "55": "Carlos SAINZ",
+          "44": "Lewis HAMILTON",
+          "1": "Max VERSTAPPEN",
+          "11": "Sergio PEREZ",
+          "23": "Alexander ALBON",
+          "27": "Nico HULKENBERG",
+          "14": "Fernando ALONSO",
+          "3": "Daniel RICCIARDO",
+          "20": "Kevin MAGNUSSEN",
+          "10": "Pierre GASLY",
+          "31": "Esteban OCON",
+          "22": "Yuki TSUNODA",
+          "18": "Lance STROLL",
+          "43": "Franco COLAPINTO",
+          "77": "Valtteri BOTTAS",
+          "24": "ZHOU Guanyu"
+        },
+        "rich_rf": {
+          "picks": [
+            4,
+            63,
+            81
+          ],
+          "hits": 2
+        },
+        "rank_only_rf": {
+          "picks": [
+            4,
+            63,
+            81
+          ],
+          "hits": 2
+        },
+        "qualifying_position": {
+          "picks": [
+            4,
+            63,
+            81
+          ],
+          "hits": 2
+        },
+        "grid_position": {
+          "picks": [
+            4,
+            63,
+            81
+          ],
+          "hits": 2
+        },
+        "without_practice": {
+          "picks": [
+            4,
+            63,
+            81
+          ],
+          "hits": 2
+        },
+        "without_weather": {
+          "picks": [
+            4,
+            63,
+            81
+          ],
+          "hits": 2
+        },
+        "without_grid": {
+          "picks": [
+            4,
+            63,
+            81
+          ],
+          "hits": 2
+        }
+      },
+      "2024-las-vegas": {
+        "actual": [
+          44,
+          55,
+          63
+        ],
+        "driver_names": {
+          "63": "George RUSSELL",
+          "55": "Carlos SAINZ",
+          "10": "Pierre GASLY",
+          "16": "Charles LECLERC",
+          "1": "Max VERSTAPPEN",
+          "4": "Lando NORRIS",
+          "22": "Yuki TSUNODA",
+          "81": "Oscar PIASTRI",
+          "27": "Nico HULKENBERG",
+          "44": "Lewis HAMILTON",
+          "31": "Esteban OCON",
+          "20": "Kevin MAGNUSSEN",
+          "24": "ZHOU Guanyu",
+          "43": "Franco COLAPINTO",
+          "30": "Liam LAWSON",
+          "11": "Sergio PEREZ",
+          "14": "Fernando ALONSO",
+          "23": "Alexander ALBON",
+          "77": "Valtteri BOTTAS",
+          "18": "Lance STROLL"
+        },
+        "rich_rf": {
+          "picks": [
+            10,
+            55,
+            63
+          ],
+          "hits": 2
+        },
+        "rank_only_rf": {
+          "picks": [
+            10,
+            55,
+            63
+          ],
+          "hits": 2
+        },
+        "qualifying_position": {
+          "picks": [
+            10,
+            55,
+            63
+          ],
+          "hits": 2
+        },
+        "grid_position": {
+          "picks": [
+            10,
+            55,
+            63
+          ],
+          "hits": 2
+        },
+        "without_practice": {
+          "picks": [
+            10,
+            55,
+            63
+          ],
+          "hits": 2
+        },
+        "without_weather": {
+          "picks": [
+            10,
+            55,
+            63
+          ],
+          "hits": 2
+        },
+        "without_grid": {
+          "picks": [
+            10,
+            55,
+            63
+          ],
+          "hits": 2
+        }
+      },
+      "2024-mexico-city": {
+        "actual": [
+          4,
+          16,
+          55
+        ],
+        "driver_names": {
+          "55": "Carlos SAINZ",
+          "1": "Max VERSTAPPEN",
+          "4": "Lando NORRIS",
+          "16": "Charles LECLERC",
+          "63": "George RUSSELL",
+          "44": "Lewis HAMILTON",
+          "20": "Kevin MAGNUSSEN",
+          "10": "Pierre GASLY",
+          "23": "Alexander ALBON",
+          "27": "Nico HULKENBERG",
+          "22": "Yuki TSUNODA",
+          "30": "Liam LAWSON",
+          "14": "Fernando ALONSO",
+          "18": "Lance STROLL",
+          "77": "Valtteri BOTTAS",
+          "43": "Franco COLAPINTO",
+          "81": "Oscar PIASTRI",
+          "11": "Sergio PEREZ",
+          "31": "Esteban OCON",
+          "24": "ZHOU Guanyu"
+        },
+        "rich_rf": {
+          "picks": [
+            1,
+            4,
+            55
+          ],
+          "hits": 2
+        },
+        "rank_only_rf": {
+          "picks": [
+            1,
+            4,
+            55
+          ],
+          "hits": 2
+        },
+        "qualifying_position": {
+          "picks": [
+            1,
+            4,
+            55
+          ],
+          "hits": 2
+        },
+        "grid_position": {
+          "picks": [
+            1,
+            4,
+            55
+          ],
+          "hits": 2
+        },
+        "without_practice": {
+          "picks": [
+            1,
+            4,
+            55
+          ],
+          "hits": 2
+        },
+        "without_weather": {
+          "picks": [
+            1,
+            4,
+            55
+          ],
+          "hits": 2
+        },
+        "without_grid": {
+          "picks": [
+            1,
+            4,
+            55
+          ],
+          "hits": 2
+        }
+      },
+      "2024-qatar": {
+        "actual": [
+          1,
+          16,
+          81
+        ],
+        "driver_names": {
+          "1": "Max VERSTAPPEN",
+          "63": "George RUSSELL",
+          "4": "Lando NORRIS",
+          "81": "Oscar PIASTRI",
+          "16": "Charles LECLERC",
+          "44": "Lewis HAMILTON",
+          "55": "Carlos SAINZ",
+          "14": "Fernando ALONSO",
+          "11": "Sergio PEREZ",
+          "20": "Kevin MAGNUSSEN",
+          "10": "Pierre GASLY",
+          "24": "ZHOU Guanyu",
+          "77": "Valtteri BOTTAS",
+          "22": "Yuki TSUNODA",
+          "18": "Lance STROLL",
+          "23": "Alexander ALBON",
+          "30": "Liam LAWSON",
+          "27": "Nico HULKENBERG",
+          "43": "Franco COLAPINTO",
+          "31": "Esteban OCON"
+        },
+        "rich_rf": {
+          "picks": [
+            1,
+            4,
+            63
+          ],
+          "hits": 1
+        },
+        "rank_only_rf": {
+          "picks": [
+            1,
+            4,
+            63
+          ],
+          "hits": 1
+        },
+        "qualifying_position": {
+          "picks": [
+            1,
+            4,
+            63
+          ],
+          "hits": 1
+        },
+        "grid_position": {
+          "picks": [
+            1,
+            4,
+            63
+          ],
+          "hits": 1
+        },
+        "without_practice": {
+          "picks": [
+            1,
+            4,
+            63
+          ],
+          "hits": 1
+        },
+        "without_weather": {
+          "picks": [
+            1,
+            4,
+            63
+          ],
+          "hits": 1
+        },
+        "without_grid": {
+          "picks": [
+            1,
+            4,
+            63
+          ],
+          "hits": 1
+        }
+      },
+      "2024-sao-paulo": {
+        "actual": [
+          1,
+          10,
+          31
+        ],
+        "driver_names": {
+          "4": "Lando NORRIS",
+          "63": "George RUSSELL",
+          "22": "Yuki TSUNODA",
+          "31": "Esteban OCON",
+          "30": "Liam LAWSON",
+          "16": "Charles LECLERC",
+          "23": "Alexander ALBON",
+          "81": "Oscar PIASTRI",
+          "14": "Fernando ALONSO",
+          "18": "Lance STROLL",
+          "77": "Valtteri BOTTAS",
+          "1": "Max VERSTAPPEN",
+          "11": "Sergio PEREZ",
+          "55": "Carlos SAINZ",
+          "10": "Pierre GASLY",
+          "44": "Lewis HAMILTON",
+          "50": "Oliver BEARMAN",
+          "43": "Franco COLAPINTO",
+          "27": "Nico HULKENBERG",
+          "24": "ZHOU Guanyu"
+        },
+        "rich_rf": {
+          "picks": [
+            4,
+            22,
+            63
+          ],
+          "hits": 0
+        },
+        "rank_only_rf": {
+          "picks": [
+            4,
+            22,
+            63
+          ],
+          "hits": 0
+        },
+        "qualifying_position": {
+          "picks": [
+            4,
+            22,
+            63
+          ],
+          "hits": 0
+        },
+        "grid_position": {
+          "picks": [
+            4,
+            22,
+            63
+          ],
+          "hits": 0
+        },
+        "without_practice": {
+          "picks": [
+            4,
+            22,
+            63
+          ],
+          "hits": 0
+        },
+        "without_weather": {
+          "picks": [
+            4,
+            22,
+            63
+          ],
+          "hits": 0
+        },
+        "without_grid": {
+          "picks": [
+            4,
+            22,
+            63
+          ],
+          "hits": 0
+        }
+      },
+      "2024-singapore": {
+        "actual": [
+          1,
+          4,
+          81
+        ],
+        "driver_names": {
+          "4": "Lando NORRIS",
+          "1": "Max VERSTAPPEN",
+          "44": "Lewis HAMILTON",
+          "63": "George RUSSELL",
+          "81": "Oscar PIASTRI",
+          "27": "Nico HULKENBERG",
+          "14": "Fernando ALONSO",
+          "22": "Yuki TSUNODA",
+          "16": "Charles LECLERC",
+          "55": "Carlos SAINZ",
+          "23": "Alexander ALBON",
+          "43": "Franco COLAPINTO",
+          "11": "Sergio PEREZ",
+          "20": "Kevin MAGNUSSEN",
+          "31": "Esteban OCON",
+          "3": "Daniel RICCIARDO",
+          "18": "Lance STROLL",
+          "10": "Pierre GASLY",
+          "77": "Valtteri BOTTAS",
+          "24": "ZHOU Guanyu"
+        },
+        "rich_rf": {
+          "picks": [
+            1,
+            4,
+            81
+          ],
+          "hits": 3
+        },
+        "rank_only_rf": {
+          "picks": [
+            1,
+            4,
+            44
+          ],
+          "hits": 2
+        },
+        "qualifying_position": {
+          "picks": [
+            1,
+            4,
+            44
+          ],
+          "hits": 2
+        },
+        "grid_position": {
+          "picks": [
+            1,
+            4,
+            44
+          ],
+          "hits": 2
+        },
+        "without_practice": {
+          "picks": [
+            1,
+            4,
+            81
+          ],
+          "hits": 3
+        },
+        "without_weather": {
+          "picks": [
+            1,
+            4,
+            81
+          ],
+          "hits": 3
+        },
+        "without_grid": {
+          "picks": [
+            1,
+            4,
+            81
+          ],
+          "hits": 3
+        }
+      },
+      "2024-united-states": {
+        "actual": [
+          1,
+          16,
+          55
+        ],
+        "driver_names": {
+          "4": "Lando NORRIS",
+          "1": "Max VERSTAPPEN",
+          "55": "Carlos SAINZ",
+          "16": "Charles LECLERC",
+          "81": "Oscar PIASTRI",
+          "63": "George RUSSELL",
+          "10": "Pierre GASLY",
+          "14": "Fernando ALONSO",
+          "20": "Kevin MAGNUSSEN",
+          "11": "Sergio PEREZ",
+          "22": "Yuki TSUNODA",
+          "27": "Nico HULKENBERG",
+          "31": "Esteban OCON",
+          "18": "Lance STROLL",
+          "30": "Liam LAWSON",
+          "23": "Alexander ALBON",
+          "43": "Franco COLAPINTO",
+          "77": "Valtteri BOTTAS",
+          "44": "Lewis HAMILTON",
+          "24": "ZHOU Guanyu"
+        },
+        "rich_rf": {
+          "picks": [
+            1,
+            4,
+            55
+          ],
+          "hits": 2
+        },
+        "rank_only_rf": {
+          "picks": [
+            1,
+            4,
+            55
+          ],
+          "hits": 2
+        },
+        "qualifying_position": {
+          "picks": [
+            1,
+            4,
+            55
+          ],
+          "hits": 2
+        },
+        "grid_position": {
+          "picks": [
+            1,
+            4,
+            55
+          ],
+          "hits": 2
+        },
+        "without_practice": {
+          "picks": [
+            1,
+            4,
+            55
+          ],
+          "hits": 2
+        },
+        "without_weather": {
+          "picks": [
+            1,
+            4,
+            55
+          ],
+          "hits": 2
+        },
+        "without_grid": {
+          "picks": [
+            1,
+            4,
+            55
+          ],
+          "hits": 2
+        }
+      }
+    },
+    "paired_race_comparisons": {
+      "rank_only_rf": {
+        "delta_hits_per_race": 0.1,
+        "wins": 1,
+        "losses": 0,
+        "ties": 9,
+        "race_bootstrap_95": [
+          0.0,
+          0.3
+        ],
+        "paired_sign_p": 1.0
+      },
+      "qualifying_position": {
+        "delta_hits_per_race": 0.1,
+        "wins": 1,
+        "losses": 0,
+        "ties": 9,
+        "race_bootstrap_95": [
+          0.0,
+          0.3
+        ],
+        "paired_sign_p": 1.0
+      },
+      "grid_position": {
+        "delta_hits_per_race": 0.1,
+        "wins": 1,
+        "losses": 0,
+        "ties": 9,
+        "race_bootstrap_95": [
+          0.0,
+          0.3
+        ],
+        "paired_sign_p": 1.0
+      },
+      "without_practice": {
+        "delta_hits_per_race": 0.0,
+        "wins": 0,
+        "losses": 0,
+        "ties": 10,
+        "race_bootstrap_95": [
+          0.0,
+          0.0
+        ],
+        "paired_sign_p": 1.0
+      },
+      "without_weather": {
+        "delta_hits_per_race": 0.0,
+        "wins": 0,
+        "losses": 0,
+        "ties": 10,
+        "race_bootstrap_95": [
+          0.0,
+          0.0
+        ],
+        "paired_sign_p": 1.0
+      },
+      "without_grid": {
+        "delta_hits_per_race": -0.1,
+        "wins": 0,
+        "losses": 1,
+        "ties": 9,
+        "race_bootstrap_95": [
+          -0.3,
+          0.0
+        ],
+        "paired_sign_p": 1.0
+      }
+    },
+    "ablation_metrics": {
+      "without_practice": {
+        "correct_picks_per_race": 1.8,
+        "exact_three_rate": 0.1,
+        "per_race_correct": {
+          "2024-abu-dhabi": 2,
+          "2024-azerbaijan": 2,
+          "2024-dutch": 2,
+          "2024-italian": 2,
+          "2024-las-vegas": 2,
+          "2024-mexico-city": 2,
+          "2024-qatar": 1,
+          "2024-sao-paulo": 0,
+          "2024-singapore": 3,
+          "2024-united-states": 2
+        },
+        "precision_at_3": 0.6,
+        "recall_at_3": 0.6,
+        "f1_at_3": 0.6,
+        "average_precision": 0.6277957992353675,
+        "brier": 0.07999200520331357
+      },
+      "without_weather": {
+        "correct_picks_per_race": 1.8,
+        "exact_three_rate": 0.1,
+        "per_race_correct": {
+          "2024-abu-dhabi": 2,
+          "2024-azerbaijan": 2,
+          "2024-dutch": 2,
+          "2024-italian": 2,
+          "2024-las-vegas": 2,
+          "2024-mexico-city": 2,
+          "2024-qatar": 1,
+          "2024-sao-paulo": 0,
+          "2024-singapore": 3,
+          "2024-united-states": 2
+        },
+        "precision_at_3": 0.6,
+        "recall_at_3": 0.6,
+        "f1_at_3": 0.6,
+        "average_precision": 0.6177416236826466,
+        "brier": 0.07856917205802033
+      },
+      "without_grid": {
+        "correct_picks_per_race": 1.9,
+        "exact_three_rate": 0.2,
+        "per_race_correct": {
+          "2024-abu-dhabi": 2,
+          "2024-azerbaijan": 3,
+          "2024-dutch": 2,
+          "2024-italian": 2,
+          "2024-las-vegas": 2,
+          "2024-mexico-city": 2,
+          "2024-qatar": 1,
+          "2024-sao-paulo": 0,
+          "2024-singapore": 3,
+          "2024-united-states": 2
+        },
+        "precision_at_3": 0.6333333333333333,
+        "recall_at_3": 0.6333333333333333,
+        "f1_at_3": 0.6333333333333333,
+        "average_precision": 0.599551320524195,
+        "brier": 0.07998780478591655
+      }
+    },
+    "ablation_inputs": {
+      "without_practice": [
+        "qualifying_position",
+        "qualifying_gap_seconds",
+        "qualifying_air_temp_c",
+        "qualifying_track_temp_c",
+        "qualifying_rainfall",
+        "practice_air_temp_c",
+        "practice_track_temp_c",
+        "practice_rainfall",
+        "grid_position",
+        "pit_lane"
+      ],
+      "without_weather": [
+        "qualifying_position",
+        "qualifying_gap_seconds",
+        "practice_gap_seconds",
+        "grid_position",
+        "pit_lane"
+      ],
+      "without_grid": [
+        "qualifying_position",
+        "qualifying_gap_seconds",
+        "practice_gap_seconds",
+        "qualifying_air_temp_c",
+        "qualifying_track_temp_c",
+        "qualifying_rainfall",
+        "practice_air_temp_c",
+        "practice_track_temp_c",
+        "practice_rainfall"
+      ]
+    },
+    "fixed_depth_leaf": [
+      5,
+      8
+    ]
+  },
+  "lap": {
+    "validation": {
+      "legacy_marginal": {
+        "total": 871,
+        "accepted": 124,
+        "rejected": 747,
+        "reasons": {
+          "temperature_outside_circuit": 703,
+          "age_outside_circuit": 67,
+          "unseen_compound": 90
+        },
+        "all_repeat_circuit": {
+          "lr": {
+            "mae": 1.483065446540885,
+            "rmse": 1.7879470930754497,
+            "bias": 0.8282033341694515
+          },
+          "circuit_mean": {
+            "mae": 1.6378800595086858,
+            "rmse": 1.9010331283797837,
+            "bias": 0.337300077049993
+          },
+          "global_mean": {
+            "mae": 9.678451657487843,
+            "rmse": 10.598091205276477,
+            "bias": 4.197663210243984
+          }
+        },
+        "accepted_only": {
+          "lr": {
+            "mae": 1.276622862165106,
+            "rmse": 1.5518817856913303,
+            "bias": 0.6869441895014463
+          },
+          "circuit_mean": {
+            "mae": 1.3625256302756217,
+            "rmse": 1.646262253143062,
+            "bias": 0.20435808546909734
+          },
+          "global_mean": {
+            "mae": 7.402511695222265,
+            "rmse": 7.968637585175345,
+            "bias": -0.3665446894518973
+          }
+        },
+        "by_circuit": {
+          "Catalunya": {
+            "total": 78,
+            "accepted": 0,
+            "rejected": 78,
+            "reasons": {
+              "temperature_outside_circuit": 78,
+              "age_outside_circuit": 39,
+              "unseen_compound": 3
+            },
+            "all_repeat_circuit": {
+              "lr": {
+                "mae": 1.1294542596969932,
+                "rmse": 1.4956680465369878,
+                "bias": -1.0528466059871049
+              },
+              "circuit_mean": {
+                "mae": 1.1803519437551708,
+                "rmse": 1.5091926032161338,
+                "bias": -0.36216170388751506
+              },
+              "global_mean": {
+                "mae": 10.195212961483174,
+                "rmse": 10.299945074796955,
+                "bias": 10.195212961483174
+              }
+            },
+            "accepted_only": {
+              "lr": null,
+              "circuit_mean": null,
+              "global_mean": null
+            }
+          },
+          "Hungaroring": {
+            "total": 69,
+            "accepted": 0,
+            "rejected": 69,
+            "reasons": {
+              "temperature_outside_circuit": 69
+            },
+            "all_repeat_circuit": {
+              "lr": {
+                "mae": 1.778672810825422,
+                "rmse": 1.9041892981133772,
+                "bias": 1.778672810825422
+              },
+              "circuit_mean": {
+                "mae": 1.9487353903693287,
+                "rmse": 2.078465765211889,
+                "bias": 1.9487353903693287
+              },
+              "global_mean": {
+                "mae": 7.657206829933563,
+                "rmse": 7.691246111772862,
+                "bias": 7.657206829933563
+              }
+            },
+            "accepted_only": {
+              "lr": null,
+              "circuit_mean": null,
+              "global_mean": null
+            }
+          },
+          "Jeddah": {
+            "total": 79,
+            "accepted": 67,
+            "rejected": 12,
+            "reasons": {
+              "temperature_outside_circuit": 11,
+              "age_outside_circuit": 1
+            },
+            "all_repeat_circuit": {
+              "lr": {
+                "mae": 0.9046537331689045,
+                "rmse": 1.0769715033327065,
+                "bias": 0.2717878498356252
+              },
+              "circuit_mean": {
+                "mae": 1.1423805298032106,
+                "rmse": 1.4236353090500713,
+                "bias": 0.00018739397337948866
+              },
+              "global_mean": {
+                "mae": 5.473952406891056,
+                "rmse": 5.6560491874599155,
+                "bias": -5.473952406891056
+              }
+            },
+            "accepted_only": {
+              "lr": {
+                "mae": 0.9114320107583618,
+                "rmse": 1.099654792774393,
+                "bias": 0.20351471387875394
+              },
+              "circuit_mean": {
+                "mae": 1.086623172778889,
+                "rmse": 1.40463417424073,
+                "bias": -0.18842775811201645
+              },
+              "global_mean": {
+                "mae": 5.662567558976451,
+                "rmse": 5.831137410779336,
+                "bias": -5.662567558976451
+              }
+            }
+          },
+          "Melbourne": {
+            "total": 89,
+            "accepted": 10,
+            "rejected": 79,
+            "reasons": {
+              "temperature_outside_circuit": 79
+            },
+            "all_repeat_circuit": {
+              "lr": {
+                "mae": 1.5535420932871447,
+                "rmse": 1.8211503214612945,
+                "bias": 1.4031523379947224
+              },
+              "circuit_mean": {
+                "mae": 2.1512233411178654,
+                "rmse": 2.2953477587286377,
+                "bias": 2.0128593385738744
+              },
+              "global_mean": {
+                "mae": 6.985036499379745,
+                "rmse": 7.071616046865367,
+                "bias": 6.985036499379745
+              }
+            },
+            "accepted_only": {
+              "lr": {
+                "mae": 2.5303684758513114,
+                "rmse": 2.727537562599219,
+                "bias": 2.5303684758513114
+              },
+              "circuit_mean": {
+                "mae": 2.2624716982132,
+                "rmse": 2.3931241579601386,
+                "bias": 2.2624716982132
+              },
+              "global_mean": {
+                "mae": 7.23464885901907,
+                "rmse": 7.276565753396491,
+                "bias": 7.23464885901907
+              }
+            }
+          },
+          "Miami": {
+            "total": 138,
+            "accepted": 17,
+            "rejected": 121,
+            "reasons": {
+              "temperature_outside_circuit": 79,
+              "unseen_compound": 84
+            },
+            "all_repeat_circuit": {
+              "lr": {
+                "mae": 1.1121418722579497,
+                "rmse": 1.418288567750801,
+                "bias": -0.8589086376624233
+              },
+              "circuit_mean": {
+                "mae": 1.9592340364398706,
+                "rmse": 2.3017675143480436,
+                "bias": -1.7725250394532122
+              },
+              "global_mean": {
+                "mae": 6.135039546870784,
+                "rmse": 6.308327743252394,
+                "bias": -6.135039546870784
+              }
+            },
+            "accepted_only": {
+              "lr": {
+                "mae": 0.9897326822654172,
+                "rmse": 1.2298557591744212,
+                "bias": -0.4625134051310206
+              },
+              "circuit_mean": {
+                "mae": 1.6661205591147266,
+                "rmse": 1.9946031283997077,
+                "bias": -1.6545131042515928
+              },
+              "global_mean": {
+                "mae": 6.017027611669165,
+                "rmse": 6.119285032360463,
+                "bias": -6.017027611669165
+              }
+            }
+          },
+          "Monte Carlo": {
+            "total": 95,
+            "accepted": 30,
+            "rejected": 65,
+            "reasons": {
+              "temperature_outside_circuit": 64,
+              "unseen_compound": 3
+            },
+            "all_repeat_circuit": {
+              "lr": {
+                "mae": 1.7998195880637637,
+                "rmse": 1.99635107320242,
+                "bias": 1.644267554836378
+              },
+              "circuit_mean": {
+                "mae": 1.6755915071770364,
+                "rmse": 1.8464409373119013,
+                "bias": 1.6076759569378025
+              },
+              "global_mean": {
+                "mae": 12.288222543129596,
+                "rmse": 12.321734270058894,
+                "bias": 12.288222543129596
+              }
+            },
+            "accepted_only": {
+              "lr": {
+                "mae": 1.8368716610212563,
+                "rmse": 1.9791142237782098,
+                "bias": 1.8034878932339022
+              },
+              "circuit_mean": {
+                "mae": 1.5066886363636385,
+                "rmse": 1.6224209911674994,
+                "bias": 1.448902272727275
+              },
+              "global_mean": {
+                "mae": 12.12944885891907,
+                "rmse": 12.151397520359534,
+                "bias": 12.12944885891907
+              }
+            }
+          },
+          "Sakhir": {
+            "total": 61,
+            "accepted": 0,
+            "rejected": 61,
+            "reasons": {
+              "temperature_outside_circuit": 61,
+              "age_outside_circuit": 2
+            },
+            "all_repeat_circuit": {
+              "lr": {
+                "mae": 2.391892728472761,
+                "rmse": 2.6115136005099355,
+                "bias": 2.3582891812267173
+              },
+              "circuit_mean": {
+                "mae": 2.0598800546448044,
+                "rmse": 2.214394007633417,
+                "bias": 1.7799095628415242
+              },
+              "global_mean": {
+                "mae": 7.273424911572733,
+                "rmse": 7.391763843186205,
+                "bias": -7.273424911572733
+              }
+            },
+            "accepted_only": {
+              "lr": null,
+              "circuit_mean": null,
+              "global_mean": null
+            }
+          },
+          "Spielberg": {
+            "total": 173,
+            "accepted": 0,
+            "rejected": 173,
+            "reasons": {
+              "temperature_outside_circuit": 173,
+              "age_outside_circuit": 6
+            },
+            "all_repeat_circuit": {
+              "lr": {
+                "mae": 1.360685081551959,
+                "rmse": 1.5727569799529595,
+                "bias": 1.2038842660084685
+              },
+              "circuit_mean": {
+                "mae": 1.072458863703196,
+                "rmse": 1.2078146609764258,
+                "bias": 0.22963446045164546
+              },
+              "global_mean": {
+                "mae": 16.938871402277453,
+                "rmse": 16.980325340014414,
+                "bias": 16.938871402277453
+              }
+            },
+            "accepted_only": {
+              "lr": null,
+              "circuit_mean": null,
+              "global_mean": null
+            }
+          },
+          "Suzuka": {
+            "total": 89,
+            "accepted": 0,
+            "rejected": 89,
+            "reasons": {
+              "temperature_outside_circuit": 89,
+              "age_outside_circuit": 19
+            },
+            "all_repeat_circuit": {
+              "lr": {
+                "mae": 1.8587510306506732,
+                "rmse": 2.3046988973588567,
+                "bias": 1.6247558806376545
+              },
+              "circuit_mean": {
+                "mae": 1.9956499112946975,
+                "rmse": 2.214483572603443,
+                "bias": -0.539405085783156
+              },
+              "global_mean": {
+                "mae": 7.462098332092165,
+                "rmse": 7.76504289521793,
+                "bias": -7.462098332092165
+              }
+            },
+            "accepted_only": {
+              "lr": null,
+              "circuit_mean": null,
+              "global_mean": null
+            }
+          }
+        },
+        "by_compound": {
+          "HARD": {
+            "total": 212,
+            "accepted": 0,
+            "rejected": 212,
+            "reasons": {
+              "temperature_outside_circuit": 170,
+              "age_outside_circuit": 11,
+              "unseen_compound": 87
+            },
+            "all_repeat_circuit": {
+              "lr": {
+                "mae": 1.4677667561298184,
+                "rmse": 1.722695173686191,
+                "bias": 0.42846665479739765
+              },
+              "circuit_mean": {
+                "mae": 1.5619843877389885,
+                "rmse": 1.8807698618143494,
+                "bias": -0.9698792939956236
+              },
+              "global_mean": {
+                "mae": 11.866344231973496,
+                "rmse": 12.885453250454558,
+                "bias": 5.665809236286996
+              }
+            },
+            "accepted_only": {
+              "lr": null,
+              "circuit_mean": null,
+              "global_mean": null
+            }
+          },
+          "MEDIUM": {
+            "total": 193,
+            "accepted": 64,
+            "rejected": 129,
+            "reasons": {
+              "temperature_outside_circuit": 127,
+              "age_outside_circuit": 27,
+              "unseen_compound": 3
+            },
+            "all_repeat_circuit": {
+              "lr": {
+                "mae": 1.3733843692914458,
+                "rmse": 1.7478944391096118,
+                "bias": 0.695163114378362
+              },
+              "circuit_mean": {
+                "mae": 1.4839735509321097,
+                "rmse": 1.8233197697246182,
+                "bias": -0.47906500859028367
+              },
+              "global_mean": {
+                "mae": 9.148386840775796,
+                "rmse": 10.071941506426302,
+                "bias": 2.0336410869087076
+              }
+            },
+            "accepted_only": {
+              "lr": {
+                "mae": 1.2590070552864383,
+                "rmse": 1.5519790029594671,
+                "bias": 0.44436380518725715
+              },
+              "circuit_mean": {
+                "mae": 1.4549894247994504,
+                "rmse": 1.8343280560123967,
+                "bias": -0.48605195901805254
+              },
+              "global_mean": {
+                "mae": 6.293507034493139,
+                "rmse": 6.429405874024973,
+                "bias": -4.03267926604968
+              }
+            }
+          },
+          "SOFT": {
+            "total": 466,
+            "accepted": 60,
+            "rejected": 406,
+            "reasons": {
+              "temperature_outside_circuit": 406,
+              "age_outside_circuit": 29
+            },
+            "all_repeat_circuit": {
+              "lr": {
+                "mae": 1.5354512196659664,
+                "rmse": 1.8329275534596852,
+                "bias": 1.0651581377028327
+              },
+              "circuit_mean": {
+                "mae": 1.7361500993594476,
+                "rmse": 1.941304066163279,
+                "bias": 1.270090824239358
+              },
+              "global_mean": {
+                "mae": 8.90263467000816,
+                "rmse": 9.611802454727753,
+                "bias": 4.42600937394053
+              }
+            },
+            "accepted_only": {
+              "lr": {
+                "mae": 1.295413056169018,
+                "rmse": 1.5517780805588337,
+                "bias": 0.9456965994365815
+              },
+              "circuit_mean": {
+                "mae": 1.2638975827835377,
+                "rmse": 1.4184360146923871,
+                "bias": 0.9407954662553906
+              },
+              "global_mean": {
+                "mae": 8.585450000000002,
+                "rmse": 9.334804320722869,
+                "bias": 3.5439988589190703
+              }
+            }
+          }
+        },
+        "by_temperature_5c_lower_inclusive": {
+          "20": {
+            "total": 3,
+            "accepted": 0,
+            "rejected": 3,
+            "reasons": {
+              "temperature_outside_circuit": 3
+            },
+            "all_repeat_circuit": {
+              "lr": {
+                "mae": 2.194923293764603,
+                "rmse": 2.485848355821465,
+                "bias": 1.764553375162843
+              },
+              "circuit_mean": {
+                "mae": 1.8223859649239718,
+                "rmse": 2.2423203459199192,
+                "bias": -0.3384912281052503
+              },
+              "global_mean": {
+                "mae": 7.26118447441426,
+                "rmse": 7.591984206628522,
+                "bias": -7.26118447441426
+              }
+            },
+            "accepted_only": {
+              "lr": null,
+              "circuit_mean": null,
+              "global_mean": null
+            }
+          },
+          "25": {
+            "total": 155,
+            "accepted": 10,
+            "rejected": 145,
+            "reasons": {
+              "temperature_outside_circuit": 145,
+              "age_outside_circuit": 19
+            },
+            "all_repeat_circuit": {
+              "lr": {
+                "mae": 1.7558644099907375,
+                "rmse": 2.1552934072438807,
+                "bias": 1.5434828176270026
+              },
+              "circuit_mean": {
+                "mae": 1.9957334566695661,
+                "rmse": 2.1824194751494765,
+                "bias": 0.5024969444937182
+              },
+              "global_mean": {
+                "mae": 7.138109553614096,
+                "rmse": 7.363105027013785,
+                "bias": -1.5774963023648003
+              }
+            },
+            "accepted_only": {
+              "lr": {
+                "mae": 2.5303684758513114,
+                "rmse": 2.727537562599219,
+                "bias": 2.5303684758513114
+              },
+              "circuit_mean": {
+                "mae": 2.2624716982132,
+                "rmse": 2.3931241579601386,
+                "bias": 2.2624716982132
+              },
+              "global_mean": {
+                "mae": 7.23464885901907,
+                "rmse": 7.276565753396491,
+                "bias": 7.23464885901907
+              }
+            }
+          },
+          "30": {
+            "total": 148,
+            "accepted": 0,
+            "rejected": 148,
+            "reasons": {
+              "temperature_outside_circuit": 148,
+              "age_outside_circuit": 2
+            },
+            "all_repeat_circuit": {
+              "lr": {
+                "mae": 1.8349141765737045,
+                "rmse": 2.0976270662383683,
+                "bias": 1.7715273317986964
+              },
+              "circuit_mean": {
+                "mae": 1.6522496467656778,
+                "rmse": 1.892797243327053,
+                "bias": 1.4424355240928721
+              },
+              "global_mean": {
+                "mae": 11.969205127851938,
+                "rmse": 13.010232558136877,
+                "bias": 6.42106102108799
+              }
+            },
+            "accepted_only": {
+              "lr": null,
+              "circuit_mean": null,
+              "global_mean": null
+            }
+          },
+          "35": {
+            "total": 178,
+            "accepted": 58,
+            "rejected": 120,
+            "reasons": {
+              "temperature_outside_circuit": 119,
+              "age_outside_circuit": 1
+            },
+            "all_repeat_circuit": {
+              "lr": {
+                "mae": 1.366123985449077,
+                "rmse": 1.5651251626877305,
+                "bias": 1.0156786303533147
+              },
+              "circuit_mean": {
+                "mae": 1.418755002685794,
+                "rmse": 1.6450698752969084,
+                "bias": 0.5503445329259973
+              },
+              "global_mean": {
+                "mae": 9.2807227901007,
+                "rmse": 10.40536257116549,
+                "bias": 5.013064589261768
+              }
+            },
+            "accepted_only": {
+              "lr": {
+                "mae": 0.9726513014243315,
+                "rmse": 1.159076656779933,
+                "bias": 0.25406321033907336
+              },
+              "circuit_mean": {
+                "mae": 1.1928382509575188,
+                "rmse": 1.4966555859151398,
+                "bias": -0.15984927123373527
+              },
+              "global_mean": {
+                "mae": 5.633989072098171,
+                "rmse": 5.827199929456568,
+                "bias": -5.633989072098171
+              }
+            }
+          },
+          "40": {
+            "total": 144,
+            "accepted": 9,
+            "rejected": 135,
+            "reasons": {
+              "temperature_outside_circuit": 135,
+              "age_outside_circuit": 43,
+              "unseen_compound": 3
+            },
+            "all_repeat_circuit": {
+              "lr": {
+                "mae": 1.158964654608021,
+                "rmse": 1.4323248250622074,
+                "bias": 0.01760645830302998
+              },
+              "circuit_mean": {
+                "mae": 1.211043156821584,
+                "rmse": 1.4746410528678098,
+                "bias": -0.06417689186299223
+              },
+              "global_mean": {
+                "mae": 12.167664973776409,
+                "rmse": 12.841739989527285,
+                "bias": 11.436822470030183
+              }
+            },
+            "accepted_only": {
+              "lr": {
+                "mae": 0.516907693133223,
+                "rmse": 0.5867537865483011,
+                "bias": -0.12224226330997112
+              },
+              "circuit_mean": {
+                "mae": 0.402126002294387,
+                "rmse": 0.5024483683207169,
+                "bias": -0.3726002291053842
+              },
+              "global_mean": {
+                "mae": 5.846740029969819,
+                "rmse": 5.85644878831449,
+                "bias": -5.846740029969819
+              }
+            }
+          },
+          "45": {
+            "total": 138,
+            "accepted": 40,
+            "rejected": 98,
+            "reasons": {
+              "unseen_compound": 26,
+              "temperature_outside_circuit": 74,
+              "age_outside_circuit": 2
+            },
+            "all_repeat_circuit": {
+              "lr": {
+                "mae": 1.6570026647561127,
+                "rmse": 1.9336284742128158,
+                "bias": 0.735490680750784
+              },
+              "circuit_mean": {
+                "mae": 1.7944488931449238,
+                "rmse": 2.0206544851573436,
+                "bias": 0.5916148473455378
+              },
+              "global_mean": {
+                "mae": 10.878229839436036,
+                "rmse": 11.17146617383496,
+                "bias": 7.665982192252403
+              }
+            },
+            "accepted_only": {
+              "lr": {
+                "mae": 1.6129394333439666,
+                "rmse": 1.823480269001741,
+                "bias": 1.177651718699794
+              },
+              "circuit_mean": {
+                "mae": 1.6046506356885684,
+                "rmse": 1.7500954779028908,
+                "bias": 0.6120425461296168
+              },
+              "global_mean": {
+                "mae": 10.662349429459535,
+                "rmse": 10.987723743394605,
+                "bias": 7.531823858919071
+              }
+            }
+          },
+          "50": {
+            "total": 105,
+            "accepted": 7,
+            "rejected": 98,
+            "reasons": {
+              "temperature_outside_circuit": 79,
+              "unseen_compound": 61
+            },
+            "all_repeat_circuit": {
+              "lr": {
+                "mae": 0.9782057615667641,
+                "rmse": 1.1839519851017581,
+                "bias": -0.668364552804031
+              },
+              "circuit_mean": {
+                "mae": 1.8351636963601083,
+                "rmse": 2.194886878848274,
+                "bias": -1.5897747288919288
+              },
+              "global_mean": {
+                "mae": 5.952289236309501,
+                "rmse": 6.141652210521436,
+                "bias": -5.952289236309501
+              }
+            },
+            "accepted_only": {
+              "lr": {
+                "mae": 1.0591468707701597,
+                "rmse": 1.2081183638591895,
+                "bias": -0.12345140545743456
+              },
+              "circuit_mean": {
+                "mae": 1.3340975954738252,
+                "rmse": 1.8550177813300404,
+                "bias": -1.305908062234786
+              },
+              "global_mean": {
+                "mae": 5.668422569652358,
+                "rmse": 5.81951110748876,
+                "bias": -5.668422569652358
+              }
+            }
+          }
+        },
+        "by_age_5lap_lower_inclusive": {
+          "0": {
+            "total": 448,
+            "accepted": 50,
+            "rejected": 398,
+            "reasons": {
+              "temperature_outside_circuit": 379,
+              "unseen_compound": 22,
+              "age_outside_circuit": 20
+            },
+            "all_repeat_circuit": {
+              "lr": {
+                "mae": 1.4494837153751585,
+                "rmse": 1.7923897103986344,
+                "bias": 0.9171541706036793
+              },
+              "circuit_mean": {
+                "mae": 1.4909383245027192,
+                "rmse": 1.752893545898708,
+                "bias": 1.0781318768360286
+              },
+              "global_mean": {
+                "mae": 8.701106563981678,
+                "rmse": 9.614655842080989,
+                "bias": 3.593157787494964
+              }
+            },
+            "accepted_only": {
+              "lr": {
+                "mae": 0.9744610148802773,
+                "rmse": 1.2638357931276458,
+                "bias": 0.4139690272887006
+              },
+              "circuit_mean": {
+                "mae": 1.0165063198932425,
+                "rmse": 1.2538235447537323,
+                "bias": 0.48132792246050743
+              },
+              "global_mean": {
+                "mae": 5.466878775915031,
+                "rmse": 5.563482700003265,
+                "bias": -3.2324711410609304
+              }
+            }
+          },
+          "5": {
+            "total": 223,
+            "accepted": 50,
+            "rejected": 173,
+            "reasons": {
+              "temperature_outside_circuit": 160,
+              "age_outside_circuit": 16,
+              "unseen_compound": 22
+            },
+            "all_repeat_circuit": {
+              "lr": {
+                "mae": 1.6794782788056528,
+                "rmse": 1.9372198124921847,
+                "bias": 0.9966673026164817
+              },
+              "circuit_mean": {
+                "mae": 1.7780302623784514,
+                "rmse": 2.0102418957400947,
+                "bias": 0.3293846758824834
+              },
+              "global_mean": {
+                "mae": 9.924865352235775,
+                "rmse": 10.773114001093516,
+                "bias": 4.980269935156739
+              }
+            },
+            "accepted_only": {
+              "lr": {
+                "mae": 1.541333076769931,
+                "rmse": 1.7729935640311325,
+                "bias": 1.090458637082721
+              },
+              "circuit_mean": {
+                "mae": 1.4635591749486307,
+                "rmse": 1.7490639253551978,
+                "bias": 0.47079392408045434
+              },
+              "global_mean": {
+                "mae": 8.646234045663238,
+                "rmse": 9.273874701763642,
+                "bias": 2.700428858939071
+              }
+            }
+          },
+          "10": {
+            "total": 119,
+            "accepted": 22,
+            "rejected": 97,
+            "reasons": {
+              "temperature_outside_circuit": 88,
+              "age_outside_circuit": 23,
+              "unseen_compound": 35
+            },
+            "all_repeat_circuit": {
+              "lr": {
+                "mae": 1.3922336411157952,
+                "rmse": 1.710488254321989,
+                "bias": 0.09762933174955174
+              },
+              "circuit_mean": {
+                "mae": 2.193604935111819,
+                "rmse": 2.3941344332049956,
+                "bias": -1.4092873020048517
+              },
+              "global_mean": {
+                "mae": 9.806952818256377,
+                "rmse": 10.52691895878266,
+                "bias": 0.1526362538854569
+              }
+            },
+            "accepted_only": {
+              "lr": {
+                "mae": 1.470588610542199,
+                "rmse": 1.6730391689855304,
+                "bias": 0.45595812140342284
+              },
+              "circuit_mean": {
+                "mae": 1.8234195520343959,
+                "rmse": 2.0536005048843324,
+                "bias": -0.7923189300706045
+              },
+              "global_mean": {
+                "mae": 9.0316412202948,
+                "rmse": 9.376181931960705,
+                "bias": -0.24044205017183823
+              }
+            }
+          },
+          "15": {
+            "total": 46,
+            "accepted": 2,
+            "rejected": 44,
+            "reasons": {
+              "temperature_outside_circuit": 41,
+              "age_outside_circuit": 2,
+              "unseen_compound": 11
+            },
+            "all_repeat_circuit": {
+              "lr": {
+                "mae": 1.0818302955156,
+                "rmse": 1.299472904257771,
+                "bias": 0.5258193539258665
+              },
+              "circuit_mean": {
+                "mae": 1.5398770383567424,
+                "rmse": 1.8512947870951177,
+                "bias": -1.4061570563799457
+              },
+              "global_mean": {
+                "mae": 12.97867573967102,
+                "rmse": 13.639490355957705,
+                "bias": 7.893953206745159
+              }
+            },
+            "accepted_only": {
+              "lr": {
+                "mae": 0.07929044701717203,
+                "rmse": 0.08695307029618352,
+                "bias": -0.03569119563351819
+              },
+              "circuit_mean": {
+                "mae": 2.4173366336633606,
+                "rmse": 2.420463881253118,
+                "bias": -2.4173366336633606
+              },
+              "global_mean": {
+                "mae": 6.779851141080933,
+                "rmse": 6.780966781751436,
+                "bias": -6.779851141080933
+              }
+            }
+          },
+          "20": {
+            "total": 25,
+            "accepted": 0,
+            "rejected": 25,
+            "reasons": {
+              "temperature_outside_circuit": 25
+            },
+            "all_repeat_circuit": {
+              "lr": {
+                "mae": 1.4266320327302122,
+                "rmse": 1.4595823006581263,
+                "bias": 1.4266320327302122
+              },
+              "circuit_mean": {
+                "mae": 0.7764480829067344,
+                "rmse": 0.8339403910649389,
+                "bias": -0.7764480829067344
+              },
+              "global_mean": {
+                "mae": 15.932788858919073,
+                "rmse": 15.935694078806097,
+                "bias": 15.932788858919073
+              }
+            },
+            "accepted_only": {
+              "lr": null,
+              "circuit_mean": null,
+              "global_mean": null
+            }
+          },
+          "25": {
+            "total": 6,
+            "accepted": 0,
+            "rejected": 6,
+            "reasons": {
+              "temperature_outside_circuit": 6,
+              "age_outside_circuit": 2
+            },
+            "all_repeat_circuit": {
+              "lr": {
+                "mae": 1.5664122576735788,
+                "rmse": 1.6110123464172557,
+                "bias": 1.5664122576735788
+              },
+              "circuit_mean": {
+                "mae": 1.0545880829067376,
+                "rmse": 1.1289437281262404,
+                "bias": -1.0545880829067376
+              },
+              "global_mean": {
+                "mae": 15.654648858919069,
+                "rmse": 15.65983361382626,
+                "bias": 15.654648858919069
+              }
+            },
+            "accepted_only": {
+              "lr": null,
+              "circuit_mean": null,
+              "global_mean": null
+            }
+          },
+          "30": {
+            "total": 3,
+            "accepted": 0,
+            "rejected": 3,
+            "reasons": {
+              "age_outside_circuit": 3,
+              "temperature_outside_circuit": 3
+            },
+            "all_repeat_circuit": {
+              "lr": {
+                "mae": 1.81617441617126,
+                "rmse": 1.818299169138139,
+                "bias": 1.81617441617126
+              },
+              "circuit_mean": {
+                "mae": 1.1107547495734025,
+                "rmse": 1.1237255014409708,
+                "bias": -1.1107547495734025
+              },
+              "global_mean": {
+                "mae": 15.598482192252405,
+                "rmse": 15.599411193724727,
+                "bias": 15.598482192252405
+              }
+            },
+            "accepted_only": {
+              "lr": null,
+              "circuit_mean": null,
+              "global_mean": null
+            }
+          },
+          "35": {
+            "total": 1,
+            "accepted": 0,
+            "rejected": 1,
+            "reasons": {
+              "age_outside_circuit": 1,
+              "temperature_outside_circuit": 1
+            },
+            "all_repeat_circuit": {
+              "lr": {
+                "mae": 1.904848776071404,
+                "rmse": 1.904848776071404,
+                "bias": 1.904848776071404
+              },
+              "circuit_mean": {
+                "mae": 1.208088082906741,
+                "rmse": 1.208088082906741,
+                "bias": -1.208088082906741
+              },
+              "global_mean": {
+                "mae": 15.501148858919066,
+                "rmse": 15.501148858919066,
+                "bias": 15.501148858919066
+              }
+            },
+            "accepted_only": {
+              "lr": null,
+              "circuit_mean": null,
+              "global_mean": null
+            }
+          }
+        }
+      },
+      "joint_ui": {
+        "total": 871,
+        "accepted": 27,
+        "rejected": 844,
+        "reasons": {
+          "temperature_outside_circuit_compound_age": 78,
+          "temperature_outside_circuit": 703,
+          "age_outside_circuit": 67,
+          "unseen_circuit_compound_age": 19,
+          "unseen_compound": 90
+        },
+        "all_repeat_circuit": {
+          "lr": {
+            "mae": 1.483065446540885,
+            "rmse": 1.7879470930754497,
+            "bias": 0.8282033341694515
+          },
+          "circuit_mean": {
+            "mae": 1.6378800595086858,
+            "rmse": 1.9010331283797837,
+            "bias": 0.337300077049993
+          },
+          "global_mean": {
+            "mae": 9.678451657487843,
+            "rmse": 10.598091205276477,
+            "bias": 4.197663210243984
+          }
+        },
+        "accepted_only": {
+          "lr": {
+            "mae": 0.7073475971255386,
+            "rmse": 0.9443840360079842,
+            "bias": 0.18068705604353377
+          },
+          "circuit_mean": {
+            "mae": 0.7541273690459925,
+            "rmse": 1.0410713320306315,
+            "bias": 0.365929904707349
+          },
+          "global_mean": {
+            "mae": 5.26508438988975,
+            "rmse": 5.438565198174376,
+            "bias": -4.509888178117967
+          }
+        },
+        "by_circuit": {
+          "Catalunya": {
+            "total": 78,
+            "accepted": 0,
+            "rejected": 78,
+            "reasons": {
+              "temperature_outside_circuit": 78,
+              "age_outside_circuit": 39,
+              "unseen_compound": 3
+            },
+            "all_repeat_circuit": {
+              "lr": {
+                "mae": 1.1294542596969932,
+                "rmse": 1.4956680465369878,
+                "bias": -1.0528466059871049
+              },
+              "circuit_mean": {
+                "mae": 1.1803519437551708,
+                "rmse": 1.5091926032161338,
+                "bias": -0.36216170388751506
+              },
+              "global_mean": {
+                "mae": 10.195212961483174,
+                "rmse": 10.299945074796955,
+                "bias": 10.195212961483174
+              }
+            },
+            "accepted_only": {
+              "lr": null,
+              "circuit_mean": null,
+              "global_mean": null
+            }
+          },
+          "Hungaroring": {
+            "total": 69,
+            "accepted": 0,
+            "rejected": 69,
+            "reasons": {
+              "temperature_outside_circuit": 69
+            },
+            "all_repeat_circuit": {
+              "lr": {
+                "mae": 1.778672810825422,
+                "rmse": 1.9041892981133772,
+                "bias": 1.778672810825422
+              },
+              "circuit_mean": {
+                "mae": 1.9487353903693287,
+                "rmse": 2.078465765211889,
+                "bias": 1.9487353903693287
+              },
+              "global_mean": {
+                "mae": 7.657206829933563,
+                "rmse": 7.691246111772862,
+                "bias": 7.657206829933563
+              }
+            },
+            "accepted_only": {
+              "lr": null,
+              "circuit_mean": null,
+              "global_mean": null
+            }
+          },
+          "Jeddah": {
+            "total": 79,
+            "accepted": 26,
+            "rejected": 53,
+            "reasons": {
+              "temperature_outside_circuit_compound_age": 35,
+              "temperature_outside_circuit": 11,
+              "unseen_circuit_compound_age": 6,
+              "age_outside_circuit": 1
+            },
+            "all_repeat_circuit": {
+              "lr": {
+                "mae": 0.9046537331689045,
+                "rmse": 1.0769715033327065,
+                "bias": 0.2717878498356252
+              },
+              "circuit_mean": {
+                "mae": 1.1423805298032106,
+                "rmse": 1.4236353090500713,
+                "bias": 0.00018739397337948866
+              },
+              "global_mean": {
+                "mae": 5.473952406891056,
+                "rmse": 5.6560491874599155,
+                "bias": -5.473952406891056
+              }
+            },
+            "accepted_only": {
+              "lr": {
+                "mae": 0.7152934079068936,
+                "rmse": 0.9573500186306289,
+                "bias": 0.2068964242302202
+              },
+              "circuit_mean": {
+                "mae": 0.7644631244988105,
+                "rmse": 1.0566235419142243,
+                "bias": 0.3986732751681211
+              },
+              "global_mean": {
+                "mae": 5.0754665256963145,
+                "rmse": 5.168933485977345,
+                "bias": -5.0754665256963145
+              }
+            }
+          },
+          "Melbourne": {
+            "total": 89,
+            "accepted": 0,
+            "rejected": 89,
+            "reasons": {
+              "temperature_outside_circuit_compound_age": 10,
+              "temperature_outside_circuit": 79
+            },
+            "all_repeat_circuit": {
+              "lr": {
+                "mae": 1.5535420932871447,
+                "rmse": 1.8211503214612945,
+                "bias": 1.4031523379947224
+              },
+              "circuit_mean": {
+                "mae": 2.1512233411178654,
+                "rmse": 2.2953477587286377,
+                "bias": 2.0128593385738744
+              },
+              "global_mean": {
+                "mae": 6.985036499379745,
+                "rmse": 7.071616046865367,
+                "bias": 6.985036499379745
+              }
+            },
+            "accepted_only": {
+              "lr": null,
+              "circuit_mean": null,
+              "global_mean": null
+            }
+          },
+          "Miami": {
+            "total": 138,
+            "accepted": 0,
+            "rejected": 138,
+            "reasons": {
+              "temperature_outside_circuit_compound_age": 8,
+              "unseen_circuit_compound_age": 9,
+              "temperature_outside_circuit": 79,
+              "unseen_compound": 84
+            },
+            "all_repeat_circuit": {
+              "lr": {
+                "mae": 1.1121418722579497,
+                "rmse": 1.418288567750801,
+                "bias": -0.8589086376624233
+              },
+              "circuit_mean": {
+                "mae": 1.9592340364398706,
+                "rmse": 2.3017675143480436,
+                "bias": -1.7725250394532122
+              },
+              "global_mean": {
+                "mae": 6.135039546870784,
+                "rmse": 6.308327743252394,
+                "bias": -6.135039546870784
+              }
+            },
+            "accepted_only": {
+              "lr": null,
+              "circuit_mean": null,
+              "global_mean": null
+            }
+          },
+          "Monte Carlo": {
+            "total": 95,
+            "accepted": 1,
+            "rejected": 94,
+            "reasons": {
+              "temperature_outside_circuit": 64,
+              "temperature_outside_circuit_compound_age": 25,
+              "unseen_compound": 3,
+              "unseen_circuit_compound_age": 4
+            },
+            "all_repeat_circuit": {
+              "lr": {
+                "mae": 1.7998195880637637,
+                "rmse": 1.99635107320242,
+                "bias": 1.644267554836378
+              },
+              "circuit_mean": {
+                "mae": 1.6755915071770364,
+                "rmse": 1.8464409373119013,
+                "bias": 1.6076759569378025
+              },
+              "global_mean": {
+                "mae": 12.288222543129596,
+                "rmse": 12.321734270058894,
+                "bias": 12.288222543129596
+              }
+            },
+            "accepted_only": {
+              "lr": {
+                "mae": 0.5007565168103127,
+                "rmse": 0.5007565168103127,
+                "bias": -0.5007565168103127
+              },
+              "circuit_mean": {
+                "mae": 0.48539772727272634,
+                "rmse": 0.48539772727272634,
+                "bias": -0.48539772727272634
+              },
+              "global_mean": {
+                "mae": 10.195148858919069,
+                "rmse": 10.195148858919069,
+                "bias": 10.195148858919069
+              }
+            }
+          },
+          "Sakhir": {
+            "total": 61,
+            "accepted": 0,
+            "rejected": 61,
+            "reasons": {
+              "temperature_outside_circuit": 61,
+              "age_outside_circuit": 2
+            },
+            "all_repeat_circuit": {
+              "lr": {
+                "mae": 2.391892728472761,
+                "rmse": 2.6115136005099355,
+                "bias": 2.3582891812267173
+              },
+              "circuit_mean": {
+                "mae": 2.0598800546448044,
+                "rmse": 2.214394007633417,
+                "bias": 1.7799095628415242
+              },
+              "global_mean": {
+                "mae": 7.273424911572733,
+                "rmse": 7.391763843186205,
+                "bias": -7.273424911572733
+              }
+            },
+            "accepted_only": {
+              "lr": null,
+              "circuit_mean": null,
+              "global_mean": null
+            }
+          },
+          "Spielberg": {
+            "total": 173,
+            "accepted": 0,
+            "rejected": 173,
+            "reasons": {
+              "temperature_outside_circuit": 173,
+              "age_outside_circuit": 6
+            },
+            "all_repeat_circuit": {
+              "lr": {
+                "mae": 1.360685081551959,
+                "rmse": 1.5727569799529595,
+                "bias": 1.2038842660084685
+              },
+              "circuit_mean": {
+                "mae": 1.072458863703196,
+                "rmse": 1.2078146609764258,
+                "bias": 0.22963446045164546
+              },
+              "global_mean": {
+                "mae": 16.938871402277453,
+                "rmse": 16.980325340014414,
+                "bias": 16.938871402277453
+              }
+            },
+            "accepted_only": {
+              "lr": null,
+              "circuit_mean": null,
+              "global_mean": null
+            }
+          },
+          "Suzuka": {
+            "total": 89,
+            "accepted": 0,
+            "rejected": 89,
+            "reasons": {
+              "temperature_outside_circuit": 89,
+              "age_outside_circuit": 19
+            },
+            "all_repeat_circuit": {
+              "lr": {
+                "mae": 1.8587510306506732,
+                "rmse": 2.3046988973588567,
+                "bias": 1.6247558806376545
+              },
+              "circuit_mean": {
+                "mae": 1.9956499112946975,
+                "rmse": 2.214483572603443,
+                "bias": -0.539405085783156
+              },
+              "global_mean": {
+                "mae": 7.462098332092165,
+                "rmse": 7.76504289521793,
+                "bias": -7.462098332092165
+              }
+            },
+            "accepted_only": {
+              "lr": null,
+              "circuit_mean": null,
+              "global_mean": null
+            }
+          }
+        },
+        "by_compound": {
+          "HARD": {
+            "total": 212,
+            "accepted": 0,
+            "rejected": 212,
+            "reasons": {
+              "temperature_outside_circuit": 170,
+              "age_outside_circuit": 11,
+              "unseen_compound": 87
+            },
+            "all_repeat_circuit": {
+              "lr": {
+                "mae": 1.4677667561298184,
+                "rmse": 1.722695173686191,
+                "bias": 0.42846665479739765
+              },
+              "circuit_mean": {
+                "mae": 1.5619843877389885,
+                "rmse": 1.8807698618143494,
+                "bias": -0.9698792939956236
+              },
+              "global_mean": {
+                "mae": 11.866344231973496,
+                "rmse": 12.885453250454558,
+                "bias": 5.665809236286996
+              }
+            },
+            "accepted_only": {
+              "lr": null,
+              "circuit_mean": null,
+              "global_mean": null
+            }
+          },
+          "MEDIUM": {
+            "total": 193,
+            "accepted": 7,
+            "rejected": 186,
+            "reasons": {
+              "temperature_outside_circuit_compound_age": 44,
+              "temperature_outside_circuit": 127,
+              "age_outside_circuit": 27,
+              "unseen_circuit_compound_age": 13,
+              "unseen_compound": 3
+            },
+            "all_repeat_circuit": {
+              "lr": {
+                "mae": 1.3733843692914458,
+                "rmse": 1.7478944391096118,
+                "bias": 0.695163114378362
+              },
+              "circuit_mean": {
+                "mae": 1.4839735509321097,
+                "rmse": 1.8233197697246182,
+                "bias": -0.47906500859028367
+              },
+              "global_mean": {
+                "mae": 9.148386840775796,
+                "rmse": 10.071941506426302,
+                "bias": 2.0336410869087076
+              }
+            },
+            "accepted_only": {
+              "lr": {
+                "mae": 0.9327946489234193,
+                "rmse": 1.1508432102567938,
+                "bias": 0.2583507811665413
+              },
+              "circuit_mean": {
+                "mae": 0.6854477172356407,
+                "rmse": 1.2869195605038937,
+                "bias": -0.6138541973593509
+              },
+              "global_mean": {
+                "mae": 6.087993998223786,
+                "rmse": 6.192173762258346,
+                "bias": -6.087993998223786
+              }
+            }
+          },
+          "SOFT": {
+            "total": 466,
+            "accepted": 20,
+            "rejected": 446,
+            "reasons": {
+              "temperature_outside_circuit": 406,
+              "age_outside_circuit": 29,
+              "temperature_outside_circuit_compound_age": 34,
+              "unseen_circuit_compound_age": 6
+            },
+            "all_repeat_circuit": {
+              "lr": {
+                "mae": 1.5354512196659664,
+                "rmse": 1.8329275534596852,
+                "bias": 1.0651581377028327
+              },
+              "circuit_mean": {
+                "mae": 1.7361500993594476,
+                "rmse": 1.941304066163279,
+                "bias": 1.270090824239358
+              },
+              "global_mean": {
+                "mae": 8.90263467000816,
+                "rmse": 9.611802454727753,
+                "bias": 4.42600937394053
+              }
+            },
+            "accepted_only": {
+              "lr": {
+                "mae": 0.6284411289962805,
+                "rmse": 0.8604990394951804,
+                "bias": 0.15350475225048116
+              },
+              "circuit_mean": {
+                "mae": 0.7781652471796157,
+                "rmse": 0.939953810293361,
+                "bias": 0.708854340430694
+              },
+              "global_mean": {
+                "mae": 4.977066026972837,
+                "rmse": 5.14880887626167,
+                "bias": -3.9575511410809296
+              }
+            }
+          }
+        },
+        "by_temperature_5c_lower_inclusive": {
+          "20": {
+            "total": 3,
+            "accepted": 0,
+            "rejected": 3,
+            "reasons": {
+              "temperature_outside_circuit": 3
+            },
+            "all_repeat_circuit": {
+              "lr": {
+                "mae": 2.194923293764603,
+                "rmse": 2.485848355821465,
+                "bias": 1.764553375162843
+              },
+              "circuit_mean": {
+                "mae": 1.8223859649239718,
+                "rmse": 2.2423203459199192,
+                "bias": -0.3384912281052503
+              },
+              "global_mean": {
+                "mae": 7.26118447441426,
+                "rmse": 7.591984206628522,
+                "bias": -7.26118447441426
+              }
+            },
+            "accepted_only": {
+              "lr": null,
+              "circuit_mean": null,
+              "global_mean": null
+            }
+          },
+          "25": {
+            "total": 155,
+            "accepted": 0,
+            "rejected": 155,
+            "reasons": {
+              "temperature_outside_circuit_compound_age": 10,
+              "temperature_outside_circuit": 145,
+              "age_outside_circuit": 19
+            },
+            "all_repeat_circuit": {
+              "lr": {
+                "mae": 1.7558644099907375,
+                "rmse": 2.1552934072438807,
+                "bias": 1.5434828176270026
+              },
+              "circuit_mean": {
+                "mae": 1.9957334566695661,
+                "rmse": 2.1824194751494765,
+                "bias": 0.5024969444937182
+              },
+              "global_mean": {
+                "mae": 7.138109553614096,
+                "rmse": 7.363105027013785,
+                "bias": -1.5774963023648003
+              }
+            },
+            "accepted_only": {
+              "lr": null,
+              "circuit_mean": null,
+              "global_mean": null
+            }
+          },
+          "30": {
+            "total": 148,
+            "accepted": 0,
+            "rejected": 148,
+            "reasons": {
+              "temperature_outside_circuit": 148,
+              "age_outside_circuit": 2
+            },
+            "all_repeat_circuit": {
+              "lr": {
+                "mae": 1.8349141765737045,
+                "rmse": 2.0976270662383683,
+                "bias": 1.7715273317986964
+              },
+              "circuit_mean": {
+                "mae": 1.6522496467656778,
+                "rmse": 1.892797243327053,
+                "bias": 1.4424355240928721
+              },
+              "global_mean": {
+                "mae": 11.969205127851938,
+                "rmse": 13.010232558136877,
+                "bias": 6.42106102108799
+              }
+            },
+            "accepted_only": {
+              "lr": null,
+              "circuit_mean": null,
+              "global_mean": null
+            }
+          },
+          "35": {
+            "total": 178,
+            "accepted": 22,
+            "rejected": 156,
+            "reasons": {
+              "temperature_outside_circuit": 119,
+              "temperature_outside_circuit_compound_age": 30,
+              "unseen_circuit_compound_age": 6,
+              "age_outside_circuit": 1
+            },
+            "all_repeat_circuit": {
+              "lr": {
+                "mae": 1.366123985449077,
+                "rmse": 1.5651251626877305,
+                "bias": 1.0156786303533147
+              },
+              "circuit_mean": {
+                "mae": 1.418755002685794,
+                "rmse": 1.6450698752969084,
+                "bias": 0.5503445329259973
+              },
+              "global_mean": {
+                "mae": 9.2807227901007,
+                "rmse": 10.40536257116549,
+                "bias": 5.013064589261768
+              }
+            },
+            "accepted_only": {
+              "lr": {
+                "mae": 0.7748983272214844,
+                "rmse": 1.0182634280541554,
+                "bias": 0.2909426071096503
+              },
+              "circuit_mean": {
+                "mae": 0.8470281162061862,
+                "rmse": 1.138895999777419,
+                "bias": 0.5231068416016875
+              },
+              "global_mean": {
+                "mae": 4.951032959262748,
+                "rmse": 5.053332632459945,
+                "bias": -4.951032959262748
+              }
+            }
+          },
+          "40": {
+            "total": 144,
+            "accepted": 4,
+            "rejected": 140,
+            "reasons": {
+              "temperature_outside_circuit": 135,
+              "age_outside_circuit": 43,
+              "temperature_outside_circuit_compound_age": 5,
+              "unseen_compound": 3
+            },
+            "all_repeat_circuit": {
+              "lr": {
+                "mae": 1.158964654608021,
+                "rmse": 1.4323248250622074,
+                "bias": 0.01760645830302998
+              },
+              "circuit_mean": {
+                "mae": 1.211043156821584,
+                "rmse": 1.4746410528678098,
+                "bias": -0.06417689186299223
+              },
+              "global_mean": {
+                "mae": 12.167664973776409,
+                "rmse": 12.841739989527285,
+                "bias": 11.436822470030183
+              }
+            },
+            "accepted_only": {
+              "lr": {
+                "mae": 0.38746635167664323,
+                "rmse": 0.5046202820925113,
+                "bias": -0.25535758160664557
+              },
+              "circuit_mean": {
+                "mae": 0.31035567010824394,
+                "rmse": 0.3506907040802537,
+                "bias": -0.28571134021649414
+              },
+              "global_mean": {
+                "mae": 5.759851141080929,
+                "rmse": 5.763439786048891,
+                "bias": -5.759851141080929
+              }
+            }
+          },
+          "45": {
+            "total": 138,
+            "accepted": 1,
+            "rejected": 137,
+            "reasons": {
+              "temperature_outside_circuit_compound_age": 29,
+              "unseen_circuit_compound_age": 10,
+              "unseen_compound": 26,
+              "temperature_outside_circuit": 74,
+              "age_outside_circuit": 2
+            },
+            "all_repeat_circuit": {
+              "lr": {
+                "mae": 1.6570026647561127,
+                "rmse": 1.9336284742128158,
+                "bias": 0.735490680750784
+              },
+              "circuit_mean": {
+                "mae": 1.7944488931449238,
+                "rmse": 2.0206544851573436,
+                "bias": 0.5916148473455378
+              },
+              "global_mean": {
+                "mae": 10.878229839436036,
+                "rmse": 11.17146617383496,
+                "bias": 7.665982192252403
+              }
+            },
+            "accepted_only": {
+              "lr": {
+                "mae": 0.5007565168103127,
+                "rmse": 0.5007565168103127,
+                "bias": -0.5007565168103127
+              },
+              "circuit_mean": {
+                "mae": 0.48539772727272634,
+                "rmse": 0.48539772727272634,
+                "bias": -0.48539772727272634
+              },
+              "global_mean": {
+                "mae": 10.195148858919069,
+                "rmse": 10.195148858919069,
+                "bias": 10.195148858919069
+              }
+            }
+          },
+          "50": {
+            "total": 105,
+            "accepted": 0,
+            "rejected": 105,
+            "reasons": {
+              "temperature_outside_circuit": 79,
+              "unseen_circuit_compound_age": 3,
+              "unseen_compound": 61,
+              "temperature_outside_circuit_compound_age": 4
+            },
+            "all_repeat_circuit": {
+              "lr": {
+                "mae": 0.9782057615667641,
+                "rmse": 1.1839519851017581,
+                "bias": -0.668364552804031
+              },
+              "circuit_mean": {
+                "mae": 1.8351636963601083,
+                "rmse": 2.194886878848274,
+                "bias": -1.5897747288919288
+              },
+              "global_mean": {
+                "mae": 5.952289236309501,
+                "rmse": 6.141652210521436,
+                "bias": -5.952289236309501
+              }
+            },
+            "accepted_only": {
+              "lr": null,
+              "circuit_mean": null,
+              "global_mean": null
+            }
+          }
+        },
+        "by_age_5lap_lower_inclusive": {
+          "0": {
+            "total": 448,
+            "accepted": 18,
+            "rejected": 430,
+            "reasons": {
+              "temperature_outside_circuit_compound_age": 32,
+              "temperature_outside_circuit": 379,
+              "unseen_compound": 22,
+              "age_outside_circuit": 20
+            },
+            "all_repeat_circuit": {
+              "lr": {
+                "mae": 1.4494837153751585,
+                "rmse": 1.7923897103986344,
+                "bias": 0.9171541706036793
+              },
+              "circuit_mean": {
+                "mae": 1.4909383245027192,
+                "rmse": 1.752893545898708,
+                "bias": 1.0781318768360286
+              },
+              "global_mean": {
+                "mae": 8.701106563981678,
+                "rmse": 9.614655842080989,
+                "bias": 3.593157787494964
+              }
+            },
+            "accepted_only": {
+              "lr": {
+                "mae": 0.3767577457646796,
+                "rmse": 0.4748979088692976,
+                "bias": -0.13648484076480827
+              },
+              "circuit_mean": {
+                "mae": 0.5976048109908353,
+                "rmse": 0.6927955584697465,
+                "bias": 0.44206643756128333
+              },
+              "global_mean": {
+                "mae": 5.032073363303152,
+                "rmse": 5.060267313520343,
+                "bias": -5.032073363303152
+              }
+            }
+          },
+          "5": {
+            "total": 223,
+            "accepted": 9,
+            "rejected": 214,
+            "reasons": {
+              "temperature_outside_circuit_compound_age": 35,
+              "temperature_outside_circuit": 160,
+              "age_outside_circuit": 16,
+              "unseen_circuit_compound_age": 6,
+              "unseen_compound": 22
+            },
+            "all_repeat_circuit": {
+              "lr": {
+                "mae": 1.6794782788056528,
+                "rmse": 1.9372198124921847,
+                "bias": 0.9966673026164817
+              },
+              "circuit_mean": {
+                "mae": 1.7780302623784514,
+                "rmse": 2.0102418957400947,
+                "bias": 0.3293846758824834
+              },
+              "global_mean": {
+                "mae": 9.924865352235775,
+                "rmse": 10.773114001093516,
+                "bias": 4.980269935156739
+              }
+            },
+            "accepted_only": {
+              "lr": {
+                "mae": 1.3685272998472569,
+                "rmse": 1.4914850232916605,
+                "bias": 0.8150308496602179
+              },
+              "circuit_mean": {
+                "mae": 1.0671724851563071,
+                "rmse": 1.5137890155029148,
+                "bias": 0.21365683899948035
+              },
+              "global_mean": {
+                "mae": 5.731106443062945,
+                "rmse": 6.125468445418335,
+                "bias": -3.465517807747596
+              }
+            }
+          },
+          "10": {
+            "total": 119,
+            "accepted": 0,
+            "rejected": 119,
+            "reasons": {
+              "temperature_outside_circuit": 88,
+              "age_outside_circuit": 23,
+              "unseen_circuit_compound_age": 11,
+              "unseen_compound": 35,
+              "temperature_outside_circuit_compound_age": 11
+            },
+            "all_repeat_circuit": {
+              "lr": {
+                "mae": 1.3922336411157952,
+                "rmse": 1.710488254321989,
+                "bias": 0.09762933174955174
+              },
+              "circuit_mean": {
+                "mae": 2.193604935111819,
+                "rmse": 2.3941344332049956,
+                "bias": -1.4092873020048517
+              },
+              "global_mean": {
+                "mae": 9.806952818256377,
+                "rmse": 10.52691895878266,
+                "bias": 0.1526362538854569
+              }
+            },
+            "accepted_only": {
+              "lr": null,
+              "circuit_mean": null,
+              "global_mean": null
+            }
+          },
+          "15": {
+            "total": 46,
+            "accepted": 0,
+            "rejected": 46,
+            "reasons": {
+              "temperature_outside_circuit": 41,
+              "age_outside_circuit": 2,
+              "unseen_compound": 11,
+              "unseen_circuit_compound_age": 2
+            },
+            "all_repeat_circuit": {
+              "lr": {
+                "mae": 1.0818302955156,
+                "rmse": 1.299472904257771,
+                "bias": 0.5258193539258665
+              },
+              "circuit_mean": {
+                "mae": 1.5398770383567424,
+                "rmse": 1.8512947870951177,
+                "bias": -1.4061570563799457
+              },
+              "global_mean": {
+                "mae": 12.97867573967102,
+                "rmse": 13.639490355957705,
+                "bias": 7.893953206745159
+              }
+            },
+            "accepted_only": {
+              "lr": null,
+              "circuit_mean": null,
+              "global_mean": null
+            }
+          },
+          "20": {
+            "total": 25,
+            "accepted": 0,
+            "rejected": 25,
+            "reasons": {
+              "temperature_outside_circuit": 25
+            },
+            "all_repeat_circuit": {
+              "lr": {
+                "mae": 1.4266320327302122,
+                "rmse": 1.4595823006581263,
+                "bias": 1.4266320327302122
+              },
+              "circuit_mean": {
+                "mae": 0.7764480829067344,
+                "rmse": 0.8339403910649389,
+                "bias": -0.7764480829067344
+              },
+              "global_mean": {
+                "mae": 15.932788858919073,
+                "rmse": 15.935694078806097,
+                "bias": 15.932788858919073
+              }
+            },
+            "accepted_only": {
+              "lr": null,
+              "circuit_mean": null,
+              "global_mean": null
+            }
+          },
+          "25": {
+            "total": 6,
+            "accepted": 0,
+            "rejected": 6,
+            "reasons": {
+              "temperature_outside_circuit": 6,
+              "age_outside_circuit": 2
+            },
+            "all_repeat_circuit": {
+              "lr": {
+                "mae": 1.5664122576735788,
+                "rmse": 1.6110123464172557,
+                "bias": 1.5664122576735788
+              },
+              "circuit_mean": {
+                "mae": 1.0545880829067376,
+                "rmse": 1.1289437281262404,
+                "bias": -1.0545880829067376
+              },
+              "global_mean": {
+                "mae": 15.654648858919069,
+                "rmse": 15.65983361382626,
+                "bias": 15.654648858919069
+              }
+            },
+            "accepted_only": {
+              "lr": null,
+              "circuit_mean": null,
+              "global_mean": null
+            }
+          },
+          "30": {
+            "total": 3,
+            "accepted": 0,
+            "rejected": 3,
+            "reasons": {
+              "age_outside_circuit": 3,
+              "temperature_outside_circuit": 3
+            },
+            "all_repeat_circuit": {
+              "lr": {
+                "mae": 1.81617441617126,
+                "rmse": 1.818299169138139,
+                "bias": 1.81617441617126
+              },
+              "circuit_mean": {
+                "mae": 1.1107547495734025,
+                "rmse": 1.1237255014409708,
+                "bias": -1.1107547495734025
+              },
+              "global_mean": {
+                "mae": 15.598482192252405,
+                "rmse": 15.599411193724727,
+                "bias": 15.598482192252405
+              }
+            },
+            "accepted_only": {
+              "lr": null,
+              "circuit_mean": null,
+              "global_mean": null
+            }
+          },
+          "35": {
+            "total": 1,
+            "accepted": 0,
+            "rejected": 1,
+            "reasons": {
+              "age_outside_circuit": 1,
+              "temperature_outside_circuit": 1
+            },
+            "all_repeat_circuit": {
+              "lr": {
+                "mae": 1.904848776071404,
+                "rmse": 1.904848776071404,
+                "bias": 1.904848776071404
+              },
+              "circuit_mean": {
+                "mae": 1.208088082906741,
+                "rmse": 1.208088082906741,
+                "bias": -1.208088082906741
+              },
+              "global_mean": {
+                "mae": 15.501148858919066,
+                "rmse": 15.501148858919066,
+                "bias": 15.501148858919066
+              }
+            },
+            "accepted_only": {
+              "lr": null,
+              "circuit_mean": null,
+              "global_mean": null
+            }
+          }
+        }
+      }
+    },
+    "test": {
+      "legacy_marginal": {
+        "total": 983,
+        "accepted": 119,
+        "rejected": 864,
+        "reasons": {
+          "temperature_outside_circuit": 860,
+          "unseen_compound": 6,
+          "age_outside_circuit": 5
+        },
+        "all_repeat_circuit": {
+          "lr": {
+            "mae": 2.7210982615082067,
+            "rmse": 3.524646431861193,
+            "bias": 2.4894847458960148
+          },
+          "circuit_mean": {
+            "mae": 2.4376729109700768,
+            "rmse": 3.0311390678942898,
+            "bias": 2.2833667064737195
+          },
+          "global_mean": {
+            "mae": 7.256749462332632,
+            "rmse": 8.925553940132609,
+            "bias": -0.690503226533625
+          }
+        },
+        "accepted_only": {
+          "lr": {
+            "mae": 2.0747560425782403,
+            "rmse": 2.3839437818680667,
+            "bias": 1.9747573285521398
+          },
+          "circuit_mean": {
+            "mae": 2.077055136487583,
+            "rmse": 2.393413326567152,
+            "bias": 2.0122861288845413
+          },
+          "global_mean": {
+            "mae": 7.133301331115026,
+            "rmse": 8.2963429838819,
+            "bias": -7.056044418391852
+          }
+        },
+        "by_circuit": {
+          "Austin": {
+            "total": 175,
+            "accepted": 36,
+            "rejected": 139,
+            "reasons": {
+              "temperature_outside_circuit": 139,
+              "age_outside_circuit": 1
+            },
+            "all_repeat_circuit": {
+              "lr": {
+                "mae": 2.747055531814288,
+                "rmse": 3.061002891089209,
+                "bias": 2.6710002165434634
+              },
+              "circuit_mean": {
+                "mae": 2.370967380952386,
+                "rmse": 2.86825420999686,
+                "bias": 2.354221190476196
+              },
+              "global_mean": {
+                "mae": 12.277588283938071,
+                "rmse": 12.386432047582185,
+                "bias": -12.277588283938071
+              }
+            },
+            "accepted_only": {
+              "lr": {
+                "mae": 2.527340506270658,
+                "rmse": 2.8052539300932486,
+                "bias": 2.3679425065827235
+              },
+              "circuit_mean": {
+                "mae": 2.8151273148148195,
+                "rmse": 3.0486166651746474,
+                "bias": 2.8071250000000045
+              },
+              "global_mean": {
+                "mae": 11.824684474414264,
+                "rmse": 11.884328997676278,
+                "bias": -11.824684474414264
+              }
+            }
+          },
+          "Baku": {
+            "total": 29,
+            "accepted": 0,
+            "rejected": 29,
+            "reasons": {
+              "temperature_outside_circuit": 29
+            },
+            "all_repeat_circuit": {
+              "lr": {
+                "mae": 1.183611363341834,
+                "rmse": 1.5096734638566307,
+                "bias": 0.6643424946997963
+              },
+              "circuit_mean": {
+                "mae": 1.6257656104380174,
+                "rmse": 1.9176246087486233,
+                "bias": 1.370063839701761
+              },
+              "global_mean": {
+                "mae": 19.54336838246024,
+                "rmse": 19.58937101970777,
+                "bias": -19.54336838246024
+              }
+            },
+            "accepted_only": {
+              "lr": null,
+              "circuit_mean": null,
+              "global_mean": null
+            }
+          },
+          "Interlagos": {
+            "total": 180,
+            "accepted": 0,
+            "rejected": 180,
+            "reasons": {
+              "temperature_outside_circuit": 180,
+              "age_outside_circuit": 2
+            },
+            "all_repeat_circuit": {
+              "lr": {
+                "mae": 1.0034719652219652,
+                "rmse": 1.2253295355591904,
+                "bias": 0.46278864586553964
+              },
+              "circuit_mean": {
+                "mae": 1.2855407407407407,
+                "rmse": 1.7085972966800058,
+                "bias": 1.0652000000000008
+              },
+              "global_mean": {
+                "mae": 11.618682192252406,
+                "rmse": 11.695231060854905,
+                "bias": 11.618682192252406
+              }
+            },
+            "accepted_only": {
+              "lr": null,
+              "circuit_mean": null,
+              "global_mean": null
+            }
+          },
+          "Las Vegas": {
+            "total": 46,
+            "accepted": 0,
+            "rejected": 46,
+            "reasons": {
+              "temperature_outside_circuit": 46
+            },
+            "all_repeat_circuit": {
+              "lr": {
+                "mae": 1.3001743279467775,
+                "rmse": 1.5677728671680005,
+                "bias": 0.5479130160311493
+              },
+              "circuit_mean": {
+                "mae": 1.603956521739126,
+                "rmse": 1.9030076966418836,
+                "bias": 1.1607826086956454
+              },
+              "global_mean": {
+                "mae": 10.853568532385276,
+                "rmse": 10.957826970527133,
+                "bias": -10.853568532385276
+              }
+            },
+            "accepted_only": {
+              "lr": null,
+              "circuit_mean": null,
+              "global_mean": null
+            }
+          },
+          "Lusail": {
+            "total": 175,
+            "accepted": 0,
+            "rejected": 175,
+            "reasons": {
+              "temperature_outside_circuit": 175,
+              "age_outside_circuit": 2
+            },
+            "all_repeat_circuit": {
+              "lr": {
+                "mae": 6.735910019946467,
+                "rmse": 6.844582475205141,
+                "bias": 6.735910019946467
+              },
+              "circuit_mean": {
+                "mae": 5.229709686411154,
+                "rmse": 5.377249738600332,
+                "bias": 5.229709686411154
+              },
+              "global_mean": {
+                "mae": 1.087314917013081,
+                "rmse": 1.291276520934906,
+                "bias": -0.32006828393807185
+              }
+            },
+            "accepted_only": {
+              "lr": null,
+              "circuit_mean": null,
+              "global_mean": null
+            }
+          },
+          "Mexico City": {
+            "total": 112,
+            "accepted": 0,
+            "rejected": 112,
+            "reasons": {
+              "temperature_outside_circuit": 112
+            },
+            "all_repeat_circuit": {
+              "lr": {
+                "mae": 2.753285747101477,
+                "rmse": 2.9478424895706734,
+                "bias": 2.753285747101477
+              },
+              "circuit_mean": {
+                "mae": 1.7761959440753026,
+                "rmse": 2.1221970221692064,
+                "bias": 1.6804808277962326
+              },
+              "global_mean": {
+                "mae": 6.262032787490499,
+                "rmse": 6.3947446407123385,
+                "bias": 6.262032787490499
+              }
+            },
+            "accepted_only": {
+              "lr": null,
+              "circuit_mean": null,
+              "global_mean": null
+            }
+          },
+          "Monza": {
+            "total": 101,
+            "accepted": 0,
+            "rejected": 101,
+            "reasons": {
+              "temperature_outside_circuit": 101
+            },
+            "all_repeat_circuit": {
+              "lr": {
+                "mae": 1.0617916012397381,
+                "rmse": 1.2950804723485025,
+                "bias": 0.46580201271838967
+              },
+              "circuit_mean": {
+                "mae": 2.0117736695544592,
+                "rmse": 2.16243147662561,
+                "bias": 1.4481468131188184
+              },
+              "global_mean": {
+                "mae": 3.207695529146509,
+                "rmse": 3.5732389396663207,
+                "bias": 3.1920300470378833
+              }
+            },
+            "accepted_only": {
+              "lr": null,
+              "circuit_mean": null,
+              "global_mean": null
+            }
+          },
+          "Singapore": {
+            "total": 79,
+            "accepted": 57,
+            "rejected": 22,
+            "reasons": {
+              "temperature_outside_circuit": 22
+            },
+            "all_repeat_circuit": {
+              "lr": {
+                "mae": 2.3302576847660275,
+                "rmse": 2.5288037712906752,
+                "bias": 2.2426277678392736
+              },
+              "circuit_mean": {
+                "mae": 2.315175406871603,
+                "rmse": 2.5752784723255107,
+                "bias": 2.2212585895117467
+              },
+              "global_mean": {
+                "mae": 6.961306837283459,
+                "rmse": 7.082221570337444,
+                "bias": -6.961306837283459
+              }
+            },
+            "accepted_only": {
+              "lr": {
+                "mae": 2.275214865745457,
+                "rmse": 2.502939937746827,
+                "bias": 2.16711804152896
+              },
+              "circuit_mean": {
+                "mae": 2.055616541353377,
+                "rmse": 2.3356816115225447,
+                "bias": 1.9254511278195408
+              },
+              "global_mean": {
+                "mae": 7.257114298975668,
+                "rmse": 7.3765679345600885,
+                "bias": -7.257114298975668
+              }
+            }
+          },
+          "Yas Marina Circuit": {
+            "total": 86,
+            "accepted": 26,
+            "rejected": 60,
+            "reasons": {
+              "temperature_outside_circuit": 56,
+              "unseen_compound": 6
+            },
+            "all_repeat_circuit": {
+              "lr": {
+                "mae": 1.6379488912200155,
+                "rmse": 1.793127339751857,
+                "bias": 1.6348921612941334
+              },
+              "circuit_mean": {
+                "mae": 1.4972733157516191,
+                "rmse": 1.6441429542667547,
+                "bias": 1.4249024214816604
+              },
+              "global_mean": {
+                "mae": 0.7194636085104161,
+                "rmse": 0.8770051485877546,
+                "bias": 0.3102883938027918
+              }
+            },
+            "accepted_only": {
+              "lr": {
+                "mae": 1.0086332112913785,
+                "rmse": 1.175238203230959,
+                "bias": 1.0086332112913785
+              },
+              "circuit_mean": {
+                "mae": 1.1021090404440945,
+                "rmse": 1.1789545017540404,
+                "bias": 1.1021090404440945
+              },
+              "global_mean": {
+                "mae": 0.36610393392930207,
+                "rmse": 0.4188624534178934,
+                "bias": -0.012504987234774053
+              }
+            }
+          }
+        },
+        "by_compound": {
+          "HARD": {
+            "total": 180,
+            "accepted": 32,
+            "rejected": 148,
+            "reasons": {
+              "unseen_compound": 6,
+              "temperature_outside_circuit": 144,
+              "age_outside_circuit": 1
+            },
+            "all_repeat_circuit": {
+              "lr": {
+                "mae": 3.454183246559676,
+                "rmse": 4.003032601869165,
+                "bias": 3.4084048209717355
+              },
+              "circuit_mean": {
+                "mae": 2.661686433392475,
+                "rmse": 3.1614503512005188,
+                "bias": 2.651095692651734
+              },
+              "global_mean": {
+                "mae": 9.874362125405272,
+                "rmse": 11.04937441662371,
+                "bias": -9.764190029969818
+              }
+            },
+            "accepted_only": {
+              "lr": {
+                "mae": 2.578706689105326,
+                "rmse": 2.843096558518983,
+                "bias": 2.520733324634337
+              },
+              "circuit_mean": {
+                "mae": 2.9155208333333382,
+                "rmse": 3.1200879656180334,
+                "bias": 2.9155208333333382
+              },
+              "global_mean": {
+                "mae": 11.71628864108093,
+                "rmse": 11.768861742102155,
+                "bias": -11.71628864108093
+              }
+            }
+          },
+          "MEDIUM": {
+            "total": 391,
+            "accepted": 46,
+            "rejected": 345,
+            "reasons": {
+              "temperature_outside_circuit": 345,
+              "age_outside_circuit": 4
+            },
+            "all_repeat_circuit": {
+              "lr": {
+                "mae": 3.1892081158621983,
+                "rmse": 4.15210877693146,
+                "bias": 2.996941183834611
+              },
+              "circuit_mean": {
+                "mae": 2.39234721238046,
+                "rmse": 3.074178152958298,
+                "bias": 2.139070419185829
+              },
+              "global_mean": {
+                "mae": 6.404563021988009,
+                "rmse": 7.984558015280776,
+                "bias": 3.463913564801423
+              }
+            },
+            "accepted_only": {
+              "lr": {
+                "mae": 2.3296541742570263,
+                "rmse": 2.559991966868575,
+                "bias": 2.2890927820726903
+              },
+              "circuit_mean": {
+                "mae": 1.770616264860937,
+                "rmse": 1.9493527218198974,
+                "bias": 1.6132063269727368
+              },
+              "global_mean": {
+                "mae": 7.306864085334763,
+                "rmse": 7.640892540763898,
+                "bias": -7.280112010646149
+              }
+            }
+          },
+          "SOFT": {
+            "total": 412,
+            "accepted": 41,
+            "rejected": 371,
+            "reasons": {
+              "temperature_outside_circuit": 371
+            },
+            "all_repeat_circuit": {
+              "lr": {
+                "mae": 1.9565685276206457,
+                "rmse": 2.5056866213151268,
+                "bias": 1.6064238702949933
+              },
+              "circuit_mean": {
+                "mae": 2.3828183335732525,
+                "rmse": 2.9301660450809788,
+                "bias": 2.2596497909822704
+              },
+              "global_mean": {
+                "mae": 6.921882032288146,
+                "rmse": 8.731116897107624,
+                "bias": -0.6689336653527742
+              }
+            },
+            "accepted_only": {
+              "lr": {
+                "mae": 1.3954454390150477,
+                "rmse": 1.683299035097219,
+                "bias": 1.1959606764405388
+              },
+              "circuit_mean": {
+                "mae": 1.766452351018354,
+                "rmse": 2.1828913030245607,
+                "bias": 1.7550705275572618
+              },
+              "global_mean": {
+                "mae": 3.3616066820170616,
+                "rmse": 5.115407433384632,
+                "bias": -3.1673877264467825
+              }
+            }
+          }
+        },
+        "by_temperature_5c_lower_inclusive": {
+          "15": {
+            "total": 46,
+            "accepted": 0,
+            "rejected": 46,
+            "reasons": {
+              "temperature_outside_circuit": 46
+            },
+            "all_repeat_circuit": {
+              "lr": {
+                "mae": 1.3001743279467775,
+                "rmse": 1.5677728671680005,
+                "bias": 0.5479130160311493
+              },
+              "circuit_mean": {
+                "mae": 1.603956521739126,
+                "rmse": 1.9030076966418836,
+                "bias": 1.1607826086956454
+              },
+              "global_mean": {
+                "mae": 10.853568532385276,
+                "rmse": 10.957826970527133,
+                "bias": -10.853568532385276
+              }
+            },
+            "accepted_only": {
+              "lr": null,
+              "circuit_mean": null,
+              "global_mean": null
+            }
+          },
+          "20": {
+            "total": 91,
+            "accepted": 0,
+            "rejected": 91,
+            "reasons": {
+              "temperature_outside_circuit": 91,
+              "age_outside_circuit": 2
+            },
+            "all_repeat_circuit": {
+              "lr": {
+                "mae": 7.2128936179960945,
+                "rmse": 7.286925037819668,
+                "bias": 7.2128936179960945
+              },
+              "circuit_mean": {
+                "mae": 5.439498257839725,
+                "rmse": 5.612726806221734,
+                "bias": 5.439498257839725
+              },
+              "global_mean": {
+                "mae": 1.1857601283575563,
+                "rmse": 1.3880643065902223,
+                "bias": -0.11027971250950035
+              }
+            },
+            "accepted_only": {
+              "lr": null,
+              "circuit_mean": null,
+              "global_mean": null
+            }
+          },
+          "25": {
+            "total": 89,
+            "accepted": 0,
+            "rejected": 89,
+            "reasons": {
+              "temperature_outside_circuit": 89
+            },
+            "all_repeat_circuit": {
+              "lr": {
+                "mae": 6.001475265970677,
+                "rmse": 6.182321333935282,
+                "bias": 6.001475265970677
+              },
+              "circuit_mean": {
+                "mae": 4.795362435497889,
+                "rmse": 4.980145610336491,
+                "bias": 4.760616159041134
+              },
+              "global_mean": {
+                "mae": 1.2221762145095156,
+                "rmse": 1.7333884562534236,
+                "bias": -0.2199859725416034
+              }
+            },
+            "accepted_only": {
+              "lr": null,
+              "circuit_mean": null,
+              "global_mean": null
+            }
+          },
+          "30": {
+            "total": 131,
+            "accepted": 0,
+            "rejected": 131,
+            "reasons": {
+              "temperature_outside_circuit": 131
+            },
+            "all_repeat_circuit": {
+              "lr": {
+                "mae": 2.4280896644839,
+                "rmse": 2.7102947464193448,
+                "bias": 2.3131370141738303
+              },
+              "circuit_mean": {
+                "mae": 1.7367248445853953,
+                "rmse": 2.074056232017347,
+                "bias": 1.6314101913914587
+              },
+              "global_mean": {
+                "mae": 9.221823409932,
+                "rmse": 10.814433823899602,
+                "bias": 0.5690343551022765
+              }
+            },
+            "accepted_only": {
+              "lr": null,
+              "circuit_mean": null,
+              "global_mean": null
+            }
+          },
+          "35": {
+            "total": 313,
+            "accepted": 93,
+            "rejected": 220,
+            "reasons": {
+              "temperature_outside_circuit": 220,
+              "unseen_compound": 2,
+              "age_outside_circuit": 1
+            },
+            "all_repeat_circuit": {
+              "lr": {
+                "mae": 2.50652530894074,
+                "rmse": 2.7784914523107336,
+                "bias": 2.44104504573552
+              },
+              "circuit_mean": {
+                "mae": 2.253896351641852,
+                "rmse": 2.6450345984578014,
+                "bias": 2.2039978187769167
+              },
+              "global_mean": {
+                "mae": 8.882051103298402,
+                "rmse": 9.968635261722165,
+                "bias": -8.413480534052177
+              }
+            },
+            "accepted_only": {
+              "lr": {
+                "mae": 2.372811887884245,
+                "rmse": 2.62409956080199,
+                "bias": 2.244856544130417
+              },
+              "circuit_mean": {
+                "mae": 2.349620711725548,
+                "rmse": 2.6346422054436447,
+                "bias": 2.266744239631333
+              },
+              "global_mean": {
+                "mae": 9.025205979790607,
+                "rmse": 9.382049855236659,
+                "bias": -9.025205979790607
+              }
+            }
+          },
+          "40": {
+            "total": 33,
+            "accepted": 26,
+            "rejected": 7,
+            "reasons": {
+              "unseen_compound": 4,
+              "temperature_outside_circuit": 3
+            },
+            "all_repeat_circuit": {
+              "lr": {
+                "mae": 1.034718560584548,
+                "rmse": 1.1917069799335744,
+                "bias": 1.034718560584548
+              },
+              "circuit_mean": {
+                "mae": 1.0591561279678245,
+                "rmse": 1.1446734449555345,
+                "bias": 0.9924144847313359
+              },
+              "global_mean": {
+                "mae": 0.531998726895955,
+                "rmse": 0.8457988642968922,
+                "bias": -0.03557841380820142
+              }
+            },
+            "accepted_only": {
+              "lr": {
+                "mae": 1.0086332112913785,
+                "rmse": 1.175238203230959,
+                "bias": 1.0086332112913785
+              },
+              "circuit_mean": {
+                "mae": 1.1021090404440945,
+                "rmse": 1.1789545017540404,
+                "bias": 1.1021090404440945
+              },
+              "global_mean": {
+                "mae": 0.36610393392930207,
+                "rmse": 0.4188624534178934,
+                "bias": -0.012504987234774053
+              }
+            }
+          },
+          "45": {
+            "total": 100,
+            "accepted": 0,
+            "rejected": 100,
+            "reasons": {
+              "temperature_outside_circuit": 100
+            },
+            "all_repeat_circuit": {
+              "lr": {
+                "mae": 1.0713412008289451,
+                "rmse": 1.3014959216835829,
+                "bias": 0.4693917164223832
+              },
+              "circuit_mean": {
+                "mae": 2.013388750000004,
+                "rmse": 2.165325878749354,
+                "bias": 1.4441256250000063
+              },
+              "global_mean": {
+                "mae": 3.203830995848782,
+                "rmse": 3.5730292225150464,
+                "bias": 3.188008858919071
+              }
+            },
+            "accepted_only": {
+              "lr": null,
+              "circuit_mean": null,
+              "global_mean": null
+            }
+          },
+          "50": {
+            "total": 78,
+            "accepted": 0,
+            "rejected": 78,
+            "reasons": {
+              "temperature_outside_circuit": 78
+            },
+            "all_repeat_circuit": {
+              "lr": {
+                "mae": 1.1366752355722383,
+                "rmse": 1.3566997273848918,
+                "bias": 0.46472569930807484
+              },
+              "circuit_mean": {
+                "mae": 1.260623931623932,
+                "rmse": 1.5184803385166172,
+                "bias": 1.1174102564102573
+              },
+              "global_mean": {
+                "mae": 11.67089244866266,
+                "rmse": 11.716096082124873,
+                "bias": 11.67089244866266
+              }
+            },
+            "accepted_only": {
+              "lr": null,
+              "circuit_mean": null,
+              "global_mean": null
+            }
+          },
+          "55": {
+            "total": 102,
+            "accepted": 0,
+            "rejected": 102,
+            "reasons": {
+              "temperature_outside_circuit": 102,
+              "age_outside_circuit": 2
+            },
+            "all_repeat_circuit": {
+              "lr": {
+                "mae": 0.9016106408364621,
+                "rmse": 1.114469807146243,
+                "bias": 0.461307369703601
+              },
+              "circuit_mean": {
+                "mae": 1.3045947712418298,
+                "rmse": 1.8407793852327985,
+                "bias": 1.0252745098039224
+              },
+              "global_mean": {
+                "mae": 11.578756702056324,
+                "rmse": 11.679250305137682,
+                "bias": 11.578756702056324
+              }
+            },
+            "accepted_only": {
+              "lr": null,
+              "circuit_mean": null,
+              "global_mean": null
+            }
+          }
+        },
+        "by_age_5lap_lower_inclusive": {
+          "0": {
+            "total": 455,
+            "accepted": 86,
+            "rejected": 369,
+            "reasons": {
+              "temperature_outside_circuit": 365,
+              "unseen_compound": 4
+            },
+            "all_repeat_circuit": {
+              "lr": {
+                "mae": 2.1078513283711993,
+                "rmse": 2.6970833019396885,
+                "bias": 1.8293225893276126
+              },
+              "circuit_mean": {
+                "mae": 2.5190012226879595,
+                "rmse": 3.0298476628359787,
+                "bias": 2.4717080977679236
+              },
+              "global_mean": {
+                "mae": 7.302577594500755,
+                "rmse": 9.051560286270373,
+                "bias": -1.0128599322897207
+              }
+            },
+            "accepted_only": {
+              "lr": {
+                "mae": 1.7024954454698298,
+                "rmse": 1.9719524629441196,
+                "bias": 1.5641251318755742
+              },
+              "circuit_mean": {
+                "mae": 1.9179138488828757,
+                "rmse": 2.26323266720422,
+                "bias": 1.8868231788939496
+              },
+              "global_mean": {
+                "mae": 6.547578729616483,
+                "rmse": 8.059196315549139,
+                "bias": -6.4406767224762795
+              }
+            }
+          },
+          "5": {
+            "total": 199,
+            "accepted": 27,
+            "rejected": 172,
+            "reasons": {
+              "temperature_outside_circuit": 172,
+              "unseen_compound": 2
+            },
+            "all_repeat_circuit": {
+              "lr": {
+                "mae": 2.9959860246607803,
+                "rmse": 3.620367994233309,
+                "bias": 2.6628557087768754
+              },
+              "circuit_mean": {
+                "mae": 2.5377174488612164,
+                "rmse": 3.088294075374883,
+                "bias": 2.269176583672571
+              },
+              "global_mean": {
+                "mae": 6.473953374236064,
+                "rmse": 7.9888699724130054,
+                "bias": -0.055072246608567535
+              }
+            },
+            "accepted_only": {
+              "lr": {
+                "mae": 3.221781206621278,
+                "rmse": 3.316318852242345,
+                "bias": 3.221781206621278
+              },
+              "circuit_mean": {
+                "mae": 2.6928507495590788,
+                "rmse": 2.8681266242256283,
+                "bias": 2.6928507495590788
+              },
+              "global_mean": {
+                "mae": 8.709777067006858,
+                "rmse": 8.949192479377851,
+                "bias": -8.709777067006858
+              }
+            }
+          },
+          "10": {
+            "total": 172,
+            "accepted": 6,
+            "rejected": 166,
+            "reasons": {
+              "temperature_outside_circuit": 166
+            },
+            "all_repeat_circuit": {
+              "lr": {
+                "mae": 3.025141550496804,
+                "rmse": 3.8759842356340353,
+                "bias": 2.8579071961691604
+              },
+              "circuit_mean": {
+                "mae": 2.119563359991176,
+                "rmse": 2.8170680658323093,
+                "bias": 1.8252208502503104
+              },
+              "global_mean": {
+                "mae": 7.915993209013176,
+                "rmse": 9.502781515844704,
+                "bias": -2.3538104434065104
+              }
+            },
+            "accepted_only": {
+              "lr": {
+                "mae": 2.248878029605123,
+                "rmse": 2.7366298181424678,
+                "bias": 2.248878029605123
+              },
+              "circuit_mean": {
+                "mae": 1.5869999999999986,
+                "rmse": 1.782586827034899,
+                "bias": 0.7480476190476111
+              },
+              "global_mean": {
+                "mae": 8.434517807747596,
+                "rmse": 8.588313641499527,
+                "bias": -8.434517807747596
+              }
+            }
+          },
+          "15": {
+            "total": 141,
+            "accepted": 0,
+            "rejected": 141,
+            "reasons": {
+              "temperature_outside_circuit": 141,
+              "age_outside_circuit": 1
+            },
+            "all_repeat_circuit": {
+              "lr": {
+                "mae": 3.961962078388765,
+                "rmse": 4.949965694803172,
+                "bias": 3.920201314015002
+              },
+              "circuit_mean": {
+                "mae": 2.5489678328432253,
+                "rmse": 3.248099360029206,
+                "bias": 2.382565350573722
+              },
+              "global_mean": {
+                "mae": 7.2291530230132,
+                "rmse": 8.959180200987447,
+                "bias": 0.41758148303254633
+              }
+            },
+            "accepted_only": {
+              "lr": null,
+              "circuit_mean": null,
+              "global_mean": null
+            }
+          },
+          "20": {
+            "total": 15,
+            "accepted": 0,
+            "rejected": 15,
+            "reasons": {
+              "temperature_outside_circuit": 15,
+              "age_outside_circuit": 3
+            },
+            "all_repeat_circuit": {
+              "lr": {
+                "mae": 2.6221951034621167,
+                "rmse": 4.1103395868232555,
+                "bias": 2.6221951034621167
+              },
+              "circuit_mean": {
+                "mae": 1.400007588075879,
+                "rmse": 2.635574570677513,
+                "bias": 1.2243186991869919
+              },
+              "global_mean": {
+                "mae": 8.724575829873986,
+                "rmse": 9.55214952739434,
+                "bias": 8.557148858919069
+              }
+            },
+            "accepted_only": {
+              "lr": null,
+              "circuit_mean": null,
+              "global_mean": null
+            }
+          },
+          "25": {
+            "total": 1,
+            "accepted": 0,
+            "rejected": 1,
+            "reasons": {
+              "age_outside_circuit": 1,
+              "temperature_outside_circuit": 1
+            },
+            "all_repeat_circuit": {
+              "lr": {
+                "mae": 1.2720914559783267,
+                "rmse": 1.2720914559783267,
+                "bias": 1.2720914559783267
+              },
+              "circuit_mean": {
+                "mae": 0.11166666666666458,
+                "rmse": 0.11166666666666458,
+                "bias": 0.11166666666666458
+              },
+              "global_mean": {
+                "mae": 10.665148858919068,
+                "rmse": 10.665148858919068,
+                "bias": 10.665148858919068
+              }
+            },
+            "accepted_only": {
+              "lr": null,
+              "circuit_mean": null,
+              "global_mean": null
+            }
+          }
+        }
+      },
+      "joint_ui": {
+        "total": 983,
+        "accepted": 36,
+        "rejected": 947,
+        "reasons": {
+          "temperature_outside_circuit_compound_age": 82,
+          "temperature_outside_circuit": 860,
+          "unseen_compound": 6,
+          "unseen_circuit_compound_age": 1,
+          "age_outside_circuit": 5
+        },
+        "all_repeat_circuit": {
+          "lr": {
+            "mae": 2.7210982615082067,
+            "rmse": 3.524646431861193,
+            "bias": 2.4894847458960148
+          },
+          "circuit_mean": {
+            "mae": 2.4376729109700768,
+            "rmse": 3.0311390678942898,
+            "bias": 2.2833667064737195
+          },
+          "global_mean": {
+            "mae": 7.256749462332632,
+            "rmse": 8.925553940132609,
+            "bias": -0.690503226533625
+          }
+        },
+        "accepted_only": {
+          "lr": {
+            "mae": 1.4385573977913433,
+            "rmse": 1.732878565396284,
+            "bias": 1.2748165288255204
+          },
+          "circuit_mean": {
+            "mae": 1.830713811842032,
+            "rmse": 2.272691922802316,
+            "bias": 1.825753494381714
+          },
+          "global_mean": {
+            "mae": 3.5824728561560724,
+            "rmse": 5.342162984916161,
+            "bias": -3.40146225219204
+          }
+        },
+        "by_circuit": {
+          "Austin": {
+            "total": 175,
+            "accepted": 2,
+            "rejected": 173,
+            "reasons": {
+              "temperature_outside_circuit": 139,
+              "temperature_outside_circuit_compound_age": 34,
+              "age_outside_circuit": 1
+            },
+            "all_repeat_circuit": {
+              "lr": {
+                "mae": 2.747055531814288,
+                "rmse": 3.061002891089209,
+                "bias": 2.6710002165434634
+              },
+              "circuit_mean": {
+                "mae": 2.370967380952386,
+                "rmse": 2.86825420999686,
+                "bias": 2.354221190476196
+              },
+              "global_mean": {
+                "mae": 12.277588283938071,
+                "rmse": 12.386432047582185,
+                "bias": -12.277588283938071
+              }
+            },
+            "accepted_only": {
+              "lr": {
+                "mae": 0.39974408572718545,
+                "rmse": 0.4192822248484467,
+                "bias": -0.39974408572718545
+              },
+              "circuit_mean": {
+                "mae": 0.4114583333333357,
+                "rmse": 0.43046510900355955,
+                "bias": 0.4114583333333357
+              },
+              "global_mean": {
+                "mae": 14.220351141080933,
+                "rmse": 14.220913783074622,
+                "bias": -14.220351141080933
+              }
+            }
+          },
+          "Baku": {
+            "total": 29,
+            "accepted": 0,
+            "rejected": 29,
+            "reasons": {
+              "temperature_outside_circuit": 29
+            },
+            "all_repeat_circuit": {
+              "lr": {
+                "mae": 1.183611363341834,
+                "rmse": 1.5096734638566307,
+                "bias": 0.6643424946997963
+              },
+              "circuit_mean": {
+                "mae": 1.6257656104380174,
+                "rmse": 1.9176246087486233,
+                "bias": 1.370063839701761
+              },
+              "global_mean": {
+                "mae": 19.54336838246024,
+                "rmse": 19.58937101970777,
+                "bias": -19.54336838246024
+              }
+            },
+            "accepted_only": {
+              "lr": null,
+              "circuit_mean": null,
+              "global_mean": null
+            }
+          },
+          "Interlagos": {
+            "total": 180,
+            "accepted": 0,
+            "rejected": 180,
+            "reasons": {
+              "temperature_outside_circuit": 180,
+              "age_outside_circuit": 2
+            },
+            "all_repeat_circuit": {
+              "lr": {
+                "mae": 1.0034719652219652,
+                "rmse": 1.2253295355591904,
+                "bias": 0.46278864586553964
+              },
+              "circuit_mean": {
+                "mae": 1.2855407407407407,
+                "rmse": 1.7085972966800058,
+                "bias": 1.0652000000000008
+              },
+              "global_mean": {
+                "mae": 11.618682192252406,
+                "rmse": 11.695231060854905,
+                "bias": 11.618682192252406
+              }
+            },
+            "accepted_only": {
+              "lr": null,
+              "circuit_mean": null,
+              "global_mean": null
+            }
+          },
+          "Las Vegas": {
+            "total": 46,
+            "accepted": 0,
+            "rejected": 46,
+            "reasons": {
+              "temperature_outside_circuit": 46
+            },
+            "all_repeat_circuit": {
+              "lr": {
+                "mae": 1.3001743279467775,
+                "rmse": 1.5677728671680005,
+                "bias": 0.5479130160311493
+              },
+              "circuit_mean": {
+                "mae": 1.603956521739126,
+                "rmse": 1.9030076966418836,
+                "bias": 1.1607826086956454
+              },
+              "global_mean": {
+                "mae": 10.853568532385276,
+                "rmse": 10.957826970527133,
+                "bias": -10.853568532385276
+              }
+            },
+            "accepted_only": {
+              "lr": null,
+              "circuit_mean": null,
+              "global_mean": null
+            }
+          },
+          "Lusail": {
+            "total": 175,
+            "accepted": 0,
+            "rejected": 175,
+            "reasons": {
+              "temperature_outside_circuit": 175,
+              "age_outside_circuit": 2
+            },
+            "all_repeat_circuit": {
+              "lr": {
+                "mae": 6.735910019946467,
+                "rmse": 6.844582475205141,
+                "bias": 6.735910019946467
+              },
+              "circuit_mean": {
+                "mae": 5.229709686411154,
+                "rmse": 5.377249738600332,
+                "bias": 5.229709686411154
+              },
+              "global_mean": {
+                "mae": 1.087314917013081,
+                "rmse": 1.291276520934906,
+                "bias": -0.32006828393807185
+              }
+            },
+            "accepted_only": {
+              "lr": null,
+              "circuit_mean": null,
+              "global_mean": null
+            }
+          },
+          "Mexico City": {
+            "total": 112,
+            "accepted": 0,
+            "rejected": 112,
+            "reasons": {
+              "temperature_outside_circuit": 112
+            },
+            "all_repeat_circuit": {
+              "lr": {
+                "mae": 2.753285747101477,
+                "rmse": 2.9478424895706734,
+                "bias": 2.753285747101477
+              },
+              "circuit_mean": {
+                "mae": 1.7761959440753026,
+                "rmse": 2.1221970221692064,
+                "bias": 1.6804808277962326
+              },
+              "global_mean": {
+                "mae": 6.262032787490499,
+                "rmse": 6.3947446407123385,
+                "bias": 6.262032787490499
+              }
+            },
+            "accepted_only": {
+              "lr": null,
+              "circuit_mean": null,
+              "global_mean": null
+            }
+          },
+          "Monza": {
+            "total": 101,
+            "accepted": 0,
+            "rejected": 101,
+            "reasons": {
+              "temperature_outside_circuit": 101
+            },
+            "all_repeat_circuit": {
+              "lr": {
+                "mae": 1.0617916012397381,
+                "rmse": 1.2950804723485025,
+                "bias": 0.46580201271838967
+              },
+              "circuit_mean": {
+                "mae": 2.0117736695544592,
+                "rmse": 2.16243147662561,
+                "bias": 1.4481468131188184
+              },
+              "global_mean": {
+                "mae": 3.207695529146509,
+                "rmse": 3.5732389396663207,
+                "bias": 3.1920300470378833
+              }
+            },
+            "accepted_only": {
+              "lr": null,
+              "circuit_mean": null,
+              "global_mean": null
+            }
+          },
+          "Singapore": {
+            "total": 79,
+            "accepted": 15,
+            "rejected": 64,
+            "reasons": {
+              "temperature_outside_circuit_compound_age": 42,
+              "temperature_outside_circuit": 22
+            },
+            "all_repeat_circuit": {
+              "lr": {
+                "mae": 2.3302576847660275,
+                "rmse": 2.5288037712906752,
+                "bias": 2.2426277678392736
+              },
+              "circuit_mean": {
+                "mae": 2.315175406871603,
+                "rmse": 2.5752784723255107,
+                "bias": 2.2212585895117467
+              },
+              "global_mean": {
+                "mae": 6.961306837283459,
+                "rmse": 7.082221570337444,
+                "bias": -6.961306837283459
+              }
+            },
+            "accepted_only": {
+              "lr": {
+                "mae": 2.247825814988019,
+                "rmse": 2.4272552966765835,
+                "bias": 1.961446152330627
+              },
+              "circuit_mean": {
+                "mae": 2.930285714285707,
+                "rmse": 3.2547483679657114,
+                "bias": 2.918380952380944
+              },
+              "global_mean": {
+                "mae": 6.264184474414264,
+                "rmse": 6.427787075273128,
+                "bias": -6.264184474414264
+              }
+            }
+          },
+          "Yas Marina Circuit": {
+            "total": 86,
+            "accepted": 19,
+            "rejected": 67,
+            "reasons": {
+              "temperature_outside_circuit_compound_age": 6,
+              "temperature_outside_circuit": 56,
+              "unseen_compound": 6,
+              "unseen_circuit_compound_age": 1
+            },
+            "all_repeat_circuit": {
+              "lr": {
+                "mae": 1.6379488912200155,
+                "rmse": 1.793127339751857,
+                "bias": 1.6348921612941334
+              },
+              "circuit_mean": {
+                "mae": 1.4972733157516191,
+                "rmse": 1.6441429542667547,
+                "bias": 1.4249024214816604
+              },
+              "global_mean": {
+                "mae": 0.7194636085104161,
+                "rmse": 0.8770051485877546,
+                "bias": 0.3102883938027918
+              }
+            },
+            "accepted_only": {
+              "lr": {
+                "mae": 0.9090100486428262,
+                "rmse": 1.0099018480171362,
+                "bias": 0.9090100486428262
+              },
+              "circuit_mean": {
+                "mae": 1.1120260444926777,
+                "rmse": 1.1848434103329997,
+                "bias": 1.1120260444926777
+              },
+              "global_mean": {
+                "mae": 0.34555544332856786,
+                "rmse": 0.40897271429335497,
+                "bias": -0.0025879831861908243
+              }
+            }
+          }
+        },
+        "by_compound": {
+          "HARD": {
+            "total": 180,
+            "accepted": 2,
+            "rejected": 178,
+            "reasons": {
+              "unseen_compound": 6,
+              "temperature_outside_circuit": 144,
+              "temperature_outside_circuit_compound_age": 30,
+              "age_outside_circuit": 1
+            },
+            "all_repeat_circuit": {
+              "lr": {
+                "mae": 3.454183246559676,
+                "rmse": 4.003032601869165,
+                "bias": 3.4084048209717355
+              },
+              "circuit_mean": {
+                "mae": 2.661686433392475,
+                "rmse": 3.1614503512005188,
+                "bias": 2.651095692651734
+              },
+              "global_mean": {
+                "mae": 9.874362125405272,
+                "rmse": 11.04937441662371,
+                "bias": -9.764190029969818
+              }
+            },
+            "accepted_only": {
+              "lr": {
+                "mae": 0.39974408572718545,
+                "rmse": 0.4192822248484467,
+                "bias": -0.39974408572718545
+              },
+              "circuit_mean": {
+                "mae": 0.4114583333333357,
+                "rmse": 0.43046510900355955,
+                "bias": 0.4114583333333357
+              },
+              "global_mean": {
+                "mae": 14.220351141080933,
+                "rmse": 14.220913783074622,
+                "bias": -14.220351141080933
+              }
+            }
+          },
+          "MEDIUM": {
+            "total": 391,
+            "accepted": 0,
+            "rejected": 391,
+            "reasons": {
+              "temperature_outside_circuit_compound_age": 45,
+              "temperature_outside_circuit": 345,
+              "unseen_circuit_compound_age": 1,
+              "age_outside_circuit": 4
+            },
+            "all_repeat_circuit": {
+              "lr": {
+                "mae": 3.1892081158621983,
+                "rmse": 4.15210877693146,
+                "bias": 2.996941183834611
+              },
+              "circuit_mean": {
+                "mae": 2.39234721238046,
+                "rmse": 3.074178152958298,
+                "bias": 2.139070419185829
+              },
+              "global_mean": {
+                "mae": 6.404563021988009,
+                "rmse": 7.984558015280776,
+                "bias": 3.463913564801423
+              }
+            },
+            "accepted_only": {
+              "lr": null,
+              "circuit_mean": null,
+              "global_mean": null
+            }
+          },
+          "SOFT": {
+            "total": 412,
+            "accepted": 34,
+            "rejected": 378,
+            "reasons": {
+              "temperature_outside_circuit": 371,
+              "temperature_outside_circuit_compound_age": 7
+            },
+            "all_repeat_circuit": {
+              "lr": {
+                "mae": 1.9565685276206457,
+                "rmse": 2.5056866213151268,
+                "bias": 1.6064238702949933
+              },
+              "circuit_mean": {
+                "mae": 2.3828183335732525,
+                "rmse": 2.9301660450809788,
+                "bias": 2.2596497909822704
+              },
+              "global_mean": {
+                "mae": 6.921882032288146,
+                "rmse": 8.731116897107624,
+                "bias": -0.6689336653527742
+              }
+            },
+            "accepted_only": {
+              "lr": {
+                "mae": 1.4996640632068818,
+                "rmse": 1.7802152648965872,
+                "bias": 1.3733200943874442
+              },
+              "circuit_mean": {
+                "mae": 1.9141994282248964,
+                "rmse": 2.336249056996713,
+                "bias": 1.9089473273845599
+              },
+              "global_mean": {
+                "mae": 2.956715309984022,
+                "rmse": 4.280340198187306,
+                "bias": -2.76505702343387
+              }
+            }
+          }
+        },
+        "by_temperature_5c_lower_inclusive": {
+          "15": {
+            "total": 46,
+            "accepted": 0,
+            "rejected": 46,
+            "reasons": {
+              "temperature_outside_circuit": 46
+            },
+            "all_repeat_circuit": {
+              "lr": {
+                "mae": 1.3001743279467775,
+                "rmse": 1.5677728671680005,
+                "bias": 0.5479130160311493
+              },
+              "circuit_mean": {
+                "mae": 1.603956521739126,
+                "rmse": 1.9030076966418836,
+                "bias": 1.1607826086956454
+              },
+              "global_mean": {
+                "mae": 10.853568532385276,
+                "rmse": 10.957826970527133,
+                "bias": -10.853568532385276
+              }
+            },
+            "accepted_only": {
+              "lr": null,
+              "circuit_mean": null,
+              "global_mean": null
+            }
+          },
+          "20": {
+            "total": 91,
+            "accepted": 0,
+            "rejected": 91,
+            "reasons": {
+              "temperature_outside_circuit": 91,
+              "age_outside_circuit": 2
+            },
+            "all_repeat_circuit": {
+              "lr": {
+                "mae": 7.2128936179960945,
+                "rmse": 7.286925037819668,
+                "bias": 7.2128936179960945
+              },
+              "circuit_mean": {
+                "mae": 5.439498257839725,
+                "rmse": 5.612726806221734,
+                "bias": 5.439498257839725
+              },
+              "global_mean": {
+                "mae": 1.1857601283575563,
+                "rmse": 1.3880643065902223,
+                "bias": -0.11027971250950035
+              }
+            },
+            "accepted_only": {
+              "lr": null,
+              "circuit_mean": null,
+              "global_mean": null
+            }
+          },
+          "25": {
+            "total": 89,
+            "accepted": 0,
+            "rejected": 89,
+            "reasons": {
+              "temperature_outside_circuit": 89
+            },
+            "all_repeat_circuit": {
+              "lr": {
+                "mae": 6.001475265970677,
+                "rmse": 6.182321333935282,
+                "bias": 6.001475265970677
+              },
+              "circuit_mean": {
+                "mae": 4.795362435497889,
+                "rmse": 4.980145610336491,
+                "bias": 4.760616159041134
+              },
+              "global_mean": {
+                "mae": 1.2221762145095156,
+                "rmse": 1.7333884562534236,
+                "bias": -0.2199859725416034
+              }
+            },
+            "accepted_only": {
+              "lr": null,
+              "circuit_mean": null,
+              "global_mean": null
+            }
+          },
+          "30": {
+            "total": 131,
+            "accepted": 0,
+            "rejected": 131,
+            "reasons": {
+              "temperature_outside_circuit": 131
+            },
+            "all_repeat_circuit": {
+              "lr": {
+                "mae": 2.4280896644839,
+                "rmse": 2.7102947464193448,
+                "bias": 2.3131370141738303
+              },
+              "circuit_mean": {
+                "mae": 1.7367248445853953,
+                "rmse": 2.074056232017347,
+                "bias": 1.6314101913914587
+              },
+              "global_mean": {
+                "mae": 9.221823409932,
+                "rmse": 10.814433823899602,
+                "bias": 0.5690343551022765
+              }
+            },
+            "accepted_only": {
+              "lr": null,
+              "circuit_mean": null,
+              "global_mean": null
+            }
+          },
+          "35": {
+            "total": 313,
+            "accepted": 17,
+            "rejected": 296,
+            "reasons": {
+              "temperature_outside_circuit": 220,
+              "unseen_compound": 2,
+              "temperature_outside_circuit_compound_age": 76,
+              "age_outside_circuit": 1
+            },
+            "all_repeat_circuit": {
+              "lr": {
+                "mae": 2.50652530894074,
+                "rmse": 2.7784914523107336,
+                "bias": 2.44104504573552
+              },
+              "circuit_mean": {
+                "mae": 2.253896351641852,
+                "rmse": 2.6450345984578014,
+                "bias": 2.2039978187769167
+              },
+              "global_mean": {
+                "mae": 8.882051103298402,
+                "rmse": 9.968635261722165,
+                "bias": -8.413480534052177
+              }
+            },
+            "accepted_only": {
+              "lr": {
+                "mae": 2.03040443507498,
+                "rmse": 2.2845403617617634,
+                "bias": 1.683659065500296
+              },
+              "circuit_mean": {
+                "mae": 2.633953081232487,
+                "rmse": 3.060866894715121,
+                "bias": 2.6234488795518134
+              },
+              "global_mean": {
+                "mae": 7.200204082257401,
+                "rmse": 7.761956537486149,
+                "bias": -7.200204082257401
+              }
+            }
+          },
+          "40": {
+            "total": 33,
+            "accepted": 19,
+            "rejected": 14,
+            "reasons": {
+              "temperature_outside_circuit_compound_age": 6,
+              "unseen_compound": 4,
+              "temperature_outside_circuit": 3,
+              "unseen_circuit_compound_age": 1
+            },
+            "all_repeat_circuit": {
+              "lr": {
+                "mae": 1.034718560584548,
+                "rmse": 1.1917069799335744,
+                "bias": 1.034718560584548
+              },
+              "circuit_mean": {
+                "mae": 1.0591561279678245,
+                "rmse": 1.1446734449555345,
+                "bias": 0.9924144847313359
+              },
+              "global_mean": {
+                "mae": 0.531998726895955,
+                "rmse": 0.8457988642968922,
+                "bias": -0.03557841380820142
+              }
+            },
+            "accepted_only": {
+              "lr": {
+                "mae": 0.9090100486428262,
+                "rmse": 1.0099018480171362,
+                "bias": 0.9090100486428262
+              },
+              "circuit_mean": {
+                "mae": 1.1120260444926777,
+                "rmse": 1.1848434103329997,
+                "bias": 1.1120260444926777
+              },
+              "global_mean": {
+                "mae": 0.34555544332856786,
+                "rmse": 0.40897271429335497,
+                "bias": -0.0025879831861908243
+              }
+            }
+          },
+          "45": {
+            "total": 100,
+            "accepted": 0,
+            "rejected": 100,
+            "reasons": {
+              "temperature_outside_circuit": 100
+            },
+            "all_repeat_circuit": {
+              "lr": {
+                "mae": 1.0713412008289451,
+                "rmse": 1.3014959216835829,
+                "bias": 0.4693917164223832
+              },
+              "circuit_mean": {
+                "mae": 2.013388750000004,
+                "rmse": 2.165325878749354,
+                "bias": 1.4441256250000063
+              },
+              "global_mean": {
+                "mae": 3.203830995848782,
+                "rmse": 3.5730292225150464,
+                "bias": 3.188008858919071
+              }
+            },
+            "accepted_only": {
+              "lr": null,
+              "circuit_mean": null,
+              "global_mean": null
+            }
+          },
+          "50": {
+            "total": 78,
+            "accepted": 0,
+            "rejected": 78,
+            "reasons": {
+              "temperature_outside_circuit": 78
+            },
+            "all_repeat_circuit": {
+              "lr": {
+                "mae": 1.1366752355722383,
+                "rmse": 1.3566997273848918,
+                "bias": 0.46472569930807484
+              },
+              "circuit_mean": {
+                "mae": 1.260623931623932,
+                "rmse": 1.5184803385166172,
+                "bias": 1.1174102564102573
+              },
+              "global_mean": {
+                "mae": 11.67089244866266,
+                "rmse": 11.716096082124873,
+                "bias": 11.67089244866266
+              }
+            },
+            "accepted_only": {
+              "lr": null,
+              "circuit_mean": null,
+              "global_mean": null
+            }
+          },
+          "55": {
+            "total": 102,
+            "accepted": 0,
+            "rejected": 102,
+            "reasons": {
+              "temperature_outside_circuit": 102,
+              "age_outside_circuit": 2
+            },
+            "all_repeat_circuit": {
+              "lr": {
+                "mae": 0.9016106408364621,
+                "rmse": 1.114469807146243,
+                "bias": 0.461307369703601
+              },
+              "circuit_mean": {
+                "mae": 1.3045947712418298,
+                "rmse": 1.8407793852327985,
+                "bias": 1.0252745098039224
+              },
+              "global_mean": {
+                "mae": 11.578756702056324,
+                "rmse": 11.679250305137682,
+                "bias": 11.578756702056324
+              }
+            },
+            "accepted_only": {
+              "lr": null,
+              "circuit_mean": null,
+              "global_mean": null
+            }
+          }
+        },
+        "by_age_5lap_lower_inclusive": {
+          "0": {
+            "total": 455,
+            "accepted": 36,
+            "rejected": 419,
+            "reasons": {
+              "temperature_outside_circuit_compound_age": 49,
+              "temperature_outside_circuit": 365,
+              "unseen_compound": 4,
+              "unseen_circuit_compound_age": 1
+            },
+            "all_repeat_circuit": {
+              "lr": {
+                "mae": 2.1078513283711993,
+                "rmse": 2.6970833019396885,
+                "bias": 1.8293225893276126
+              },
+              "circuit_mean": {
+                "mae": 2.5190012226879595,
+                "rmse": 3.0298476628359787,
+                "bias": 2.4717080977679236
+              },
+              "global_mean": {
+                "mae": 7.302577594500755,
+                "rmse": 9.051560286270373,
+                "bias": -1.0128599322897207
+              }
+            },
+            "accepted_only": {
+              "lr": {
+                "mae": 1.4385573977913433,
+                "rmse": 1.732878565396284,
+                "bias": 1.2748165288255204
+              },
+              "circuit_mean": {
+                "mae": 1.830713811842032,
+                "rmse": 2.272691922802316,
+                "bias": 1.825753494381714
+              },
+              "global_mean": {
+                "mae": 3.5824728561560724,
+                "rmse": 5.342162984916161,
+                "bias": -3.40146225219204
+              }
+            }
+          },
+          "5": {
+            "total": 199,
+            "accepted": 0,
+            "rejected": 199,
+            "reasons": {
+              "temperature_outside_circuit": 172,
+              "unseen_compound": 2,
+              "temperature_outside_circuit_compound_age": 27
+            },
+            "all_repeat_circuit": {
+              "lr": {
+                "mae": 2.9959860246607803,
+                "rmse": 3.620367994233309,
+                "bias": 2.6628557087768754
+              },
+              "circuit_mean": {
+                "mae": 2.5377174488612164,
+                "rmse": 3.088294075374883,
+                "bias": 2.269176583672571
+              },
+              "global_mean": {
+                "mae": 6.473953374236064,
+                "rmse": 7.9888699724130054,
+                "bias": -0.055072246608567535
+              }
+            },
+            "accepted_only": {
+              "lr": null,
+              "circuit_mean": null,
+              "global_mean": null
+            }
+          },
+          "10": {
+            "total": 172,
+            "accepted": 0,
+            "rejected": 172,
+            "reasons": {
+              "temperature_outside_circuit": 166,
+              "temperature_outside_circuit_compound_age": 6
+            },
+            "all_repeat_circuit": {
+              "lr": {
+                "mae": 3.025141550496804,
+                "rmse": 3.8759842356340353,
+                "bias": 2.8579071961691604
+              },
+              "circuit_mean": {
+                "mae": 2.119563359991176,
+                "rmse": 2.8170680658323093,
+                "bias": 1.8252208502503104
+              },
+              "global_mean": {
+                "mae": 7.915993209013176,
+                "rmse": 9.502781515844704,
+                "bias": -2.3538104434065104
+              }
+            },
+            "accepted_only": {
+              "lr": null,
+              "circuit_mean": null,
+              "global_mean": null
+            }
+          },
+          "15": {
+            "total": 141,
+            "accepted": 0,
+            "rejected": 141,
+            "reasons": {
+              "temperature_outside_circuit": 141,
+              "age_outside_circuit": 1
+            },
+            "all_repeat_circuit": {
+              "lr": {
+                "mae": 3.961962078388765,
+                "rmse": 4.949965694803172,
+                "bias": 3.920201314015002
+              },
+              "circuit_mean": {
+                "mae": 2.5489678328432253,
+                "rmse": 3.248099360029206,
+                "bias": 2.382565350573722
+              },
+              "global_mean": {
+                "mae": 7.2291530230132,
+                "rmse": 8.959180200987447,
+                "bias": 0.41758148303254633
+              }
+            },
+            "accepted_only": {
+              "lr": null,
+              "circuit_mean": null,
+              "global_mean": null
+            }
+          },
+          "20": {
+            "total": 15,
+            "accepted": 0,
+            "rejected": 15,
+            "reasons": {
+              "temperature_outside_circuit": 15,
+              "age_outside_circuit": 3
+            },
+            "all_repeat_circuit": {
+              "lr": {
+                "mae": 2.6221951034621167,
+                "rmse": 4.1103395868232555,
+                "bias": 2.6221951034621167
+              },
+              "circuit_mean": {
+                "mae": 1.400007588075879,
+                "rmse": 2.635574570677513,
+                "bias": 1.2243186991869919
+              },
+              "global_mean": {
+                "mae": 8.724575829873986,
+                "rmse": 9.55214952739434,
+                "bias": 8.557148858919069
+              }
+            },
+            "accepted_only": {
+              "lr": null,
+              "circuit_mean": null,
+              "global_mean": null
+            }
+          },
+          "25": {
+            "total": 1,
+            "accepted": 0,
+            "rejected": 1,
+            "reasons": {
+              "age_outside_circuit": 1,
+              "temperature_outside_circuit": 1
+            },
+            "all_repeat_circuit": {
+              "lr": {
+                "mae": 1.2720914559783267,
+                "rmse": 1.2720914559783267,
+                "bias": 1.2720914559783267
+              },
+              "circuit_mean": {
+                "mae": 0.11166666666666458,
+                "rmse": 0.11166666666666458,
+                "bias": 0.11166666666666458
+              },
+              "global_mean": {
+                "mae": 10.665148858919068,
+                "rmse": 10.665148858919068,
+                "bias": 10.665148858919068
+              }
+            },
+            "accepted_only": {
+              "lr": null,
+              "circuit_mean": null,
+              "global_mean": null
+            }
+          }
+        }
+      }
+    }
+  }
+}

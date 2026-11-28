@@ -1,0 +1,3708 @@
+{
+  "input_handoff_sha256": "462dcde440f746d395597f64fd82aecce8738e2dc9fb4abd0993c6f72dadcf84",
+  "races": {
+    "2024_bahrain_gp": {
+      "source_cache": "extracted M2 archive",
+      "sources": {
+        "qualifying_drivers": {
+          "file": "data/2024_bahrain/raw/drivers_session_key-9468.json",
+          "sha256": "d83f635ab9162e212f1ef5c8155c0c63ca4001616cdf7e80554511b9d6f930c2"
+        },
+        "qualifying_classification": {
+          "file": "data/2024_bahrain/raw/session_result_session_key-9468.json",
+          "sha256": "f1b19e75f3d74a2fb181f0140629b4a6fbbc1610b16caea712997fca868c36ce"
+        },
+        "qualifying_weather": {
+          "file": "data/2024_bahrain/raw/weather_session_key-9468.json",
+          "sha256": "93df7ba2d5153a5d78872ec140d05368fe53ea7f17092bb3bd6dd13afe8b63f7"
+        },
+        "qualifying_control": {
+          "file": "data/2024_bahrain/raw/race_control_session_key-9468.json",
+          "sha256": "89ed978565a8f3fdc18b084fe454de63aee02f8bb2d0064915c6351391915f37"
+        },
+        "practice_laps": {
+          "file": "data/2024_bahrain/raw/laps_session_key-9467.json",
+          "sha256": "da9bc30f2bc41a463c15cabe0afe403309007f9e5969729fa11da18ca5e0d5de"
+        },
+        "practice_control": {
+          "file": "data/2024_bahrain/raw/race_control_session_key-9467.json",
+          "sha256": "40df2e04bb25df8c1b54e8bf9fd0c8dbfe6bc26ab581db42969e3ed1f5f7652c"
+        },
+        "race_result": {
+          "file": "data/2024_bahrain/raw/session_result_session_key-9472.json",
+          "sha256": "5def2787df4fb00b33bb4764bb239dfd09e00695d6566b5fb6fe88badc1ec873"
+        },
+        "jolpica_qualifying": {
+          "file": "data/2024_bahrain/raw/jolpica/2024_1_qualifying.json.json",
+          "sha256": "cfe1106791e2039b08a36cc2ca6f150ac11317c05a6430f98b5479d4507250ce"
+        }
+      },
+      "fia": {
+        "fia_qualifying": {
+          "url": "https://www.fia.com/sites/default/files/decision-document/2024%20Bahrain%20Grand%20Prix%20-%20Final%20Qualifying%20Classification.pdf",
+          "pdf_sha256": "ad621025b5223d9d495331cf82ce4e73d9c41c3666be065d002e0b761814e1d1",
+          "layout_text_sha256": "7d87ba056941892524b3853306cdd964fa8bf993db10bb0045e474abe0045fd0"
+        },
+        "fia_final_race": {
+          "url": "https://www.fia.com/sites/default/files/decision-document/2024%20Bahrain%20Grand%20Prix%20-%20Final%20Race%20Classification.pdf",
+          "pdf_sha256": "e07551d61f1ba131d5336e50ada25af0a7283fcd1f20b0569244681f059d30e9",
+          "layout_text_sha256": "0a665a80ad9363a11fe86c6b4f5419f36e4abfdcb4c496344c0efea4b012a964"
+        },
+        "archive_display": "01.03.24 20:46 CET",
+        "conservative_publication_upper_bound_utc": "2024-03-01T20:47:00+00:00",
+        "development_landmark_utc": "2024-03-02T14:00:00+00:00",
+        "final_result_archive_upper_bound_utc": "2024-03-02T20:18:00+00:00",
+        "margin_before_landmark_minutes": 1033.0,
+        "unclassified_car_numbers": []
+      },
+      "practice_document": {
+        "url": "https://www.fia.com/sites/default/files/decision-document/2024%20Bahrain%20Grand%20Prix%20-%20P3%20Classification.pdf",
+        "pdf_sha256": "ab9ff47af550d02799f2c2b50616872ca31db44e3e4e966807cc0fda169a05d6",
+        "layout_text_sha256": "7177146199a9fa75120d4bfcd3125a65d71e3d17ebe8a30ff6e7f30c0850733e",
+        "index_sha256": "3a8592d7d353049b90df3e0b849c769850eef898db917c3a6ce4189154889391",
+        "index_url": "https://www.fia.com/documents/championships/fia-formula-one-world-championship-14/season/season-2024-2043/event/Bahrain%20Grand%20Prix",
+        "displayed_published_date": "01.03.24 14:53",
+        "displayed_timezone_token": "CET"
+      },
+      "practice_session": "Practice 3",
+      "practice_control_end_utc": "2024-03-01T13:30:01.102000+00:00",
+      "practice_publication_upper_bound_utc": "2024-03-01T14:54:00+00:00",
+      "qualifying_weather_rows_1_based": [
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59,
+        60,
+        61,
+        62,
+        63,
+        64,
+        65,
+        66,
+        67,
+        68,
+        69,
+        70,
+        71,
+        72,
+        73,
+        74
+      ],
+      "qualifying_weather_observation_window_utc": [
+        "2024-03-01T16:00:00.260000+00:00",
+        "2024-03-01T17:00:01.121000+00:00"
+      ],
+      "qualifying_best_ms": 89165,
+      "practice_best_ms": 90824,
+      "qualifying_timing_source_matches": {
+        "1": {
+          "fia_best_ms": 89179,
+          "openf1_classification_matches": true,
+          "jolpica_classification_matches": true
+        },
+        "2": {
+          "fia_best_ms": 90770,
+          "openf1_classification_matches": true,
+          "jolpica_classification_matches": true
+        },
+        "3": {
+          "fia_best_ms": 90278,
+          "openf1_classification_matches": true,
+          "jolpica_classification_matches": true
+        },
+        "4": {
+          "fia_best_ms": 89614,
+          "openf1_classification_matches": true,
+          "jolpica_classification_matches": true
+        },
+        "10": {
+          "fia_best_ms": 90948,
+          "openf1_classification_matches": true,
+          "jolpica_classification_matches": true
+        },
+        "11": {
+          "fia_best_ms": 89537,
+          "openf1_classification_matches": true,
+          "jolpica_classification_matches": true
+        },
+        "14": {
+          "fia_best_ms": 89542,
+          "openf1_classification_matches": true,
+          "jolpica_classification_matches": true
+        },
+        "16": {
+          "fia_best_ms": 89165,
+          "openf1_classification_matches": true,
+          "jolpica_classification_matches": true
+        },
+        "18": {
+          "fia_best_ms": 89965,
+          "openf1_classification_matches": true,
+          "jolpica_classification_matches": true
+        },
+        "20": {
+          "fia_best_ms": 90529,
+          "openf1_classification_matches": true,
+          "jolpica_classification_matches": true
+        },
+        "22": {
+          "fia_best_ms": 90129,
+          "openf1_classification_matches": true,
+          "jolpica_classification_matches": true
+        },
+        "23": {
+          "fia_best_ms": 90221,
+          "openf1_classification_matches": true,
+          "jolpica_classification_matches": true
+        },
+        "24": {
+          "fia_best_ms": 90757,
+          "openf1_classification_matches": true,
+          "jolpica_classification_matches": true
+        },
+        "27": {
+          "fia_best_ms": 89851,
+          "openf1_classification_matches": true,
+          "jolpica_classification_matches": true
+        },
+        "31": {
+          "fia_best_ms": 90793,
+          "openf1_classification_matches": true,
+          "jolpica_classification_matches": true
+        },
+        "44": {
+          "fia_best_ms": 89710,
+          "openf1_classification_matches": true,
+          "jolpica_classification_matches": true
+        },
+        "55": {
+          "fia_best_ms": 89507,
+          "openf1_classification_matches": true,
+          "jolpica_classification_matches": true
+        },
+        "63": {
+          "fia_best_ms": 89485,
+          "openf1_classification_matches": true,
+          "jolpica_classification_matches": true
+        },
+        "77": {
+          "fia_best_ms": 90756,
+          "openf1_classification_matches": true,
+          "jolpica_classification_matches": true
+        },
+        "81": {
+          "fia_best_ms": 89683,
+          "openf1_classification_matches": true,
+          "jolpica_classification_matches": true
+        }
+      },
+      "practice_timing_source_rows": {
+        "11": [
+          160
+        ],
+        "1": [
+          165
+        ],
+        "2": [
+          166
+        ],
+        "18": [
+          177
+        ],
+        "14": [
+          180
+        ],
+        "4": [
+          182
+        ],
+        "81": [
+          184
+        ],
+        "44": [
+          191
+        ],
+        "63": [
+          195
+        ],
+        "23": [
+          196
+        ],
+        "24": [
+          197
+        ],
+        "77": [
+          198
+        ],
+        "10": [
+          217
+        ],
+        "27": [
+          220
+        ],
+        "3": [
+          224
+        ],
+        "22": [
+          225
+        ],
+        "55": [
+          227
+        ],
+        "16": [
+          239
+        ],
+        "20": [
+          246
+        ],
+        "31": [
+          251
+        ]
+      },
+      "practice_unmatched_cars": [],
+      "qualifying_unmatched_classified_cars": [],
+      "confirmed_forecast_cutoff_utc": null
+    },
+    "2024_saudi_arabia_gp": {
+      "source_cache": "extracted M2 archive",
+      "sources": {
+        "qualifying_drivers": {
+          "file": "data/2024_saudi_arabia/raw/drivers_session_key-9476.json",
+          "sha256": "e958c55022f93599de0bf2700831921e94c01caae6188cb7698a50f81a862dca"
+        },
+        "qualifying_classification": {
+          "file": "data/2024_saudi_arabia/raw/session_result_session_key-9476.json",
+          "sha256": "533693898117164c61655c8bcd0009810089b2884a56cc78bb659c8ef2511343"
+        },
+        "qualifying_weather": {
+          "file": "data/2024_saudi_arabia/raw/weather_session_key-9476.json",
+          "sha256": "e6d617ea67ac50f442fe1f9577297decdd2b9f78bd285876c33ab99d8f6202d5"
+        },
+        "qualifying_control": {
+          "file": "data/2024_saudi_arabia/raw/race_control_session_key-9476.json",
+          "sha256": "0a7e6657ce8909c361191c27c558fe6fb3d566728e2ecd8e8e03a058c6a31fb0"
+        },
+        "practice_laps": {
+          "file": "data/2024_saudi_arabia/raw/laps_session_key-9475.json",
+          "sha256": "95d938fbf76df1c7fec4b6b38dc4f5f8668d7091feff30c6b5c16621f6f04033"
+        },
+        "practice_control": {
+          "file": "data/2024_saudi_arabia/raw/race_control_session_key-9475.json",
+          "sha256": "5e5f4456caaa45d1e7a1272596da7434f45f78fedd5ae7e1affa6af790b27848"
+        },
+        "race_result": {
+          "file": "data/2024_saudi_arabia/raw/session_result_session_key-9480.json",
+          "sha256": "46db7c0f34485cf7a6c4e9a2c37a0827dee8b1ecdc1aaa06153e9f3bac76ff0d"
+        },
+        "jolpica_qualifying": {
+          "file": "data/2024_saudi_arabia/raw/jolpica/2024_2_qualifying.json.json",
+          "sha256": "daa4429c0422eaf65126a29a5df56b276b399b5fd945e8fde560cbda71d4462a"
+        }
+      },
+      "fia": {
+        "fia_qualifying": {
+          "url": "https://www.fia.com/sites/default/files/decision-document/2024%20Saudi%20Arabian%20Grand%20Prix%20-%20Final%20Qualifying%20Classification.pdf",
+          "pdf_sha256": "88562e4f2e2b0a992bed024fa52c60b1ae6f22177e819458b6e72e5b774e1add",
+          "layout_text_sha256": "64c27b144cb5fa5780992d8d338fb565b6775f8e35f90369781625f6d597a4cc"
+        },
+        "fia_final_race": {
+          "url": "https://www.fia.com/sites/default/files/decision-document/2024%20Saudi%20Arabian%20Grand%20Prix%20-%20Final%20Race%20Classification.pdf",
+          "pdf_sha256": "6aa785030614f9ad7cda0cc24cc7b8246fde84a8988733650e9be2f78abe414b",
+          "layout_text_sha256": "67ab242e212c15a8eaf4e2d9d2932a12eef4a5059a17e1c5acc8c2b1d11cb150"
+        },
+        "archive_display": "08.03.24 21:26 CET",
+        "conservative_publication_upper_bound_utc": "2024-03-08T21:27:00+00:00",
+        "development_landmark_utc": "2024-03-09T16:00:00+00:00",
+        "final_result_archive_upper_bound_utc": "2024-03-09T22:21:00+00:00",
+        "margin_before_landmark_minutes": 1113.0,
+        "unclassified_car_numbers": [
+          24
+        ]
+      },
+      "practice_document": {
+        "url": "https://www.fia.com/sites/default/files/decision-document/2024%20Saudi%20Arabian%20Grand%20Prix%20-%20P3%20Classification.pdf",
+        "pdf_sha256": "ec2f2371b2d7d57a396352021dce467d017a8db9c50abc2ddf6379cf3ec64ef0",
+        "layout_text_sha256": "c9f2648225e9ef3a69d6dd66ee35df6be40657fc796c6e1f2122ed1e4122d987",
+        "index_sha256": "768da4e7831c369ca4964fa713dbb5506238c7539fbc699bd89c496d230f3f31",
+        "index_url": "https://www.fia.com/documents/championships/fia-formula-one-world-championship-14/season/season-2024-2043/event/Saudi%20Arabian%20Grand%20Prix",
+        "displayed_published_date": "08.03.24 15:50",
+        "displayed_timezone_token": "CET"
+      },
+      "practice_session": "Practice 3",
+      "practice_control_end_utc": "2024-03-08T14:30:01+00:00",
+      "practice_publication_upper_bound_utc": "2024-03-08T15:51:00+00:00",
+      "qualifying_weather_rows_1_based": [
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59,
+        60,
+        61,
+        62,
+        63,
+        64,
+        65,
+        66,
+        67,
+        68,
+        69,
+        70,
+        71,
+        72,
+        73,
+        74,
+        75,
+        76,
+        77,
+        78,
+        79
+      ],
+      "qualifying_weather_observation_window_utc": [
+        "2024-03-08T17:00:00.149000+00:00",
+        "2024-03-08T18:05:00.224000+00:00"
+      ],
+      "qualifying_best_ms": 87472,
+      "practice_best_ms": 88412,
+      "qualifying_timing_source_matches": {
+        "1": {
+          "fia_best_ms": 87472,
+          "openf1_classification_matches": true,
+          "jolpica_classification_matches": true
+        },
+        "2": {
+          "fia_best_ms": 89526,
+          "openf1_classification_matches": true,
+          "jolpica_classification_matches": true
+        },
+        "3": {
+          "fia_best_ms": 89025,
+          "openf1_classification_matches": true,
+          "jolpica_classification_matches": true
+        },
+        "4": {
+          "fia_best_ms": 88132,
+          "openf1_classification_matches": true,
+          "jolpica_classification_matches": true
+        },
+        "10": {
+          "fia_best_ms": 89479,
+          "openf1_classification_matches": true,
+          "jolpica_classification_matches": true
+        },
+        "11": {
+          "fia_best_ms": 87807,
+          "openf1_classification_matches": true,
+          "jolpica_classification_matches": true
+        },
+        "14": {
+          "fia_best_ms": 87846,
+          "openf1_classification_matches": true,
+          "jolpica_classification_matches": true
+        },
+        "16": {
+          "fia_best_ms": 87791,
+          "openf1_classification_matches": true,
+          "jolpica_classification_matches": true
+        },
+        "18": {
+          "fia_best_ms": 88250,
+          "openf1_classification_matches": true,
+          "jolpica_classification_matches": true
+        },
+        "20": {
+          "fia_best_ms": 89020,
+          "openf1_classification_matches": true,
+          "jolpica_classification_matches": true
+        },
+        "22": {
+          "fia_best_ms": 88547,
+          "openf1_classification_matches": true,
+          "jolpica_classification_matches": true
+        },
+        "23": {
+          "fia_best_ms": 88980,
+          "openf1_classification_matches": true,
+          "jolpica_classification_matches": true
+        },
+        "27": {
+          "fia_best_ms": 89055,
+          "openf1_classification_matches": true,
+          "jolpica_classification_matches": true
+        },
+        "31": {
+          "fia_best_ms": 89475,
+          "openf1_classification_matches": true,
+          "jolpica_classification_matches": true
+        },
+        "38": {
+          "fia_best_ms": 88642,
+          "openf1_classification_matches": true,
+          "jolpica_classification_matches": true
+        },
+        "44": {
+          "fia_best_ms": 88460,
+          "openf1_classification_matches": true,
+          "jolpica_classification_matches": true
+        },
+        "63": {
+          "fia_best_ms": 88316,
+          "openf1_classification_matches": true,
+          "jolpica_classification_matches": true
+        },
+        "77": {
+          "fia_best_ms": 89179,
+          "openf1_classification_matches": true,
+          "jolpica_classification_matches": true
+        },
+        "81": {
+          "fia_best_ms": 88089,
+          "openf1_classification_matches": true,
+          "jolpica_classification_matches": true
+        }
+      },
+      "practice_timing_source_rows": {
+        "24": [
+          50
+        ],
+        "20": [
+          149
+        ],
+        "1": [
+          167
+        ],
+        "23": [
+          187
+        ],
+        "77": [
+          213
+        ],
+        "27": [
+          215
+        ],
+        "63": [
+          216
+        ],
+        "3": [
+          217
+        ],
+        "14": [
+          221
+        ],
+        "16": [
+          222
+        ],
+        "22": [
+          223
+        ],
+        "18": [
+          224
+        ],
+        "44": [
+          225
+        ],
+        "38": [
+          228
+        ],
+        "10": [
+          229
+        ],
+        "81": [
+          231
+        ],
+        "4": [
+          233
+        ],
+        "11": [
+          235
+        ],
+        "31": [
+          237
+        ]
+      },
+      "practice_unmatched_cars": [
+        2
+      ],
+      "qualifying_unmatched_classified_cars": [],
+      "confirmed_forecast_cutoff_utc": null
+    },
+    "2024_australia_gp": {
+      "source_cache": "extracted M2 archive",
+      "sources": {
+        "qualifying_drivers": {
+          "file": "data/2024_australia/raw/drivers_session_key-9484.json",
+          "sha256": "6c2e27eb648764b72ca21f3d316b83952b676c625fc9dc56ea0f07b57d5d43ce"
+        },
+        "qualifying_classification": {
+          "file": "data/2024_australia/raw/session_result_session_key-9484.json",
+          "sha256": "2e25ff5363c15e0a4bb4069e9a3f12139eb898396bad209bd43214d029e072b2"
+        },
+        "qualifying_weather": {
+          "file": "data/2024_australia/raw/weather_session_key-9484.json",
+          "sha256": "a555c9a8c1da8cae129da5c44962397aa974414ddfc6c41409ddcc067d3f4935"
+        },
+        "qualifying_control": {
+          "file": "data/2024_australia/raw/race_control_session_key-9484.json",
+          "sha256": "9b96fae29a30bb741fdc6728eb544dcb7ea5f7d4c6133346e730cdb99a265996"
+        },
+        "practice_laps": {
+          "file": "data/2024_australia/raw/laps_session_key-9483.json",
+          "sha256": "a192e3203136ef47fd2d606b6dc3b3e607b1ce3e1aff49b0f781f66bb9728959"
+        },
+        "practice_control": {
+          "file": "data/2024_australia/raw/race_control_session_key-9483.json",
+          "sha256": "c66cc31ea48b78f11a572e5c30240d6c56c32b3dd1686d2a40c3a393aca30bf5"
+        },
+        "race_result": {
+          "file": "data/2024_australia/raw/session_result_session_key-9488.json",
+          "sha256": "de971efc270f9e5a2f8a3bfff2eb2b42dfc1d0eb256ead82c60012b7931e056a"
+        },
+        "jolpica_qualifying": {
+          "file": "data/2024_australia/raw/jolpica/2024_3_qualifying.json.json",
+          "sha256": "e071fe6162da24b341a9724013c5df073f841f07c3b3f02ea4386b12de94e6f7"
+        }
+      },
+      "fia": {
+        "fia_qualifying": {
+          "url": "https://www.fia.com/sites/default/files/decision-document/2024%20Australian%20Grand%20Prix%20-%20Final%20Qualifying%20Classification.pdf",
+          "pdf_sha256": "7b3c4851529864ea527a2748c51f5ec9e07684d1ddfcd8efcc2f8d34563f5905",
+          "layout_text_sha256": "fe069a75d052d49a92451892f460cc44b3aedcd7523d01a8750fdd221cfbcd6e"
+        },
+        "fia_final_race": {
+          "url": "https://www.fia.com/sites/default/files/decision-document/2024%20Australian%20Grand%20Prix%20-%20Final%20Race%20Classification.pdf",
+          "pdf_sha256": "6f38803be0763eac784edc38072268fbfcc31633c237e08a481db0608821159d",
+          "layout_text_sha256": "50ce9c91bbdc7bee01394101a1dafce59be36653ed68002b535a56477eb1116f"
+        },
+        "archive_display": "23.03.24 10:35 CET",
+        "conservative_publication_upper_bound_utc": "2024-03-23T10:36:00+00:00",
+        "development_landmark_utc": "2024-03-24T03:00:00+00:00",
+        "final_result_archive_upper_bound_utc": "2024-03-24T10:07:00+00:00",
+        "margin_before_landmark_minutes": 984.0,
+        "unclassified_car_numbers": []
+      },
+      "practice_document": {
+        "url": "https://www.fia.com/sites/default/files/decision-document/2024%20Australian%20Grand%20Prix%20-%20P3%20Classification.pdf",
+        "pdf_sha256": "7dcd9da3c9dd9c417cd4a4ec418df8f418e9a5d22d2cd1204eb405d89481bea8",
+        "layout_text_sha256": "c8294cc0e3ed122e7299afadabff5942e309e4285e11320093e9b7ce474fd63c",
+        "index_sha256": "976e72ed51720671cf3e2f4b7d49a03bbe5b329653519d32b72f980cad2269e8",
+        "index_url": "https://www.fia.com/documents/championships/fia-formula-one-world-championship-14/season/season-2024-2043/event/Australian%20Grand%20Prix",
+        "displayed_published_date": "23.03.24 03:46",
+        "displayed_timezone_token": "CET"
+      },
+      "practice_session": "Practice 3",
+      "practice_control_end_utc": "2024-03-23T02:30:00+00:00",
+      "practice_publication_upper_bound_utc": "2024-03-23T03:47:00+00:00",
+      "qualifying_weather_rows_1_based": [
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59,
+        60,
+        61,
+        62,
+        63,
+        64,
+        65,
+        66,
+        67,
+        68,
+        69,
+        70,
+        71,
+        72,
+        73,
+        74,
+        75
+      ],
+      "qualifying_weather_observation_window_utc": [
+        "2024-03-23T05:00:00.582000+00:00",
+        "2024-03-23T06:00:00.810000+00:00"
+      ],
+      "qualifying_best_ms": 75915,
+      "practice_best_ms": 76714,
+      "qualifying_timing_source_matches": {
+        "1": {
+          "fia_best_ms": 75915,
+          "openf1_classification_matches": true,
+          "jolpica_classification_matches": true
+        },
+        "3": {
+          "fia_best_ms": 78085,
+          "openf1_classification_matches": true,
+          "jolpica_classification_matches": true
+        },
+        "4": {
+          "fia_best_ms": 76315,
+          "openf1_classification_matches": true,
+          "jolpica_classification_matches": true
+        },
+        "10": {
+          "fia_best_ms": 77982,
+          "openf1_classification_matches": true,
+          "jolpica_classification_matches": true
+        },
+        "11": {
+          "fia_best_ms": 76274,
+          "openf1_classification_matches": true,
+          "jolpica_classification_matches": true
+        },
+        "14": {
+          "fia_best_ms": 76710,
+          "openf1_classification_matches": true,
+          "jolpica_classification_matches": true
+        },
+        "16": {
+          "fia_best_ms": 76304,
+          "openf1_classification_matches": true,
+          "jolpica_classification_matches": true
+        },
+        "18": {
+          "fia_best_ms": 76780,
+          "openf1_classification_matches": true,
+          "jolpica_classification_matches": true
+        },
+        "20": {
+          "fia_best_ms": 77427,
+          "openf1_classification_matches": true,
+          "jolpica_classification_matches": true
+        },
+        "22": {
+          "fia_best_ms": 76788,
+          "openf1_classification_matches": true,
+          "jolpica_classification_matches": true
+        },
+        "23": {
+          "fia_best_ms": 77130,
+          "openf1_classification_matches": true,
+          "jolpica_classification_matches": true
+        },
+        "24": {
+          "fia_best_ms": 78188,
+          "openf1_classification_matches": true,
+          "jolpica_classification_matches": true
+        },
+        "27": {
+          "fia_best_ms": 77976,
+          "openf1_classification_matches": true,
+          "jolpica_classification_matches": true
+        },
+        "31": {
+          "fia_best_ms": 77617,
+          "openf1_classification_matches": true,
+          "jolpica_classification_matches": true
+        },
+        "44": {
+          "fia_best_ms": 76960,
+          "openf1_classification_matches": true,
+          "jolpica_classification_matches": true
+        },
+        "55": {
+          "fia_best_ms": 76185,
+          "openf1_classification_matches": true,
+          "jolpica_classification_matches": true
+        },
+        "63": {
+          "fia_best_ms": 76724,
+          "openf1_classification_matches": true,
+          "jolpica_classification_matches": true
+        },
+        "77": {
+          "fia_best_ms": 77340,
+          "openf1_classification_matches": true,
+          "jolpica_classification_matches": true
+        },
+        "81": {
+          "fia_best_ms": 76572,
+          "openf1_classification_matches": true,
+          "jolpica_classification_matches": true
+        }
+      },
+      "practice_timing_source_rows": {
+        "55": [
+          52
+        ],
+        "23": [
+          210
+        ],
+        "81": [
+          219
+        ],
+        "4": [
+          239
+        ],
+        "44": [
+          252
+        ],
+        "3": [
+          268
+        ],
+        "77": [
+          274
+        ],
+        "20": [
+          276
+        ],
+        "27": [
+          279
+        ],
+        "22": [
+          285
+        ],
+        "24": [
+          287
+        ],
+        "63": [
+          309
+        ],
+        "31": [
+          319
+        ],
+        "18": [
+          324
+        ],
+        "11": [
+          340
+        ],
+        "1": [
+          352
+        ],
+        "14": [
+          357
+        ],
+        "10": [
+          358
+        ],
+        "16": [
+          361
+        ]
+      },
+      "practice_unmatched_cars": [],
+      "qualifying_unmatched_classified_cars": [],
+      "confirmed_forecast_cutoff_utc": null
+    },
+    "2024_japan_gp": {
+      "source_cache": "extracted M2 archive",
+      "sources": {
+        "qualifying_drivers": {
+          "file": "data/2024_japan/raw/drivers_session_key-9492.json",
+          "sha256": "e23fd38b88123d65ae6ce4da11bc9cd48b750009d43f8d845266d4b2111d29a0"
+        },
+        "qualifying_classification": {
+          "file": "data/2024_japan/raw/session_result_session_key-9492.json",
+          "sha256": "733372dd3cf7b33e6172c155773004bbf889234a7fb62044093ecd5be2011675"
+        },
+        "qualifying_weather": {
+          "file": "data/2024_japan/raw/weather_session_key-9492.json",
+          "sha256": "e48d022f48a73824b8a2239a013b7b550dee40995c7e10309cfa8217358e0944"
+        },
+        "qualifying_control": {
+          "file": "data/2024_japan/raw/race_control_session_key-9492.json",
+          "sha256": "d59eda5c856867fc9f7cb18e91c1b0d4644c6064fef60aef689af181622721aa"
+        },
+        "practice_laps": {
+          "file": "data/2024_japan/raw/laps_session_key-9491.json",
+          "sha256": "63cfd6adbd7aec71a8ba1715718b9aef4c46b13d567188be705bc3627e9ace97"
+        },
+        "practice_control": {
+          "file": "data/2024_japan/raw/race_control_session_key-9491.json",
+          "sha256": "46aff927898911d473e049bfd246564a8fe7c54dd42222a3f635e588e6f370c5"
+        },
+        "race_result": {
+          "file": "data/2024_japan/raw/session_result_session_key-9496.json",
+          "sha256": "c02af966da0689ed0e75ce24c35057a65ce7ecabd73984b457689dfd475fa529"
+        },
+        "jolpica_qualifying": {
+          "file": "data/2024_japan/raw/jolpica/2024_4_qualifying.json.json",
+          "sha256": "b54e0c11c339b57a1439ae4ddff70cf0488e4c858d89617beced8c535bd5c4ec"
+        }
+      },
+      "fia": {
+        "fia_qualifying": {
+          "url": "https://www.fia.com/sites/default/files/decision-document/2024%20Japanese%20Grand%20Prix%20-%20Final%20Qualifying%20Classification.pdf",
+          "pdf_sha256": "87bb9689eea894f7da9fa4207e6e5dd19179b8d9acc560c01455889bfa95c06f",
+          "layout_text_sha256": "5f5de94b573ddfa8e3f4bf0c9c1faaccd7cb8886fbd19cb5ff7624dae824b0af"
+        },
+        "fia_final_race": {
+          "url": "https://www.fia.com/sites/default/files/decision-document/2024%20Japanese%20Grand%20Prix%20-%20Final%20Race%20Classification.pdf",
+          "pdf_sha256": "069ef85f2631b779ef62c36d90d06eb1c1fae974be4063734678a7a811723a2a",
+          "layout_text_sha256": "a6bba7c7bbcfe68e9c788b62d94bb5a802e83a0dee30e4ea70ec89f243cfa0bb"
+        },
+        "archive_display": "06.04.24 12:15 CET",
+        "conservative_publication_upper_bound_utc": "2024-04-06T12:16:00+00:00",
+        "development_landmark_utc": "2024-04-07T04:00:00+00:00",
+        "final_result_archive_upper_bound_utc": "2024-04-07T11:26:00+00:00",
+        "margin_before_landmark_minutes": 944.0,
+        "unclassified_car_numbers": []
+      },
+      "practice_document": {
+        "url": "https://www.fia.com/sites/default/files/decision-document/2024%20Japanese%20Grand%20Prix%20-%20P3%20Classification.pdf",
+        "pdf_sha256": "87ec699d6f2cc4276b2a8c4d8bab5921c12db1a765d84583d4b071568f40d988",
+        "layout_text_sha256": "2e59fcb48d0f9ea2ee267189d6ba6c4d8b1f587d03c68f773ee000261ec56eb3",
+        "index_sha256": "0a9966f5ec3c5848dacca09436f83720509a8871a118e6e3e155df7d1f1abf34",
+        "index_url": "https://www.fia.com/documents/championships/fia-formula-one-world-championship-14/season/season-2024-2043/event/Japanese%20Grand%20Prix",
+        "displayed_published_date": "06.04.24 05:50",
+        "displayed_timezone_token": "CET"
+      },
+      "practice_session": "Practice 3",
+      "practice_control_end_utc": "2024-04-06T03:30:00+00:00",
+      "practice_publication_upper_bound_utc": "2024-04-06T05:51:00+00:00",
+      "qualifying_weather_rows_1_based": [
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59,
+        60,
+        61,
+        62,
+        63,
+        64,
+        65,
+        66,
+        67,
+        68,
+        69,
+        70,
+        71,
+        72
+      ],
+      "qualifying_weather_observation_window_utc": [
+        "2024-04-06T06:00:00.395000+00:00",
+        "2024-04-06T07:00:00.408000+00:00"
+      ],
+      "qualifying_best_ms": 88197,
+      "practice_best_ms": 89563,
+      "qualifying_timing_source_matches": {
+        "1": {
+          "fia_best_ms": 88197,
+          "openf1_classification_matches": true,
+          "jolpica_classification_matches": true
+        },
+        "2": {
+          "fia_best_ms": 90139,
+          "openf1_classification_matches": true,
+          "jolpica_classification_matches": true
+        },
+        "3": {
+          "fia_best_ms": 89472,
+          "openf1_classification_matches": true,
+          "jolpica_classification_matches": true
+        },
+        "4": {
+          "fia_best_ms": 88489,
+          "openf1_classification_matches": true,
+          "jolpica_classification_matches": true
+        },
+        "10": {
+          "fia_best_ms": 90119,
+          "openf1_classification_matches": true,
+          "jolpica_classification_matches": true
+        },
+        "11": {
+          "fia_best_ms": 88263,
+          "openf1_classification_matches": true,
+          "jolpica_classification_matches": true
+        },
+        "14": {
+          "fia_best_ms": 88686,
+          "openf1_classification_matches": true,
+          "jolpica_classification_matches": true
+        },
+        "16": {
+          "fia_best_ms": 88786,
+          "openf1_classification_matches": true,
+          "jolpica_classification_matches": true
+        },
+        "18": {
+          "fia_best_ms": 90024,
+          "openf1_classification_matches": true,
+          "jolpica_classification_matches": true
+        },
+        "20": {
+          "fia_best_ms": 90131,
+          "openf1_classification_matches": true,
+          "jolpica_classification_matches": true
+        },
+        "22": {
+          "fia_best_ms": 89413,
+          "openf1_classification_matches": true,
+          "jolpica_classification_matches": true
+        },
+        "23": {
+          "fia_best_ms": 89714,
+          "openf1_classification_matches": true,
+          "jolpica_classification_matches": true
+        },
+        "24": {
+          "fia_best_ms": 90143,
+          "openf1_classification_matches": true,
+          "jolpica_classification_matches": true
+        },
+        "27": {
+          "fia_best_ms": 89494,
+          "openf1_classification_matches": true,
+          "jolpica_classification_matches": true
+        },
+        "31": {
+          "fia_best_ms": 89811,
+          "openf1_classification_matches": true,
+          "jolpica_classification_matches": true
+        },
+        "44": {
+          "fia_best_ms": 88766,
+          "openf1_classification_matches": true,
+          "jolpica_classification_matches": true
+        },
+        "55": {
+          "fia_best_ms": 88682,
+          "openf1_classification_matches": true,
+          "jolpica_classification_matches": true
+        },
+        "63": {
+          "fia_best_ms": 89008,
+          "openf1_classification_matches": true,
+          "jolpica_classification_matches": true
+        },
+        "77": {
+          "fia_best_ms": 89593,
+          "openf1_classification_matches": true,
+          "jolpica_classification_matches": true
+        },
+        "81": {
+          "fia_best_ms": 88760,
+          "openf1_classification_matches": true,
+          "jolpica_classification_matches": true
+        }
+      },
+      "practice_timing_source_rows": {
+        "24": [
+          56
+        ],
+        "18": [
+          69
+        ],
+        "23": [
+          301
+        ],
+        "2": [
+          303
+        ],
+        "63": [
+          312
+        ],
+        "1": [
+          317
+        ],
+        "77": [
+          318
+        ],
+        "44": [
+          320
+        ],
+        "10": [
+          322
+        ],
+        "11": [
+          323
+        ],
+        "3": [
+          324
+        ],
+        "22": [
+          325
+        ],
+        "81": [
+          327
+        ],
+        "14": [
+          328
+        ],
+        "31": [
+          346
+        ],
+        "20": [
+          348
+        ],
+        "27": [
+          350
+        ],
+        "4": [
+          352
+        ],
+        "55": [
+          354
+        ],
+        "16": [
+          356
+        ]
+      },
+      "practice_unmatched_cars": [],
+      "qualifying_unmatched_classified_cars": [],
+      "confirmed_forecast_cutoff_utc": null
+    },
+    "2024_china_gp": {
+      "source_cache": "extracted M2 archive",
+      "sources": {
+        "qualifying_drivers": {
+          "file": "data/2024_china/raw/drivers_session_key-9664.json",
+          "sha256": "b0767331d6389452c2a14594f0cde9d9ac7751ac7a996908cc71178997728fc6"
+        },
+        "qualifying_classification": {
+          "file": "data/2024_china/raw/session_result_session_key-9664.json",
+          "sha256": "469ae30b295dbe93039327e00529a18f3bc0183db9650f73a296bb5ccf682c07"
+        },
+        "qualifying_weather": {
+          "file": "data/2024_china/raw/weather_session_key-9664.json",
+          "sha256": "ea95595a0f71ff13a159983fd1e3e9f8a34ab07af2c85482ba427272d2e0d7ef"
+        },
+        "qualifying_control": {
+          "file": "data/2024_china/raw/race_control_session_key-9664.json",
+          "sha256": "a62af49a03a29b37617516fafd3f366bea77bcc930bb5aee9497b6ebeb6dcbb8"
+        },
+        "practice_laps": {
+          "file": "data/2024_china/raw/laps_session_key-9663.json",
+          "sha256": "638d86570e5cb51050a919ca44ea44e029e95370f0d6650f2dca401ab5a6994c"
+        },
+        "practice_control": {
+          "file": "data/2024_china/raw/race_control_session_key-9663.json",
+          "sha256": "5c9451a578a5777ded49e31beeabf7474684a5f3f8f84f6a74971c4fd6dbf1fd"
+        },
+        "race_result": {
+          "file": "data/2024_china/raw/session_result_session_key-9673.json",
+          "sha256": "d9467b64f74f111f5f0ded9a6b2668d157f75bc802521efb699f23247ce18dfc"
+        },
+        "jolpica_qualifying": {
+          "file": "data/2024_china/raw/jolpica/2024_5_qualifying.json.json",
+          "sha256": "45faf35e21667917d1575f00575a3c491e884acd1c5a70d1702e43938c98e5b7"
+        }
+      },
+      "fia": {
+        "fia_qualifying": {
+          "url": "https://www.fia.com/sites/default/files/decision-document/2024%20Chinese%20Grand%20Prix%20-%20Final%20Qualifying%20Classification.pdf",
+          "pdf_sha256": "3cfdadbe479289600c88641f0df87e9e34402babbe06f2b99fc7951c8cdb6df4",
+          "layout_text_sha256": "59552ecbe79422130bb6a05d336b312a0153bb4c65cba13aba0514d9819e427f"
+        },
+        "fia_final_race": {
+          "url": "https://www.fia.com/sites/default/files/decision-document/2024%20Chinese%20Grand%20Prix%20-%20Final%20Race%20Classification.pdf",
+          "pdf_sha256": "7ce64efc57a7c5ec7459de59f151fecc915fa8a307da3f07b4e0d5339c5eae24",
+          "layout_text_sha256": "a824f41bae47bdc742bb5970e12c39fc61a731fae7089dcad85663a4813d7e8c"
+        },
+        "archive_display": "20.04.24 15:25 CET",
+        "conservative_publication_upper_bound_utc": "2024-04-20T15:26:00+00:00",
+        "development_landmark_utc": "2024-04-21T06:00:00+00:00",
+        "final_result_archive_upper_bound_utc": "2024-04-21T13:56:00+00:00",
+        "margin_before_landmark_minutes": 874.0,
+        "unclassified_car_numbers": []
+      },
+      "practice_document": {
+        "url": "https://www.fia.com/sites/default/files/decision-document/2024%20Chinese%20Grand%20Prix%20-%20P1%20Classification.pdf",
+        "pdf_sha256": "2cc45730fbf1e27d94076d46c55eff53e0011fa48d89a62c4eb379992d3335a2",
+        "layout_text_sha256": "7b6b701621002f0dd6be6c391e0052d3342342b61c1529b59583ab411ac4f234",
+        "index_sha256": "3cd9a6dc02e5f59c996a16b6c665197490905bbd0079f11b83a4b800dcaaedc6",
+        "index_url": "https://www.fia.com/documents/championships/fia-formula-one-world-championship-14/season/season-2024-2043/event/Chinese%20Grand%20Prix",
+        "displayed_published_date": "19.04.24 06:53",
+        "displayed_timezone_token": "CET"
+      },
+      "practice_session": "Practice 1",
+      "practice_control_end_utc": "2024-04-19T04:30:00+00:00",
+      "practice_publication_upper_bound_utc": "2024-04-19T06:54:00+00:00",
+      "qualifying_weather_rows_1_based": [
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59,
+        60,
+        61,
+        62,
+        63,
+        64,
+        65,
+        66,
+        67,
+        68,
+        69,
+        70,
+        71,
+        72,
+        73,
+        74,
+        75,
+        76,
+        77,
+        78,
+        79,
+        80,
+        81,
+        82
+      ],
+      "qualifying_weather_observation_window_utc": [
+        "2024-04-20T07:00:00.377000+00:00",
+        "2024-04-20T08:12:00.338000+00:00"
+      ],
+      "qualifying_best_ms": 93660,
+      "practice_best_ms": 96302,
+      "qualifying_timing_source_matches": {
+        "1": {
+          "fia_best_ms": 93660,
+          "openf1_classification_matches": true,
+          "jolpica_classification_matches": true
+        },
+        "2": {
+          "fia_best_ms": 96358,
+          "openf1_classification_matches": true,
+          "jolpica_classification_matches": true
+        },
+        "3": {
+          "fia_best_ms": 94934,
+          "openf1_classification_matches": true,
+          "jolpica_classification_matches": true
+        },
+        "4": {
+          "fia_best_ms": 94165,
+          "openf1_classification_matches": true,
+          "jolpica_classification_matches": true
+        },
+        "10": {
+          "fia_best_ms": 95287,
+          "openf1_classification_matches": true,
+          "jolpica_classification_matches": true
+        },
+        "11": {
+          "fia_best_ms": 93982,
+          "openf1_classification_matches": true,
+          "jolpica_classification_matches": true
+        },
+        "14": {
+          "fia_best_ms": 94148,
+          "openf1_classification_matches": true,
+          "jolpica_classification_matches": true
+        },
+        "16": {
+          "fia_best_ms": 94289,
+          "openf1_classification_matches": true,
+          "jolpica_classification_matches": true
+        },
+        "18": {
+          "fia_best_ms": 94838,
+          "openf1_classification_matches": true,
+          "jolpica_classification_matches": true
+        },
+        "20": {
+          "fia_best_ms": 95516,
+          "openf1_classification_matches": true,
+          "jolpica_classification_matches": true
+        },
+        "22": {
+          "fia_best_ms": 95746,
+          "openf1_classification_matches": true,
+          "jolpica_classification_matches": true
+        },
+        "23": {
+          "fia_best_ms": 95241,
+          "openf1_classification_matches": true,
+          "jolpica_classification_matches": true
+        },
+        "24": {
+          "fia_best_ms": 95505,
+          "openf1_classification_matches": true,
+          "jolpica_classification_matches": true
+        },
+        "27": {
+          "fia_best_ms": 94604,
+          "openf1_classification_matches": true,
+          "jolpica_classification_matches": true
+        },
+        "31": {
+          "fia_best_ms": 95223,
+          "openf1_classification_matches": true,
+          "jolpica_classification_matches": true
+        },
+        "44": {
+          "fia_best_ms": 95573,
+          "openf1_classification_matches": true,
+          "jolpica_classification_matches": true
+        },
+        "55": {
+          "fia_best_ms": 94297,
+          "openf1_classification_matches": true,
+          "jolpica_classification_matches": true
+        },
+        "63": {
+          "fia_best_ms": 94433,
+          "openf1_classification_matches": true,
+          "jolpica_classification_matches": true
+        },
+        "77": {
+          "fia_best_ms": 94665,
+          "openf1_classification_matches": true,
+          "jolpica_classification_matches": true
+        },
+        "81": {
+          "fia_best_ms": 94273,
+          "openf1_classification_matches": true,
+          "jolpica_classification_matches": true
+        }
+      },
+      "practice_timing_source_rows": {
+        "10": [
+          186
+        ],
+        "63": [
+          213
+        ],
+        "4": [
+          215
+        ],
+        "16": [
+          228
+        ],
+        "14": [
+          275
+        ],
+        "44": [
+          276
+        ],
+        "23": [
+          317
+        ],
+        "1": [
+          331
+        ],
+        "24": [
+          332
+        ],
+        "55": [
+          334
+        ],
+        "3": [
+          335
+        ],
+        "2": [
+          339
+        ],
+        "22": [
+          340
+        ],
+        "31": [
+          357
+        ],
+        "20": [
+          359
+        ],
+        "81": [
+          361
+        ],
+        "27": [
+          364
+        ],
+        "11": [
+          386
+        ],
+        "77": [
+          389
+        ],
+        "18": [
+          392
+        ]
+      },
+      "practice_unmatched_cars": [],
+      "qualifying_unmatched_classified_cars": [],
+      "confirmed_forecast_cutoff_utc": null
+    },
+    "2024_monaco_gp": {
+      "source_cache": "extracted M2 archive",
+      "sources": {
+        "qualifying_drivers": {
+          "file": "data/2024_monaco/raw/drivers_session_key-9519.json",
+          "sha256": "d36ec18bf6f8f2ef5ce734b7aff30a4a15c4157f101e7d690335ba199e7dd63c"
+        },
+        "qualifying_classification": {
+          "file": "data/2024_monaco/raw/session_result_session_key-9519.json",
+          "sha256": "18d187d59ad5a05aa7541d62efd6f371adee1c0bc8909503d335d2400794e89a"
+        },
+        "qualifying_weather": {
+          "file": "data/2024_monaco/raw/weather_session_key-9519.json",
+          "sha256": "464a60b5604213001769f0f1af934bd2a054c564e150f043174882f671c6758f"
+        },
+        "qualifying_control": {
+          "file": "data/2024_monaco/raw/race_control_session_key-9519.json",
+          "sha256": "2840652fc0796128db73cee84e68ea79825c04fad7b87fbbc12b5fc2e7c01030"
+        },
+        "practice_laps": {
+          "file": "data/2024_monaco/raw/laps_session_key-9518.json",
+          "sha256": "8d360f993d196725b4b33fb9a3401db395bef43c7ecbc77db9ed1f8179723174"
+        },
+        "practice_control": {
+          "file": "data/2024_monaco/raw/race_control_session_key-9518.json",
+          "sha256": "c8f45956da230062f4d26ebcc36b13d070fbf9ce3852b82ea41b692ec0782e3c"
+        },
+        "race_result": {
+          "file": "data/2024_monaco/raw/session_result_session_key-9523.json",
+          "sha256": "f79e717275a4ea02a69f3e90ab424724b786b2e37b6e232618fc7080f1d616f1"
+        },
+        "jolpica_qualifying": {
+          "file": "data/2024_monaco/raw/jolpica/2024_8_qualifying.json.json",
+          "sha256": "17ba7375b489841ed9998765a773c471277fba6863ba97e21e78d4ab281c62c5"
+        }
+      },
+      "fia": {
+        "fia_qualifying": {
+          "url": "https://www.fia.com/sites/default/files/decision-document/2024%20Monaco%20Grand%20Prix%20-%20Final%20Qualifying%20Classification.pdf",
+          "pdf_sha256": "a7128694bd619125b1b7244a82f48ab0e8b3f154c4556a54118038d812c0d4fe",
+          "layout_text_sha256": "64418d4c9530bca2f9171df504b4c2a9c7845fc0fcdcc842853d66756b95360b"
+        },
+        "fia_final_race": {
+          "url": "https://www.fia.com/sites/default/files/decision-document/2024%20Monaco%20Grand%20Prix%20-%20Final%20Race%20Classification.pdf",
+          "pdf_sha256": "0c72a77f0a971b47d1a475b4845bb2117f7c25a6f2d2cfd2c91380bca24ff966",
+          "layout_text_sha256": "b72291ff0a33ebccb6691d2bbfd278830622ce51634db677df3893c79ff52cf8"
+        },
+        "archive_display": "25.05.24 20:40 CET",
+        "conservative_publication_upper_bound_utc": "2024-05-25T20:41:00+00:00",
+        "development_landmark_utc": "2024-05-26T12:00:00+00:00",
+        "final_result_archive_upper_bound_utc": "2024-05-26T19:43:00+00:00",
+        "margin_before_landmark_minutes": 919.0,
+        "unclassified_car_numbers": [
+          20,
+          27
+        ]
+      },
+      "practice_document": {
+        "url": "https://www.fia.com/sites/default/files/decision-document/2024%20Monaco%20Grand%20Prix%20-%20P3%20Classification.pdf",
+        "pdf_sha256": "e29bc27da1958da0b7407ddb620e8d94f30fd57c8f87207de06fd7d9bcb7d0c1",
+        "layout_text_sha256": "c31e0fec8729ca3d548000a2f08676855e9974042b93ffefec3986eaeb6997a4",
+        "index_sha256": "7af897657557e75bdb9eb605a42b4e86463c7810cd5e45e9d9391a371cb4b44d",
+        "index_url": "https://www.fia.com/documents/championships/fia-formula-one-world-championship-14/season/season-2024-2043/event/Monaco%20Grand%20Prix",
+        "displayed_published_date": "25.05.24 13:55",
+        "displayed_timezone_token": "CET"
+      },
+      "practice_session": "Practice 3",
+      "practice_control_end_utc": "2024-05-25T11:30:00+00:00",
+      "practice_publication_upper_bound_utc": "2024-05-25T13:56:00+00:00",
+      "qualifying_weather_rows_1_based": [
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59,
+        60,
+        61,
+        62,
+        63,
+        64,
+        65,
+        66,
+        67,
+        68,
+        69,
+        70,
+        71,
+        72,
+        73
+      ],
+      "qualifying_weather_observation_window_utc": [
+        "2024-05-25T14:00:00.082000+00:00",
+        "2024-05-25T15:00:00.099000+00:00"
+      ],
+      "qualifying_best_ms": 70270,
+      "practice_best_ms": 71369,
+      "qualifying_timing_source_matches": {
+        "1": {
+          "fia_best_ms": 70567,
+          "openf1_classification_matches": true,
+          "jolpica_classification_matches": true
+        },
+        "2": {
+          "fia_best_ms": 72020,
+          "openf1_classification_matches": true,
+          "jolpica_classification_matches": true
+        },
+        "3": {
+          "fia_best_ms": 71482,
+          "openf1_classification_matches": true,
+          "jolpica_classification_matches": true
+        },
+        "4": {
+          "fia_best_ms": 70542,
+          "openf1_classification_matches": true,
+          "jolpica_classification_matches": true
+        },
+        "10": {
+          "fia_best_ms": 70896,
+          "openf1_classification_matches": true,
+          "jolpica_classification_matches": true
+        },
+        "11": {
+          "fia_best_ms": 72060,
+          "openf1_classification_matches": true,
+          "jolpica_classification_matches": true
+        },
+        "14": {
+          "fia_best_ms": 72019,
+          "openf1_classification_matches": true,
+          "jolpica_classification_matches": true
+        },
+        "16": {
+          "fia_best_ms": 70270,
+          "openf1_classification_matches": true,
+          "jolpica_classification_matches": true
+        },
+        "18": {
+          "fia_best_ms": 71563,
+          "openf1_classification_matches": true,
+          "jolpica_classification_matches": true
+        },
+        "22": {
+          "fia_best_ms": 70858,
+          "openf1_classification_matches": true,
+          "jolpica_classification_matches": true
+        },
+        "23": {
+          "fia_best_ms": 70948,
+          "openf1_classification_matches": true,
+          "jolpica_classification_matches": true
+        },
+        "24": {
+          "fia_best_ms": 73028,
+          "openf1_classification_matches": true,
+          "jolpica_classification_matches": true
+        },
+        "31": {
+          "fia_best_ms": 71285,
+          "openf1_classification_matches": true,
+          "jolpica_classification_matches": true
+        },
+        "44": {
+          "fia_best_ms": 70621,
+          "openf1_classification_matches": true,
+          "jolpica_classification_matches": true
+        },
+        "55": {
+          "fia_best_ms": 70518,
+          "openf1_classification_matches": true,
+          "jolpica_classification_matches": true
+        },
+        "63": {
+          "fia_best_ms": 70543,
+          "openf1_classification_matches": true,
+          "jolpica_classification_matches": true
+        },
+        "77": {
+          "fia_best_ms": 72512,
+          "openf1_classification_matches": true,
+          "jolpica_classification_matches": true
+        },
+        "81": {
+          "fia_best_ms": 70424,
+          "openf1_classification_matches": true,
+          "jolpica_classification_matches": true
+        }
+      },
+      "practice_timing_source_rows": {
+        "14": [
+          252
+        ],
+        "55": [
+          271
+        ],
+        "16": [
+          283
+        ],
+        "2": [
+          315
+        ],
+        "3": [
+          339
+        ],
+        "31": [
+          342
+        ],
+        "18": [
+          350
+        ],
+        "23": [
+          357
+        ],
+        "10": [
+          360
+        ],
+        "22": [
+          366
+        ],
+        "4": [
+          371
+        ],
+        "24": [
+          396
+        ],
+        "81": [
+          403
+        ],
+        "63": [
+          407
+        ],
+        "1": [
+          412
+        ],
+        "44": [
+          415
+        ],
+        "20": [
+          440
+        ],
+        "27": [
+          444
+        ],
+        "11": [
+          457
+        ]
+      },
+      "practice_unmatched_cars": [
+        77
+      ],
+      "qualifying_unmatched_classified_cars": [],
+      "confirmed_forecast_cutoff_utc": null
+    },
+    "2024_canada_gp": {
+      "source_cache": "extracted M2 archive",
+      "sources": {
+        "qualifying_drivers": {
+          "file": "data/2024_canada/raw/drivers_session_key-9527.json",
+          "sha256": "101875059c9aad85de7421168d02b6a222985aafe8719590cde152e33ade0df2"
+        },
+        "qualifying_classification": {
+          "file": "data/2024_canada/raw/session_result_session_key-9527.json",
+          "sha256": "301641afe1149e8b31a4fc0de740ced3cf62ff7d72ab197e1cdd0db658bf7e28"
+        },
+        "qualifying_weather": {
+          "file": "data/2024_canada/raw/weather_session_key-9527.json",
+          "sha256": "7a8b4420f27e27bbe1fc83a6cacbe9e8dcddd9d0f8e7b8a316f0ae691f9f59b7"
+        },
+        "qualifying_control": {
+          "file": "data/2024_canada/raw/race_control_session_key-9527.json",
+          "sha256": "9fa03afeb7b1b0af715890bd5b9e3ec931da0807e136532efc9a56fa0eaf6738"
+        },
+        "practice_laps": {
+          "file": "data/2024_canada/raw/laps_session_key-9526.json",
+          "sha256": "2f5265a271daf0fccb3150e5a4ae3845e4080b0832c089a0df49441b4c21125b"
+        },
+        "practice_control": {
+          "file": "data/2024_canada/raw/race_control_session_key-9526.json",
+          "sha256": "20d6baaabce6545b5121204f2e2160431e205dde78489ea2e15ecc0362077939"
+        },
+        "race_result": {
+          "file": "data/2024_canada/raw/session_result_session_key-9531.json",
+          "sha256": "87e53a22b81137c1964eb1b31245b2cadc18532c4a7284fe8ef219801828dba5"
+        },
+        "jolpica_qualifying": {
+          "file": "data/2024_canada/raw/jolpica/2024_9_qualifying.json.json",
+          "sha256": "7ae995cf5094f23cf1981d1542578d0eff65865cdce2a0efc9d5acde41d57a8a"
+        }
+      },
+      "fia": {
+        "fia_qualifying": {
+          "url": "https://www.fia.com/sites/default/files/decision-document/2024%20Canadian%20Grand%20Prix%20-%20Final%20Qualifying%20Classification.pdf",
+          "pdf_sha256": "7c58a985bf520f772ff7d82658563bcffc8c1bfb2c9f9194901716a28c311d94",
+          "layout_text_sha256": "3dc9d63b82a232c117e75ef0e723c306f6346a4ff3bf4cb8147850eb5cb44483"
+        },
+        "fia_final_race": {
+          "url": "https://www.fia.com/sites/default/files/decision-document/2024%20Canadian%20Grand%20Prix%20-%20Final%20Race%20Classification.pdf",
+          "pdf_sha256": "cbd44987cef445c19248bd015ca7b9d390019e1d77706f4f11e463c95ed61b04",
+          "layout_text_sha256": "476dd8eb82a153caa243aae029e0ec6d0df89bf4a4a4339b01ca9c1c61b80d3b"
+        },
+        "archive_display": "09.06.24 01:25 CET",
+        "conservative_publication_upper_bound_utc": "2024-06-09T01:26:00+00:00",
+        "development_landmark_utc": "2024-06-09T17:00:00+00:00",
+        "final_result_archive_upper_bound_utc": "2024-06-10T02:56:00+00:00",
+        "margin_before_landmark_minutes": 934.0,
+        "unclassified_car_numbers": []
+      },
+      "practice_document": {
+        "url": "https://www.fia.com/sites/default/files/decision-document/2024%20Canadian%20Grand%20Prix%20-%20P3%20Classification.pdf",
+        "pdf_sha256": "23f41f77f8a38499aaa3bb0f096e073dfc7238cc179defec6ea15c024d876d61",
+        "layout_text_sha256": "d223304ef5d5fc7e39eee3fde0ad3a8c08840903b7089c50b464538a07433547",
+        "index_sha256": "99865b40ff10de41ee02ac179e18d4cb69855a8f9da7085fe4f611fa7d464609",
+        "index_url": "https://www.fia.com/documents/championships/fia-formula-one-world-championship-14/season/season-2024-2043/event/Canadian%20Grand%20Prix",
+        "displayed_published_date": "08.06.24 19:50",
+        "displayed_timezone_token": "CET"
+      },
+      "practice_session": "Practice 3",
+      "practice_control_end_utc": "2024-06-08T17:30:00+00:00",
+      "practice_publication_upper_bound_utc": "2024-06-08T19:51:00+00:00",
+      "qualifying_weather_rows_1_based": [
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59,
+        60,
+        61,
+        62,
+        63,
+        64,
+        65,
+        66,
+        67,
+        68,
+        69,
+        70,
+        71,
+        72,
+        73
+      ],
+      "qualifying_weather_observation_window_utc": [
+        "2024-06-08T20:00:00.183000+00:00",
+        "2024-06-08T21:00:00.171000+00:00"
+      ],
+      "qualifying_best_ms": 71742,
+      "practice_best_ms": 72549,
+      "qualifying_timing_source_matches": {
+        "1": {
+          "fia_best_ms": 72000,
+          "openf1_classification_matches": true,
+          "jolpica_classification_matches": true
+        },
+        "2": {
+          "fia_best_ms": 72736,
+          "openf1_classification_matches": true,
+          "jolpica_classification_matches": true
+        },
+        "3": {
+          "fia_best_ms": 72178,
+          "openf1_classification_matches": true,
+          "jolpica_classification_matches": true
+        },
+        "4": {
+          "fia_best_ms": 72021,
+          "openf1_classification_matches": true,
+          "jolpica_classification_matches": true
+        },
+        "10": {
+          "fia_best_ms": 72940,
+          "openf1_classification_matches": true,
+          "jolpica_classification_matches": true
+        },
+        "11": {
+          "fia_best_ms": 73326,
+          "openf1_classification_matches": true,
+          "jolpica_classification_matches": true
+        },
+        "14": {
+          "fia_best_ms": 72228,
+          "openf1_classification_matches": true,
+          "jolpica_classification_matches": true
+        },
+        "16": {
+          "fia_best_ms": 72691,
+          "openf1_classification_matches": true,
+          "jolpica_classification_matches": true
+        },
+        "18": {
+          "fia_best_ms": 72659,
+          "openf1_classification_matches": true,
+          "jolpica_classification_matches": true
+        },
+        "20": {
+          "fia_best_ms": 72916,
+          "openf1_classification_matches": true,
+          "jolpica_classification_matches": true
+        },
+        "22": {
+          "fia_best_ms": 72303,
+          "openf1_classification_matches": true,
+          "jolpica_classification_matches": true
+        },
+        "23": {
+          "fia_best_ms": 72485,
+          "openf1_classification_matches": true,
+          "jolpica_classification_matches": true
+        },
+        "24": {
+          "fia_best_ms": 74292,
+          "openf1_classification_matches": true,
+          "jolpica_classification_matches": true
+        },
+        "27": {
+          "fia_best_ms": 73978,
+          "openf1_classification_matches": true,
+          "jolpica_classification_matches": true
+        },
+        "31": {
+          "fia_best_ms": 73435,
+          "openf1_classification_matches": true,
+          "jolpica_classification_matches": true
+        },
+        "44": {
+          "fia_best_ms": 71979,
+          "openf1_classification_matches": true,
+          "jolpica_classification_matches": true
+        },
+        "55": {
+          "fia_best_ms": 72728,
+          "openf1_classification_matches": true,
+          "jolpica_classification_matches": true
+        },
+        "63": {
+          "fia_best_ms": 71742,
+          "openf1_classification_matches": true,
+          "jolpica_classification_matches": true
+        },
+        "77": {
+          "fia_best_ms": 73366,
+          "openf1_classification_matches": true,
+          "jolpica_classification_matches": true
+        },
+        "81": {
+          "fia_best_ms": 72103,
+          "openf1_classification_matches": true,
+          "jolpica_classification_matches": true
+        }
+      },
+      "practice_timing_source_rows": {
+        "24": [
+          44
+        ],
+        "23": [
+          349
+        ],
+        "44": [
+          415
+        ],
+        "3": [
+          422
+        ],
+        "22": [
+          435
+        ],
+        "2": [
+          437
+        ],
+        "16": [
+          440
+        ],
+        "4": [
+          458
+        ],
+        "20": [
+          460
+        ],
+        "77": [
+          467
+        ],
+        "81": [
+          476
+        ],
+        "14": [
+          487
+        ],
+        "11": [
+          497
+        ],
+        "10": [
+          498
+        ],
+        "31": [
+          503
+        ],
+        "63": [
+          505
+        ],
+        "27": [
+          513
+        ],
+        "1": [
+          522
+        ],
+        "18": [
+          533
+        ],
+        "55": [
+          538
+        ]
+      },
+      "practice_unmatched_cars": [],
+      "qualifying_unmatched_classified_cars": [],
+      "confirmed_forecast_cutoff_utc": null
+    },
+    "2024_spain_gp": {
+      "source_cache": "extracted M2 archive",
+      "sources": {
+        "qualifying_drivers": {
+          "file": "data/2024_spain/raw/drivers_session_key-9535.json",
+          "sha256": "be3bb30c392106df38f066f240b61cafe27c7db487306d129cf0845478bcf115"
+        },
+        "qualifying_classification": {
+          "file": "data/2024_spain/raw/session_result_session_key-9535.json",
+          "sha256": "699e8377f4dc02c72f37742133c7ba49a94c8e18a317e23742a958a6c769b023"
+        },
+        "qualifying_weather": {
+          "file": "data/2024_spain/raw/weather_session_key-9535.json",
+          "sha256": "e9d955f6ac54ab75e9e546f6e377964393bac63f6a1698e68d63b2b31fe02cbf"
+        },
+        "qualifying_control": {
+          "file": "data/2024_spain/raw/race_control_session_key-9535.json",
+          "sha256": "d005bdf7a2e85735fb48a59a2c924b85f6ef3df59d4f02633eeb32348f2c52f0"
+        },
+        "practice_laps": {
+          "file": "data/2024_spain/raw/laps_session_key-9534.json",
+          "sha256": "d95bdf7ee8e946847b9143ad14c32472d97637dcfd4e7f73b46697bcd3d48ba4"
+        },
+        "practice_control": {
+          "file": "data/2024_spain/raw/race_control_session_key-9534.json",
+          "sha256": "27bf7ea7a8e7ad74bfa67fe01b6fab1322d9c1b235ec1e06eda5489b599909b4"
+        },
+        "race_result": {
+          "file": "data/2024_spain/raw/session_result_session_key-9539.json",
+          "sha256": "a17c5a07df8516676a05a725f6051a2b4367b0fddec7bee4f6e742a29e312aff"
+        },
+        "jolpica_qualifying": {
+          "file": "data/2024_spain/raw/jolpica/2024_10_qualifying.json.json",
+          "sha256": "c8aaf5ee07a5283c7fc9a587c1cd467d8a2e0666ee4e8f30a906a99fabf6d8b1"
+        }
+      },
+      "fia": {
+        "fia_qualifying": {
+          "url": "https://www.fia.com/sites/default/files/decision-document/2024%20Spanish%20Grand%20Prix%20-%20Final%20Qualifying%20Classification.pdf",
+          "pdf_sha256": "4d6b6163cac368cc46504be9a69b9d0a602e5c85f0ddddc12f08623e2cc97405",
+          "layout_text_sha256": "2669b962daf67979adc67b30912c0e170572414cf05095a5ba2093d7c86d5196"
+        },
+        "fia_final_race": {
+          "url": "https://www.fia.com/sites/default/files/decision-document/2024%20Spanish%20Grand%20Prix%20-%20Final%20Race%20Classification.pdf",
+          "pdf_sha256": "fae024fd31ab84e8134ab1b4f12eb6334c3f332fa9691718847d3027279d84d2",
+          "layout_text_sha256": "d9e1aedc9be2474364ef28235fa5f3845f88ef24bdb2940b9e45900001594e93"
+        },
+        "archive_display": "22.06.24 19:20 CET",
+        "conservative_publication_upper_bound_utc": "2024-06-22T19:21:00+00:00",
+        "development_landmark_utc": "2024-06-23T12:00:00+00:00",
+        "final_result_archive_upper_bound_utc": "2024-06-23T18:46:00+00:00",
+        "margin_before_landmark_minutes": 999.0,
+        "unclassified_car_numbers": []
+      },
+      "practice_document": {
+        "url": "https://www.fia.com/sites/default/files/decision-document/2024%20Spanish%20Grand%20Prix%20-%20P3%20Classification.pdf",
+        "pdf_sha256": "bf41080901831eb27e2490032a8386068d7cbd9f596b1dfc8315c916de6da315",
+        "layout_text_sha256": "1747adacaec43a5421ffb7c18d281e22a2c2f2ad71457a20b2a8478d953a7e97",
+        "index_sha256": "6028571adaa16b5dba7c9041fdc7fb2a25834d52edef2ed59e870789cca51597",
+        "index_url": "https://www.fia.com/documents/championships/fia-formula-one-world-championship-14/season/season-2024-2043/event/Spanish%20Grand%20Prix",
+        "displayed_published_date": "22.06.24 13:56",
+        "displayed_timezone_token": "CET"
+      },
+      "practice_session": "Practice 3",
+      "practice_control_end_utc": "2024-06-22T11:30:00+00:00",
+      "practice_publication_upper_bound_utc": "2024-06-22T13:57:00+00:00",
+      "qualifying_weather_rows_1_based": [
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59,
+        60,
+        61,
+        62,
+        63,
+        64,
+        65,
+        66,
+        67,
+        68,
+        69,
+        70,
+        71,
+        72,
+        73
+      ],
+      "qualifying_weather_observation_window_utc": [
+        "2024-06-22T14:00:00.087000+00:00",
+        "2024-06-22T15:00:00.124000+00:00"
+      ],
+      "qualifying_best_ms": 71383,
+      "practice_best_ms": 73013,
+      "qualifying_timing_source_matches": {
+        "1": {
+          "fia_best_ms": 71403,
+          "openf1_classification_matches": true,
+          "jolpica_classification_matches": true
+        },
+        "2": {
+          "fia_best_ms": 73509,
+          "openf1_classification_matches": true,
+          "jolpica_classification_matches": true
+        },
+        "3": {
+          "fia_best_ms": 73075,
+          "openf1_classification_matches": true,
+          "jolpica_classification_matches": true
+        },
+        "4": {
+          "fia_best_ms": 71383,
+          "openf1_classification_matches": true,
+          "jolpica_classification_matches": true
+        },
+        "10": {
+          "fia_best_ms": 71857,
+          "openf1_classification_matches": true,
+          "jolpica_classification_matches": true
+        },
+        "11": {
+          "fia_best_ms": 72054,
+          "openf1_classification_matches": true,
+          "jolpica_classification_matches": true
+        },
+        "14": {
+          "fia_best_ms": 72128,
+          "openf1_classification_matches": true,
+          "jolpica_classification_matches": true
+        },
+        "16": {
+          "fia_best_ms": 71731,
+          "openf1_classification_matches": true,
+          "jolpica_classification_matches": true
+        },
+        "18": {
+          "fia_best_ms": 72372,
+          "openf1_classification_matches": true,
+          "jolpica_classification_matches": true
+        },
+        "20": {
+          "fia_best_ms": 72937,
+          "openf1_classification_matches": true,
+          "jolpica_classification_matches": true
+        },
+        "22": {
+          "fia_best_ms": 72985,
+          "openf1_classification_matches": true,
+          "jolpica_classification_matches": true
+        },
+        "23": {
+          "fia_best_ms": 73153,
+          "openf1_classification_matches": true,
+          "jolpica_classification_matches": true
+        },
+        "24": {
+          "fia_best_ms": 72738,
+          "openf1_classification_matches": true,
+          "jolpica_classification_matches": true
+        },
+        "27": {
+          "fia_best_ms": 72310,
+          "openf1_classification_matches": true,
+          "jolpica_classification_matches": true
+        },
+        "31": {
+          "fia_best_ms": 72109,
+          "openf1_classification_matches": true,
+          "jolpica_classification_matches": true
+        },
+        "44": {
+          "fia_best_ms": 71701,
+          "openf1_classification_matches": true,
+          "jolpica_classification_matches": true
+        },
+        "55": {
+          "fia_best_ms": 71736,
+          "openf1_classification_matches": true,
+          "jolpica_classification_matches": true
+        },
+        "63": {
+          "fia_best_ms": 71703,
+          "openf1_classification_matches": true,
+          "jolpica_classification_matches": true
+        },
+        "77": {
+          "fia_best_ms": 72227,
+          "openf1_classification_matches": true,
+          "jolpica_classification_matches": true
+        },
+        "81": {
+          "fia_best_ms": 72011,
+          "openf1_classification_matches": true,
+          "jolpica_classification_matches": true
+        }
+      },
+      "practice_timing_source_rows": {
+        "23": [
+          227
+        ],
+        "2": [
+          228
+        ],
+        "81": [
+          235
+        ],
+        "20": [
+          236
+        ],
+        "27": [
+          237
+        ],
+        "4": [
+          238
+        ],
+        "44": [
+          251
+        ],
+        "14": [
+          254
+        ],
+        "63": [
+          261
+        ],
+        "3": [
+          263
+        ],
+        "55": [
+          274
+        ],
+        "1": [
+          276
+        ],
+        "11": [
+          279
+        ],
+        "22": [
+          282
+        ],
+        "18": [
+          285
+        ],
+        "16": [
+          287
+        ],
+        "31": [
+          292
+        ],
+        "77": [
+          293
+        ],
+        "24": [
+          295
+        ],
+        "10": [
+          296
+        ]
+      },
+      "practice_unmatched_cars": [],
+      "qualifying_unmatched_classified_cars": [],
+      "confirmed_forecast_cutoff_utc": null
+    },
+    "2024_austria_gp": {
+      "source_cache": "expansion API cache",
+      "sources": {
+        "qualifying_drivers": {
+          "url": "https://api.openf1.org/v1/drivers?session_key=9541",
+          "retrieved_at_utc": "2026-11-28T08:04:35.790364+00:00",
+          "file": "drivers_9541.json",
+          "sha256": "8d2bae79f0759491f199c73a5c191260cc0cd338230315ad0470c421bd1596fd"
+        },
+        "qualifying_classification": {
+          "url": "https://api.openf1.org/v1/session_result?session_key=9541",
+          "retrieved_at_utc": "2026-11-28T08:04:40.202343+00:00",
+          "file": "session_result_9541.json",
+          "sha256": "d23c3e8459ce64b3d2d01395942361538d82b18b171aa28601d25dcb4f6cdcc6"
+        },
+        "qualifying_weather": {
+          "url": "https://api.openf1.org/v1/weather?session_key=9541",
+          "retrieved_at_utc": "2026-11-28T08:04:38.944128+00:00",
+          "file": "weather_9541.json",
+          "sha256": "cd72623bdd9d3e9b009dee293d1914e92411f193a5cb4e635ac3081ac7f49d63"
+        },
+        "qualifying_control": {
+          "url": "https://api.openf1.org/v1/race_control?session_key=9541",
+          "retrieved_at_utc": "2026-11-28T08:04:41.482757+00:00",
+          "file": "race_control_9541.json",
+          "sha256": "8134c4b5ea6d4dfaa2a57aa3c1c8066d5bd1037f0b54612115763ea810aefbe3"
+        },
+        "practice_laps": {
+          "url": "https://api.openf1.org/v1/laps?session_key=9540",
+          "retrieved_at_utc": "2026-11-28T08:04:33.281030+00:00",
+          "file": "laps_9540.json",
+          "sha256": "5fbe786b83864e10272fd52fafe3cc30b7ead22809b5935511004ab8dc374716"
+        },
+        "practice_control": {
+          "url": "https://api.openf1.org/v1/race_control?session_key=9540",
+          "retrieved_at_utc": "2026-11-28T08:04:34.554452+00:00",
+          "file": "race_control_9540.json",
+          "sha256": "8e999f8825332e9386e5d4853e18c917e5e33d0ab9133ed976ee0f1dc3072eab"
+        },
+        "race_result": {
+          "url": "https://api.openf1.org/v1/session_result?session_key=9550",
+          "retrieved_at_utc": "2026-11-28T08:04:44.028021+00:00",
+          "file": "session_result_9550.json",
+          "sha256": "36e11cd7c55c705b272cd5cc40e23c73044f6cd396edf160839d758c0c120824"
+        },
+        "jolpica_qualifying": {
+          "url": "https://api.jolpi.ca/ergast/f1/2024/11/qualifying/?limit=100",
+          "retrieved_at_utc": "2026-11-28T08:04:49.427637+00:00",
+          "file": "jolpica_qualifying.json",
+          "sha256": "68b0fd502d3c25e9542f6bd6254b24175c0ac5a1c10cf79adf20a03f51bda479"
+        }
+      },
+      "fia": {
+        "fia_qualifying": {
+          "url": "https://www.fia.com/sites/default/files/decision-document/2024%20Austrian%20Grand%20Prix%20-%20Final%20Qualifying%20Classification.pdf",
+          "pdf_sha256": "7a8f6a9a0b40d04e37867fa989513a85be8d66acf8561d57e041fa4c72d8eda6",
+          "layout_text_sha256": "bf22b8f4506440d9aae42fad14e6ac7890a85d93e8bb4cf25e53d2516c0f2dbd"
+        },
+        "fia_final_race": {
+          "url": "https://www.fia.com/sites/default/files/decision-document/2024%20Austrian%20Grand%20Prix%20-%20Final%20Race%20Classification.pdf",
+          "pdf_sha256": "4fa1c6613b63b11681b34a059dbc56528e1ed1baedcb13f009b3cb8074b4e7a7",
+          "layout_text_sha256": "057559132a43f9eacb5ae964cd102ed0d5a0156cff73fd9bdefb18e4493535b4"
+        },
+        "archive_display": "29.06.24 21:46 CET",
+        "conservative_publication_upper_bound_utc": "2024-06-29T21:47:00+00:00",
+        "development_landmark_utc": "2024-06-30T12:00:00+00:00",
+        "final_result_archive_upper_bound_utc": "2024-06-30T19:14:00+00:00",
+        "margin_before_landmark_minutes": 853.0,
+        "unclassified_car_numbers": []
+      },
+      "practice_document": {
+        "url": "https://www.fia.com/sites/default/files/decision-document/2024%20Austrian%20Grand%20Prix%20-%20P1%20Classification.pdf",
+        "pdf_sha256": "a2df8a6b278916084c5bbdbd01e6ae5ae9bdb4940e2fb120ff5c9aacb67b882d",
+        "layout_text_sha256": "9f5d5ce2952577cb34a8c0932a139ca632079be858864357b9e7b2675365b8b0",
+        "index_sha256": "a16b60370277f05a3eba1196cca9287c17ad7ef654d350d6e2a2c8e39e7d00ba",
+        "index_url": "https://www.fia.com/documents/championships/fia-formula-one-world-championship-14/season/season-2024-2043/event/Austrian%20Grand%20Prix",
+        "displayed_published_date": "28.06.24 14:34",
+        "displayed_timezone_token": "CET"
+      },
+      "practice_session": "Practice 1",
+      "practice_control_end_utc": "2024-06-28T11:30:00+00:00",
+      "practice_publication_upper_bound_utc": "2024-06-28T14:35:00+00:00",
+      "qualifying_weather_rows_1_based": [
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59,
+        60,
+        61,
+        62,
+        63,
+        64,
+        65,
+        66,
+        67,
+        68,
+        69,
+        70,
+        71,
+        72,
+        73
+      ],
+      "qualifying_weather_observation_window_utc": [
+        "2024-06-29T14:00:00.089000+00:00",
+        "2024-06-29T15:00:00.072000+00:00"
+      ],
+      "qualifying_best_ms": 64314,
+      "practice_best_ms": 65685,
+      "qualifying_timing_source_matches": {
+        "1": {
+          "fia_best_ms": 64314,
+          "openf1_classification_matches": true,
+          "jolpica_classification_matches": true
+        },
+        "2": {
+          "fia_best_ms": 65856,
+          "openf1_classification_matches": true,
+          "jolpica_classification_matches": true
+        },
+        "3": {
+          "fia_best_ms": 65289,
+          "openf1_classification_matches": true,
+          "jolpica_classification_matches": true
+        },
+        "4": {
+          "fia_best_ms": 64718,
+          "openf1_classification_matches": true,
+          "jolpica_classification_matches": true
+        },
+        "10": {
+          "fia_best_ms": 65359,
+          "openf1_classification_matches": true,
+          "jolpica_classification_matches": true
+        },
+        "11": {
+          "fia_best_ms": 65144,
+          "openf1_classification_matches": true,
+          "jolpica_classification_matches": true
+        },
+        "14": {
+          "fia_best_ms": 65639,
+          "openf1_classification_matches": true,
+          "jolpica_classification_matches": true
+        },
+        "16": {
+          "fia_best_ms": 65044,
+          "openf1_classification_matches": true,
+          "jolpica_classification_matches": true
+        },
+        "18": {
+          "fia_best_ms": 65819,
+          "openf1_classification_matches": true,
+          "jolpica_classification_matches": true
+        },
+        "20": {
+          "fia_best_ms": 65347,
+          "openf1_classification_matches": true,
+          "jolpica_classification_matches": true
+        },
+        "22": {
+          "fia_best_ms": 65412,
+          "openf1_classification_matches": true,
+          "jolpica_classification_matches": true
+        },
+        "23": {
+          "fia_best_ms": 65736,
+          "openf1_classification_matches": true,
+          "jolpica_classification_matches": true
+        },
+        "24": {
+          "fia_best_ms": 66061,
+          "openf1_classification_matches": true,
+          "jolpica_classification_matches": true
+        },
+        "27": {
+          "fia_best_ms": 65262,
+          "openf1_classification_matches": true,
+          "jolpica_classification_matches": true
+        },
+        "31": {
+          "fia_best_ms": 65274,
+          "openf1_classification_matches": true,
+          "jolpica_classification_matches": true
+        },
+        "44": {
+          "fia_best_ms": 64903,
+          "openf1_classification_matches": true,
+          "jolpica_classification_matches": true
+        },
+        "55": {
+          "fia_best_ms": 64851,
+          "openf1_classification_matches": true,
+          "jolpica_classification_matches": true
+        },
+        "63": {
+          "fia_best_ms": 64840,
+          "openf1_classification_matches": true,
+          "jolpica_classification_matches": true
+        },
+        "77": {
+          "fia_best_ms": 65847,
+          "openf1_classification_matches": true,
+          "jolpica_classification_matches": true
+        },
+        "81": {
+          "fia_best_ms": 65048,
+          "openf1_classification_matches": true,
+          "jolpica_classification_matches": true
+        }
+      },
+      "practice_timing_source_rows": {
+        "63": [
+          118
+        ],
+        "11": [
+          179
+        ],
+        "4": [
+          193
+        ],
+        "44": [
+          223
+        ],
+        "24": [
+          455
+        ],
+        "77": [
+          456
+        ],
+        "2": [
+          460
+        ],
+        "22": [
+          465
+        ],
+        "3": [
+          466
+        ],
+        "18": [
+          468
+        ],
+        "20": [
+          487
+        ],
+        "16": [
+          489
+        ],
+        "55": [
+          490
+        ],
+        "1": [
+          491
+        ],
+        "31": [
+          493
+        ],
+        "10": [
+          494
+        ],
+        "14": [
+          501
+        ],
+        "23": [
+          509
+        ],
+        "81": [
+          512
+        ],
+        "27": [
+          543
+        ]
+      },
+      "practice_unmatched_cars": [],
+      "qualifying_unmatched_classified_cars": [],
+      "confirmed_forecast_cutoff_utc": null
+    },
+    "2024_great_britain_gp": {
+      "source_cache": "expansion API cache",
+      "sources": {
+        "qualifying_drivers": {
+          "url": "https://api.openf1.org/v1/drivers?session_key=9554",
+          "retrieved_at_utc": "2026-11-28T08:05:37.627601+00:00",
+          "file": "drivers_9554.json",
+          "sha256": "68076e683ff985535fdeaef63ccb15c5a514a1ec7cfdd030b44d85b6aa39825b"
+        },
+        "qualifying_classification": {
+          "url": "https://api.openf1.org/v1/session_result?session_key=9554",
+          "retrieved_at_utc": "2026-11-28T08:05:42.681074+00:00",
+          "file": "session_result_9554.json",
+          "sha256": "1ffba5f61c1af7410d0c220c02cfa2fdad9229ec9d9841e857299adcb8df0706"
+        },
+        "qualifying_weather": {
+          "url": "https://api.openf1.org/v1/weather?session_key=9554",
+          "retrieved_at_utc": "2026-11-28T08:05:41.214835+00:00",
+          "file": "weather_9554.json",
+          "sha256": "5d552d4d36c3e5abd420ec4609aacb07baf94a4d3ba27fe659def4e52d5925c3"
+        },
+        "qualifying_control": {
+          "url": "https://api.openf1.org/v1/race_control?session_key=9554",
+          "retrieved_at_utc": "2026-11-28T08:05:44.299846+00:00",
+          "file": "race_control_9554.json",
+          "sha256": "be9d552ca7425f3d4223db2a20c74019a618373f47a4dc6620355ce4b56bcf88"
+        },
+        "practice_laps": {
+          "url": "https://api.openf1.org/v1/laps?session_key=9553",
+          "retrieved_at_utc": "2026-11-28T08:05:34.663134+00:00",
+          "file": "laps_9553.json",
+          "sha256": "b5fab3cc9c93ca5db5dc464aab5da1f24d3bcdc53504dd18944ea260f71cc018"
+        },
+        "practice_control": {
+          "url": "https://api.openf1.org/v1/race_control?session_key=9553",
+          "retrieved_at_utc": "2026-11-28T08:05:36.140585+00:00",
+          "file": "race_control_9553.json",
+          "sha256": "d01a2b2c3d2b62c712f749bcef937b8fd32963b866daab0268331b3cde588869"
+        },
+        "race_result": {
+          "url": "https://api.openf1.org/v1/session_result?session_key=9558",
+          "retrieved_at_utc": "2026-11-28T08:05:47.184147+00:00",
+          "file": "session_result_9558.json",
+          "sha256": "2c71ff0680f2653a860439a5f5e21d5dc19b3a95fc36ab48b4833d98509b04fb"
+        },
+        "jolpica_qualifying": {
+          "url": "https://api.jolpi.ca/ergast/f1/2024/12/qualifying/?limit=100",
+          "retrieved_at_utc": "2026-11-28T08:04:54.238413+00:00",
+          "file": "jolpica_qualifying.json",
+          "sha256": "2906f09d851a2e9d46d61a1867939379edd38ff5ab725a646e4c52e015f7de9b"
+        }
+      },
+      "fia": {
+        "fia_qualifying": {
+          "url": "https://www.fia.com/sites/default/files/decision-document/2024_british_grand_prix_-_final_qualifying_classification.pdf",
+          "pdf_sha256": "a36264c37f79afa48f260a26516413c8f44e7a0fde62967bd33d2e023dcbdd9a",
+          "layout_text_sha256": "7b3db5cd30ef52b9c06e38f5f92e178a92d943c0ef9980332fd3d29651b18cd0"
+        },
+        "fia_final_race": {
+          "url": "https://www.fia.com/sites/default/files/decision-document/2024%20British%20Grand%20Prix%20-%20Final%20Race%20Classification.pdf",
+          "pdf_sha256": "2f5e048f714e608d15251d4614bc457861ddfba7ef41088045f4f7c98f08083d",
+          "layout_text_sha256": "46335f2d2418bbb23a6563ae02bef8046d525e539d41735221522503eaa28f7d"
+        },
+        "archive_display": "06.07.24 20:00 CET",
+        "conservative_publication_upper_bound_utc": "2024-07-06T20:01:00+00:00",
+        "development_landmark_utc": "2024-07-07T13:00:00+00:00",
+        "final_result_archive_upper_bound_utc": "2024-07-07T20:31:00+00:00",
+        "margin_before_landmark_minutes": 1019.0,
+        "unclassified_car_numbers": []
+      },
+      "practice_document": {
+        "url": "https://www.fia.com/sites/default/files/decision-document/2024%20British%20Grand%20Prix%20-%20P3%20Classification.pdf",
+        "pdf_sha256": "0722428c88c572ad5db46d84151d18b376ad10bd9de7c638fe980cc4c4d4ddd6",
+        "layout_text_sha256": "4c401eb5d6ad407a97f6295c6e4be9a4cf078c0eb062db09d5537f18dc2b1e5d",
+        "index_sha256": "ea9bca6294646ade59660c247ced55f632f76d536cb0c2fcd82cfffcd2d77e0e",
+        "index_url": "https://www.fia.com/documents/championships/fia-formula-one-world-championship-14/season/season-2024-2043/event/British%20Grand%20Prix",
+        "displayed_published_date": "06.07.24 13:48",
+        "displayed_timezone_token": "CET"
+      },
+      "practice_session": "Practice 3",
+      "practice_control_end_utc": "2024-07-06T11:30:00+00:00",
+      "practice_publication_upper_bound_utc": "2024-07-06T13:49:00+00:00",
+      "qualifying_weather_rows_1_based": [
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59,
+        60,
+        61,
+        62,
+        63,
+        64,
+        65,
+        66,
+        67,
+        68,
+        69,
+        70,
+        71,
+        72,
+        73,
+        74,
+        75,
+        76,
+        77,
+        78,
+        79,
+        80,
+        81,
+        82
+      ],
+      "qualifying_weather_observation_window_utc": [
+        "2024-07-06T14:00:00.086000+00:00",
+        "2024-07-06T15:09:00.081000+00:00"
+      ],
+      "qualifying_best_ms": 85819,
+      "practice_best_ms": 97529,
+      "qualifying_timing_source_matches": {
+        "1": {
+          "fia_best_ms": 86203,
+          "openf1_classification_matches": true,
+          "jolpica_classification_matches": true
+        },
+        "2": {
+          "fia_best_ms": 87175,
+          "openf1_classification_matches": true,
+          "jolpica_classification_matches": true
+        },
+        "3": {
+          "fia_best_ms": 87949,
+          "openf1_classification_matches": true,
+          "jolpica_classification_matches": true
+        },
+        "4": {
+          "fia_best_ms": 86030,
+          "openf1_classification_matches": true,
+          "jolpica_classification_matches": true
+        },
+        "10": {
+          "fia_best_ms": 99804,
+          "openf1_classification_matches": true,
+          "jolpica_classification_matches": true
+        },
+        "11": {
+          "fia_best_ms": 98348,
+          "openf1_classification_matches": true,
+          "jolpica_classification_matches": true
+        },
+        "14": {
+          "fia_best_ms": 86730,
+          "openf1_classification_matches": true,
+          "jolpica_classification_matches": true
+        },
+        "16": {
+          "fia_best_ms": 87097,
+          "openf1_classification_matches": true,
+          "jolpica_classification_matches": true
+        },
+        "18": {
+          "fia_best_ms": 86585,
+          "openf1_classification_matches": true,
+          "jolpica_classification_matches": true
+        },
+        "20": {
+          "fia_best_ms": 92905,
+          "openf1_classification_matches": true,
+          "jolpica_classification_matches": true
+        },
+        "22": {
+          "fia_best_ms": 87269,
+          "openf1_classification_matches": true,
+          "jolpica_classification_matches": true
+        },
+        "23": {
+          "fia_best_ms": 86640,
+          "openf1_classification_matches": true,
+          "jolpica_classification_matches": true
+        },
+        "24": {
+          "fia_best_ms": 87867,
+          "openf1_classification_matches": true,
+          "jolpica_classification_matches": true
+        },
+        "27": {
+          "fia_best_ms": 86338,
+          "openf1_classification_matches": true,
+          "jolpica_classification_matches": true
+        },
+        "31": {
+          "fia_best_ms": 94557,
+          "openf1_classification_matches": true,
+          "jolpica_classification_matches": true
+        },
+        "44": {
+          "fia_best_ms": 85990,
+          "openf1_classification_matches": true,
+          "jolpica_classification_matches": true
+        },
+        "55": {
+          "fia_best_ms": 86509,
+          "openf1_classification_matches": true,
+          "jolpica_classification_matches": true
+        },
+        "63": {
+          "fia_best_ms": 85819,
+          "openf1_classification_matches": true,
+          "jolpica_classification_matches": true
+        },
+        "77": {
+          "fia_best_ms": 92431,
+          "openf1_classification_matches": true,
+          "jolpica_classification_matches": true
+        },
+        "81": {
+          "fia_best_ms": 86237,
+          "openf1_classification_matches": true,
+          "jolpica_classification_matches": true
+        }
+      },
+      "practice_timing_source_rows": {
+        "11": [
+          194
+        ],
+        "16": [
+          197
+        ],
+        "27": [
+          213
+        ],
+        "63": [
+          227
+        ],
+        "44": [
+          234
+        ],
+        "24": [
+          255
+        ],
+        "81": [
+          256
+        ],
+        "77": [
+          257
+        ],
+        "4": [
+          258
+        ],
+        "2": [
+          260
+        ],
+        "55": [
+          263
+        ],
+        "1": [
+          264
+        ],
+        "22": [
+          273
+        ],
+        "23": [
+          276
+        ],
+        "20": [
+          281
+        ],
+        "31": [
+          324
+        ],
+        "18": [
+          377
+        ],
+        "14": [
+          378
+        ],
+        "3": [
+          386
+        ]
+      },
+      "practice_unmatched_cars": [
+        10
+      ],
+      "qualifying_unmatched_classified_cars": [],
+      "confirmed_forecast_cutoff_utc": null
+    },
+    "2024_belgium_gp": {
+      "source_cache": "expansion API cache",
+      "sources": {
+        "qualifying_drivers": {
+          "url": "https://api.openf1.org/v1/drivers?session_key=9570",
+          "retrieved_at_utc": "2026-11-28T08:12:29.765438+00:00",
+          "file": "drivers_9570.json",
+          "sha256": "a0fe28f8d99e9e2b88cfb693361296a693bad029138d4827ffe853f9f1c13cc5"
+        },
+        "qualifying_classification": {
+          "url": "https://api.openf1.org/v1/session_result?session_key=9570",
+          "retrieved_at_utc": "2026-11-28T08:12:34.819478+00:00",
+          "file": "session_result_9570.json",
+          "sha256": "457376fc73af721c7161f01c7dcb2ccfb04aaf391ef76cc9514db56c552e2e1e"
+        },
+        "qualifying_weather": {
+          "url": "https://api.openf1.org/v1/weather?session_key=9570",
+          "retrieved_at_utc": "2026-11-28T08:12:33.329923+00:00",
+          "file": "weather_9570.json",
+          "sha256": "943993e37f651c6e195be1c295c94fdc6e83e7be6367ee25a1f126f37241ff89"
+        },
+        "qualifying_control": {
+          "url": "https://api.openf1.org/v1/race_control?session_key=9570",
+          "retrieved_at_utc": "2026-11-28T08:12:36.283440+00:00",
+          "file": "race_control_9570.json",
+          "sha256": "3a7388c562ce2296da51b0cdf4549f8d5312348ec84089507c7761bfd64b3490"
+        },
+        "practice_laps": {
+          "url": "https://api.openf1.org/v1/laps?session_key=9569",
+          "retrieved_at_utc": "2026-11-28T08:12:26.863487+00:00",
+          "file": "laps_9569.json",
+          "sha256": "28a90ce97f91fa2b7c5dde283365411a058bc54c4bb8bf24a7787eeb338a54bf"
+        },
+        "practice_control": {
+          "url": "https://api.openf1.org/v1/race_control?session_key=9569",
+          "retrieved_at_utc": "2026-11-28T08:12:28.290754+00:00",
+          "file": "race_control_9569.json",
+          "sha256": "e2fa88baf3f9d0ed09b0bef634d42f60c0b36d6316cb7f88ab8fcfc1eeeaeccb"
+        },
+        "race_result": {
+          "url": "https://api.openf1.org/v1/session_result?session_key=9574",
+          "retrieved_at_utc": "2026-11-28T08:12:39.259183+00:00",
+          "file": "session_result_9574.json",
+          "sha256": "c6d1695ecbc6cf3ddef7a83170e74c04f079f357d731c5f7e9035291506b10c1"
+        },
+        "jolpica_qualifying": {
+          "url": "https://api.jolpi.ca/ergast/f1/2024/14/qualifying/?limit=100",
+          "retrieved_at_utc": "2026-11-28T08:12:44.981689+00:00",
+          "file": "jolpica_qualifying.json",
+          "sha256": "4e21633551a39cfbf86817e7dd4c4066df880b226413abfa0126d307c3cc3716"
+        }
+      },
+      "fia": {
+        "fia_qualifying": {
+          "url": "https://www.fia.com/sites/default/files/decision-document/2024%20Belgian%20Grand%20Prix%20-%20Final%20Qualifying%20Classification.pdf",
+          "pdf_sha256": "0baf5261eab2d6005f6e75a3846c572b8942f33fd5ba772d801af7c43177565f",
+          "layout_text_sha256": "c525fcd27c56fa0e0746a35c98feff6f907b8dc8ed13668bef35f913671b630f"
+        },
+        "fia_final_race": {
+          "url": "https://www.fia.com/sites/default/files/decision-document/2024%20Belgian%20Grand%20Prix%20-%20Final%20Race%20Classification.pdf",
+          "pdf_sha256": "2d9dd02f74782f4bad576de3a2839c8e7ca11f219ce3cf05f2731614b6f1c4dc",
+          "layout_text_sha256": "94befb01b1ae2ab589f44fb2b6c04508d1a75cbb1b032f406519e0467c14f0eb"
+        },
+        "archive_display": "27.07.24 19:46 CET",
+        "conservative_publication_upper_bound_utc": "2024-07-27T19:47:00+00:00",
+        "development_landmark_utc": "2024-07-28T12:00:00+00:00",
+        "final_result_archive_upper_bound_utc": "2024-07-28T19:57:00+00:00",
+        "margin_before_landmark_minutes": 973.0,
+        "unclassified_car_numbers": []
+      },
+      "practice_document": {
+        "url": "https://www.fia.com/sites/default/files/decision-document/2024%20Belgian%20Grand%20Prix%20-%20P3%20Classification.pdf",
+        "pdf_sha256": "ba5444f4fa931ddafa0a36544f6eb3991e47176b5fd93e9b2022aee0c0c3a22e",
+        "layout_text_sha256": "9bd7a8caacf956ae85c21b401aee34759ff0c5392493a5625416bf03d6543909",
+        "index_sha256": "523513a8e09438e6f7567b4e7cc080b990a8788079b437cf5fdcc8c8d24dfc4e",
+        "index_url": "https://www.fia.com/documents/championships/fia-formula-one-world-championship-14/season/season-2024-2043/event/Belgian%20Grand%20Prix",
+        "displayed_published_date": "27.07.24 13:48",
+        "displayed_timezone_token": "CET"
+      },
+      "practice_session": "Practice 3",
+      "practice_control_end_utc": "2024-07-27T11:30:00+00:00",
+      "practice_publication_upper_bound_utc": "2024-07-27T13:49:00+00:00",
+      "qualifying_weather_rows_1_based": [
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59,
+        60,
+        61,
+        62,
+        63,
+        64,
+        65,
+        66,
+        67,
+        68,
+        69,
+        70,
+        71,
+        72,
+        73,
+        74,
+        75
+      ],
+      "qualifying_weather_observation_window_utc": [
+        "2024-07-27T14:00:00.092000+00:00",
+        "2024-07-27T15:00:00.086000+00:00"
+      ],
+      "qualifying_best_ms": 113159,
+      "practice_best_ms": 121565,
+      "qualifying_timing_source_matches": {
+        "1": {
+          "fia_best_ms": 113159,
+          "openf1_classification_matches": true,
+          "jolpica_classification_matches": true
+        },
+        "2": {
+          "fia_best_ms": 117230,
+          "openf1_classification_matches": true,
+          "jolpica_classification_matches": true
+        },
+        "3": {
+          "fia_best_ms": 114682,
+          "openf1_classification_matches": true,
+          "jolpica_classification_matches": true
+        },
+        "4": {
+          "fia_best_ms": 113981,
+          "openf1_classification_matches": true,
+          "jolpica_classification_matches": true
+        },
+        "10": {
+          "fia_best_ms": 114635,
+          "openf1_classification_matches": true,
+          "jolpica_classification_matches": true
+        },
+        "11": {
+          "fia_best_ms": 113765,
+          "openf1_classification_matches": true,
+          "jolpica_classification_matches": true
+        },
+        "14": {
+          "fia_best_ms": 114258,
+          "openf1_classification_matches": true,
+          "jolpica_classification_matches": true
+        },
+        "16": {
+          "fia_best_ms": 113754,
+          "openf1_classification_matches": true,
+          "jolpica_classification_matches": true
+        },
+        "18": {
+          "fia_best_ms": 115716,
+          "openf1_classification_matches": true,
+          "jolpica_classification_matches": true
+        },
+        "20": {
+          "fia_best_ms": 116500,
+          "openf1_classification_matches": true,
+          "jolpica_classification_matches": true
+        },
+        "22": {
+          "fia_best_ms": 116593,
+          "openf1_classification_matches": true,
+          "jolpica_classification_matches": true
+        },
+        "23": {
+          "fia_best_ms": 114473,
+          "openf1_classification_matches": true,
+          "jolpica_classification_matches": true
+        },
+        "24": {
+          "fia_best_ms": 117775,
+          "openf1_classification_matches": true,
+          "jolpica_classification_matches": true
+        },
+        "27": {
+          "fia_best_ms": 116308,
+          "openf1_classification_matches": true,
+          "jolpica_classification_matches": true
+        },
+        "31": {
+          "fia_best_ms": 114460,
+          "openf1_classification_matches": true,
+          "jolpica_classification_matches": true
+        },
+        "44": {
+          "fia_best_ms": 113835,
+          "openf1_classification_matches": true,
+          "jolpica_classification_matches": true
+        },
+        "55": {
+          "fia_best_ms": 114112,
+          "openf1_classification_matches": true,
+          "jolpica_classification_matches": true
+        },
+        "63": {
+          "fia_best_ms": 114095,
+          "openf1_classification_matches": true,
+          "jolpica_classification_matches": true
+        },
+        "77": {
+          "fia_best_ms": 114764,
+          "openf1_classification_matches": true,
+          "jolpica_classification_matches": true
+        },
+        "81": {
+          "fia_best_ms": 114027,
+          "openf1_classification_matches": true,
+          "jolpica_classification_matches": true
+        }
+      },
+      "practice_timing_source_rows": {
+        "23": [
+          22
+        ],
+        "2": [
+          24
+        ],
+        "1": [
+          25
+        ],
+        "4": [
+          26
+        ],
+        "10": [
+          28
+        ],
+        "81": [
+          29
+        ],
+        "31": [
+          30
+        ],
+        "3": [
+          31
+        ],
+        "77": [
+          33
+        ],
+        "22": [
+          34
+        ],
+        "11": [
+          35
+        ],
+        "16": [
+          50
+        ],
+        "14": [
+          54
+        ],
+        "24": [
+          56
+        ],
+        "44": [
+          57
+        ],
+        "27": [
+          58
+        ],
+        "18": [
+          60
+        ]
+      },
+      "practice_unmatched_cars": [
+        20,
+        55,
+        63
+      ],
+      "qualifying_unmatched_classified_cars": [],
+      "confirmed_forecast_cutoff_utc": null
+    },
+    "2024_singapore_gp": {
+      "source_cache": "expansion API cache",
+      "sources": {
+        "qualifying_drivers": {
+          "url": "https://api.openf1.org/v1/drivers?session_key=9602",
+          "retrieved_at_utc": "2026-11-28T08:12:54.840094+00:00",
+          "file": "drivers_9602.json",
+          "sha256": "facc099fb6b844d5413d7c98179fba2e5f80562b038743130f009de0eff59f49"
+        },
+        "qualifying_classification": {
+          "url": "https://api.openf1.org/v1/session_result?session_key=9602",
+          "retrieved_at_utc": "2026-11-28T08:12:59.928640+00:00",
+          "file": "session_result_9602.json",
+          "sha256": "c7008390edef3bf0793fe35a0a62aabd51ec0bfef1693f1b4c764c2b00cfbe85"
+        },
+        "qualifying_weather": {
+          "url": "https://api.openf1.org/v1/weather?session_key=9602",
+          "retrieved_at_utc": "2026-11-28T08:12:58.457995+00:00",
+          "file": "weather_9602.json",
+          "sha256": "e7827a8fc5f58ea24b7c68936f775025f1521b726a885f546156680d09d6a9dd"
+        },
+        "qualifying_control": {
+          "url": "https://api.openf1.org/v1/race_control?session_key=9602",
+          "retrieved_at_utc": "2026-11-28T08:13:01.368881+00:00",
+          "file": "race_control_9602.json",
+          "sha256": "b5450547a3bbd95d23214a799e1264d098bc5e2832b1b58b15131c3d961573e2"
+        },
+        "practice_laps": {
+          "url": "https://api.openf1.org/v1/laps?session_key=9601",
+          "retrieved_at_utc": "2026-11-28T08:12:51.920392+00:00",
+          "file": "laps_9601.json",
+          "sha256": "eec8340156f97123aee496d162249ea1b1950c37b8e0af042f31890cd54eecbc"
+        },
+        "practice_control": {
+          "url": "https://api.openf1.org/v1/race_control?session_key=9601",
+          "retrieved_at_utc": "2026-11-28T08:12:53.359420+00:00",
+          "file": "race_control_9601.json",
+          "sha256": "1645846d3ec23aaafa4fb1ab2c6c8afdc2575201a327f595b837455bd64f5ef4"
+        },
+        "race_result": {
+          "url": "https://api.openf1.org/v1/session_result?session_key=9606",
+          "retrieved_at_utc": "2026-11-28T08:13:04.297187+00:00",
+          "file": "session_result_9606.json",
+          "sha256": "32e83c2a80be2e7e7a0c2f50c693ebbc2b8cef975cff7572aa04e90458c8c189"
+        },
+        "jolpica_qualifying": {
+          "url": "https://api.jolpi.ca/ergast/f1/2024/18/qualifying/?limit=100",
+          "retrieved_at_utc": "2026-11-28T08:13:10.846374+00:00",
+          "file": "jolpica_qualifying.json",
+          "sha256": "e2bbea52fe81472f3b68e7d73e139985afe3c666ef264635b04376d60b3087fb"
+        }
+      },
+      "fia": {
+        "fia_qualifying": {
+          "url": "https://www.fia.com/sites/default/files/decision-document/2024%20Singapore%20Grand%20Prix%20-%20Final%20Qualifying%20Classification.pdf",
+          "pdf_sha256": "f2702592e4abfa30e7b301a5f0e6ef90d09fcd931b663c0eed57e60dcb5b9d98",
+          "layout_text_sha256": "cc17376246a4b79e3e5c446eec42a3da44b39fe810fea083de44627bfdfba5a4"
+        },
+        "fia_final_race": {
+          "url": "https://www.fia.com/sites/default/files/decision-document/2024%20Singapore%20Grand%20Prix%20-%20Final%20Race%20Classification.pdf",
+          "pdf_sha256": "3c267103189ff6084e5b65eca1c30f6679c0c8d3d41a4c87546f539c6d62ea8c",
+          "layout_text_sha256": "455c5a9a52d1bb3967af733f4c89b5cfc532545cc5bf3dddeaabc9abe79fa479"
+        },
+        "archive_display": "21.09.24 18:38 CET",
+        "conservative_publication_upper_bound_utc": "2024-09-21T18:39:00+00:00",
+        "development_landmark_utc": "2024-09-22T11:00:00+00:00",
+        "final_result_archive_upper_bound_utc": "2024-09-22T17:37:00+00:00",
+        "margin_before_landmark_minutes": 981.0,
+        "unclassified_car_numbers": []
+      },
+      "practice_document": {
+        "url": "https://www.fia.com/sites/default/files/decision-document/2024%20Singapore%20Grand%20Prix%20-%20P3%20Classification.pdf",
+        "pdf_sha256": "3b2b21551794cb47b5cee1c7f51e74157ca2cbf8b1be873a7615f37826778e6f",
+        "layout_text_sha256": "ba108b3c667307d2270ce1c3f473d0e2a369f28509e0b4f9dbdba3751987619c",
+        "index_sha256": "f713d150115c2abe734fcbe5eb217200a076c653c9241a19151b54844377a387",
+        "index_url": "https://www.fia.com/documents/championships/fia-formula-one-world-championship-14/season/season-2024-2043/event/Singapore%20Grand%20Prix",
+        "displayed_published_date": "21.09.24 12:50",
+        "displayed_timezone_token": "CET"
+      },
+      "practice_session": "Practice 3",
+      "practice_control_end_utc": "2024-09-21T10:30:00+00:00",
+      "practice_publication_upper_bound_utc": "2024-09-21T12:51:00+00:00",
+      "qualifying_weather_rows_1_based": [
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59,
+        60,
+        61,
+        62,
+        63,
+        64,
+        65,
+        66,
+        67,
+        68,
+        69,
+        70,
+        71,
+        72,
+        73,
+        74,
+        75,
+        76,
+        77,
+        78,
+        79,
+        80,
+        81,
+        82,
+        83,
+        84,
+        85,
+        86,
+        87,
+        88,
+        89
+      ],
+      "qualifying_weather_observation_window_utc": [
+        "2024-09-21T13:00:00.279000+00:00",
+        "2024-09-21T14:15:04.157000+00:00"
+      ],
+      "qualifying_best_ms": 89525,
+      "practice_best_ms": 89646,
+      "qualifying_timing_source_matches": {
+        "1": {
+          "fia_best_ms": 89680,
+          "openf1_classification_matches": true,
+          "jolpica_classification_matches": true
+        },
+        "3": {
+          "fia_best_ms": 91085,
+          "openf1_classification_matches": true,
+          "jolpica_classification_matches": true
+        },
+        "4": {
+          "fia_best_ms": 89525,
+          "openf1_classification_matches": true,
+          "jolpica_classification_matches": true
+        },
+        "10": {
+          "fia_best_ms": 91312,
+          "openf1_classification_matches": true,
+          "jolpica_classification_matches": true
+        },
+        "11": {
+          "fia_best_ms": 90579,
+          "openf1_classification_matches": true,
+          "jolpica_classification_matches": true
+        },
+        "14": {
+          "fia_best_ms": 90214,
+          "openf1_classification_matches": true,
+          "jolpica_classification_matches": true
+        },
+        "16": {
+          "fia_best_ms": 89747,
+          "openf1_classification_matches": true,
+          "jolpica_classification_matches": true
+        },
+        "18": {
+          "fia_best_ms": 91094,
+          "openf1_classification_matches": true,
+          "jolpica_classification_matches": true
+        },
+        "20": {
+          "fia_best_ms": 90653,
+          "openf1_classification_matches": true,
+          "jolpica_classification_matches": true
+        },
+        "22": {
+          "fia_best_ms": 90289,
+          "openf1_classification_matches": true,
+          "jolpica_classification_matches": true
+        },
+        "23": {
+          "fia_best_ms": 90474,
+          "openf1_classification_matches": true,
+          "jolpica_classification_matches": true
+        },
+        "24": {
+          "fia_best_ms": 92054,
+          "openf1_classification_matches": true,
+          "jolpica_classification_matches": true
+        },
+        "27": {
+          "fia_best_ms": 90115,
+          "openf1_classification_matches": true,
+          "jolpica_classification_matches": true
+        },
+        "31": {
+          "fia_best_ms": 90769,
+          "openf1_classification_matches": true,
+          "jolpica_classification_matches": true
+        },
+        "43": {
+          "fia_best_ms": 90481,
+          "openf1_classification_matches": true,
+          "jolpica_classification_matches": true
+        },
+        "44": {
+          "fia_best_ms": 89841,
+          "openf1_classification_matches": true,
+          "jolpica_classification_matches": true
+        },
+        "55": {
+          "fia_best_ms": 90108,
+          "openf1_classification_matches": true,
+          "jolpica_classification_matches": true
+        },
+        "63": {
+          "fia_best_ms": 89867,
+          "openf1_classification_matches": true,
+          "jolpica_classification_matches": true
+        },
+        "77": {
+          "fia_best_ms": 91572,
+          "openf1_classification_matches": true,
+          "jolpica_classification_matches": true
+        },
+        "81": {
+          "fia_best_ms": 89640,
+          "openf1_classification_matches": true,
+          "jolpica_classification_matches": true
+        }
+      },
+      "practice_timing_source_rows": {
+        "63": [
+          181
+        ],
+        "81": [
+          185
+        ],
+        "44": [
+          186
+        ],
+        "1": [
+          201
+        ],
+        "43": [
+          202
+        ],
+        "4": [
+          206
+        ],
+        "22": [
+          213
+        ],
+        "14": [
+          214
+        ],
+        "18": [
+          215
+        ],
+        "55": [
+          233
+        ],
+        "27": [
+          242
+        ],
+        "23": [
+          244
+        ],
+        "20": [
+          246
+        ],
+        "16": [
+          253
+        ],
+        "10": [
+          257
+        ],
+        "77": [
+          258
+        ],
+        "11": [
+          268
+        ],
+        "24": [
+          275
+        ],
+        "3": [
+          283
+        ],
+        "31": [
+          295
+        ]
+      },
+      "practice_unmatched_cars": [],
+      "qualifying_unmatched_classified_cars": [],
+      "confirmed_forecast_cutoff_utc": null
+    }
+  }
+}

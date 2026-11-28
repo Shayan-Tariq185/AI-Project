@@ -1,7 +1,7 @@
 """Read-only schema checks; no fetching, fitting, prediction or approval."""
 import hashlib
 import json
-from pathlib import Path
+from pathlib import Path, PureWindowsPath
 import sys
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -28,9 +28,21 @@ def main():
     # Verify protected files captured before package creation remain unchanged.
     before = json.loads((package / 'protected_files_before.json').read_text(encoding='utf-8-sig'))
     for record in before:
-        path = Path(record['path'])
-        actual = hashlib.sha256(path.read_bytes()).hexdigest()
-        assert actual == record['sha256'].lower(), f'Protected file changed: {path}'
+        # Legacy manifests used absolute Windows paths. Always check this checkout.
+        path = PureWindowsPath(record['path'])
+        if path.is_absolute():
+            try:
+                path = PureWindowsPath(*path.parts[path.parts.index('modelling') + 1:])
+            except ValueError as exc:
+                raise AssertionError(f'Protected path is outside modelling: {path}') from exc
+        path = ROOT.joinpath(*path.parts).resolve()
+        assert path.is_relative_to(ROOT), f'Protected path is outside modelling: {path}'
+        data = path.read_bytes()
+        hashes = {
+            hashlib.sha256(data).hexdigest(),
+            hashlib.sha256(data.replace(b'\r\n', b'\n')).hexdigest(),
+        }
+        assert record['sha256'].lower() in hashes, f'Protected file changed: {path}'
     # Check relative Markdown links resolve without contacting external services.
     import re
     for document in package.glob('*.md'):

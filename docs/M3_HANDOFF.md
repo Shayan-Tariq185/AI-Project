@@ -4,7 +4,7 @@
 
 The merged `modelling/integration_adapter.py` is the single implementation of dashboard-to-model translation, evidence checking and output validation. M3 also supplies Random Forest podium and separate Linear Regression lap pipelines, evidence templates and synthetic software tests. **Production artifacts and approved real input packages are still pending.** The five-race historical pilot is explicitly unreviewed.
 
-The dashboard therefore keeps the existing forecast/lap screens in labeled demo mode. Its **Integration status** page reports model/metadata file presence and optional dependency versions, plus outstanding handoffs. File presence is not approval or proof that inference works. This page does not fetch data, train a model or deserialize artifacts.
+The dashboard keeps the forecast/lap screens in labeled demo mode. Its **Integration status** page reports approved-production model/metadata file presence and optional dependency versions, plus outstanding handoffs. File presence is not approval or proof that inference works. The separate **Experimental podium replay** is a retrospective development-only RF workflow, not a production model or a live forecast.
 
 ## Callable M1 bridge
 
@@ -55,7 +55,7 @@ try {
 
 The optional requirements combine Streamlit with M3's existing lock file, including its pinned pandas/numpy versions. Artifact loading also checks Python minor/library compatibility and hashes. Install the versions accompanying real artifacts before using them. Only trusted local artifacts/evidence are supported; no joblib upload or automatic artifact download is implemented.
 
-M3 tests generate synthetic evidence/models under ignored `modelling/.test-work/`. They do not approve real data or create production artifacts. Dashboard tests cover the unchanged demo flows, status page, bridge transport, preserved result wrappers and explicit failure behavior.
+M3 tests generate synthetic evidence/models under ignored `modelling/.test-work/`. They do not approve real data or create production artifacts. Dashboard tests cover the demo flows, production status page, bridge transport, experimental historical/custom inference, preserved result wrappers and explicit failure behavior.
 
 ## Remaining handoffs
 
@@ -68,9 +68,9 @@ M3 tests generate synthetic evidence/models under ignored `modelling/.test-work/
 
 Do not silently choose a driver or drop driver_id from a fitted lap model. Preserve the four-input demo until the team agrees a model/context policy. M3 estimates conditional clean **normal practice flying-lap** duration, not race or qualifying pace.
 
-The current archive is explicitly demo-only. Before real saves, introduce a model-backed schema that retains canonical driver identities, input/translation context, model version, cutoff and evidence hashes. Qualifying/grid updates must remain separate snapshots. Display hypothetical and numeric-extrapolation flags on model-backed lap outputs, and populate UI categories/ranges from model metadata.
+The production archive handoff still requires canonical driver identities, input/translation context, model version, cutoff and evidence hashes. The separate academic archive accepts manually sourced experimental snapshots as described in docs/INTEGRATION.md. Qualifying/grid updates must remain separate snapshots. Display hypothetical and numeric-extrapolation flags on model-backed lap outputs, and populate UI categories/ranges from model metadata.
 
-This change prepares a callable integration boundary and status reporting. **It does not enable real model inference from the Streamlit prediction screens.**
+The production M1/M3 bridge still does not feed the demo forecast or four-input lap screens. The independent experimental workspace runs the saved historical rank-only RF and remains physically and logically separate from approved Contract v2 model discovery.
 
 ## Local validation — 14 November 2026
 

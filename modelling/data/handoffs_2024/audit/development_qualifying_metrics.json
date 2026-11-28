@@ -1,0 +1,396 @@
+{
+  "status": "DEVELOPMENT ONLY - UNVERIFIED - METRICS ONLY",
+  "scope": "Retrospective after final FIA qualifying, using qualifying classification roster",
+  "production_approved": false,
+  "model_features": [
+    "qualifying_position",
+    "unclassified"
+  ],
+  "forest_parameters": {
+    "n_estimators": 200,
+    "max_depth": 4,
+    "min_samples_leaf": 3,
+    "random_state": 42,
+    "n_jobs": 1
+  },
+  "software_versions": {
+    "python": "3.14.7",
+    "sklearn": "1.8.0",
+    "pandas": "2.3.3",
+    "numpy": "2.3.5",
+    "joblib": "1.5.3"
+  },
+  "draft_handoff_sha256": "462dcde440f746d395597f64fd82aecce8738e2dc9fb4abd0993c6f72dadcf84",
+  "rows": 239,
+  "partitions": {
+    "train": [
+      "2024_bahrain_gp",
+      "2024_saudi_arabia_gp",
+      "2024_australia_gp",
+      "2024_japan_gp",
+      "2024_china_gp",
+      "2024_monaco_gp",
+      "2024_canada_gp"
+    ],
+    "validation": [
+      "2024_spain_gp",
+      "2024_austria_gp"
+    ],
+    "test": [
+      "2024_great_britain_gp",
+      "2024_belgium_gp",
+      "2024_singapore_gp"
+    ]
+  },
+  "evidence": {
+    "2024_australia_gp": {
+      "fia_qualifying": {
+        "url": "https://www.fia.com/sites/default/files/decision-document/2024%20Australian%20Grand%20Prix%20-%20Final%20Qualifying%20Classification.pdf",
+        "pdf_sha256": "7b3c4851529864ea527a2748c51f5ec9e07684d1ddfcd8efcc2f8d34563f5905",
+        "layout_text_sha256": "fe069a75d052d49a92451892f460cc44b3aedcd7523d01a8750fdd221cfbcd6e"
+      },
+      "fia_final_race": {
+        "url": "https://www.fia.com/sites/default/files/decision-document/2024%20Australian%20Grand%20Prix%20-%20Final%20Race%20Classification.pdf",
+        "pdf_sha256": "6f38803be0763eac784edc38072268fbfcc31633c237e08a481db0608821159d",
+        "layout_text_sha256": "50ce9c91bbdc7bee01394101a1dafce59be36653ed68002b535a56477eb1116f"
+      },
+      "archive_display": "23.03.24 10:35 CET",
+      "conservative_publication_upper_bound_utc": "2024-03-23T10:36:00+00:00",
+      "development_landmark_utc": "2024-03-24T03:00:00+00:00",
+      "final_result_archive_upper_bound_utc": "2024-03-24T10:07:00+00:00",
+      "margin_before_landmark_minutes": 984.0,
+      "unclassified_car_numbers": []
+    },
+    "2024_austria_gp": {
+      "fia_qualifying": {
+        "url": "https://www.fia.com/sites/default/files/decision-document/2024%20Austrian%20Grand%20Prix%20-%20Final%20Qualifying%20Classification.pdf",
+        "pdf_sha256": "7a8f6a9a0b40d04e37867fa989513a85be8d66acf8561d57e041fa4c72d8eda6",
+        "layout_text_sha256": "bf22b8f4506440d9aae42fad14e6ac7890a85d93e8bb4cf25e53d2516c0f2dbd"
+      },
+      "fia_final_race": {
+        "url": "https://www.fia.com/sites/default/files/decision-document/2024%20Austrian%20Grand%20Prix%20-%20Final%20Race%20Classification.pdf",
+        "pdf_sha256": "4fa1c6613b63b11681b34a059dbc56528e1ed1baedcb13f009b3cb8074b4e7a7",
+        "layout_text_sha256": "057559132a43f9eacb5ae964cd102ed0d5a0156cff73fd9bdefb18e4493535b4"
+      },
+      "archive_display": "29.06.24 21:46 CET",
+      "conservative_publication_upper_bound_utc": "2024-06-29T21:47:00+00:00",
+      "development_landmark_utc": "2024-06-30T12:00:00+00:00",
+      "final_result_archive_upper_bound_utc": "2024-06-30T19:14:00+00:00",
+      "margin_before_landmark_minutes": 853.0,
+      "unclassified_car_numbers": []
+    },
+    "2024_bahrain_gp": {
+      "fia_qualifying": {
+        "url": "https://www.fia.com/sites/default/files/decision-document/2024%20Bahrain%20Grand%20Prix%20-%20Final%20Qualifying%20Classification.pdf",
+        "pdf_sha256": "ad621025b5223d9d495331cf82ce4e73d9c41c3666be065d002e0b761814e1d1",
+        "layout_text_sha256": "7d87ba056941892524b3853306cdd964fa8bf993db10bb0045e474abe0045fd0"
+      },
+      "fia_final_race": {
+        "url": "https://www.fia.com/sites/default/files/decision-document/2024%20Bahrain%20Grand%20Prix%20-%20Final%20Race%20Classification.pdf",
+        "pdf_sha256": "e07551d61f1ba131d5336e50ada25af0a7283fcd1f20b0569244681f059d30e9",
+        "layout_text_sha256": "0a665a80ad9363a11fe86c6b4f5419f36e4abfdcb4c496344c0efea4b012a964"
+      },
+      "archive_display": "01.03.24 20:46 CET",
+      "conservative_publication_upper_bound_utc": "2024-03-01T20:47:00+00:00",
+      "development_landmark_utc": "2024-03-02T14:00:00+00:00",
+      "final_result_archive_upper_bound_utc": "2024-03-02T20:18:00+00:00",
+      "margin_before_landmark_minutes": 1033.0,
+      "unclassified_car_numbers": []
+    },
+    "2024_belgium_gp": {
+      "fia_qualifying": {
+        "url": "https://www.fia.com/sites/default/files/decision-document/2024%20Belgian%20Grand%20Prix%20-%20Final%20Qualifying%20Classification.pdf",
+        "pdf_sha256": "0baf5261eab2d6005f6e75a3846c572b8942f33fd5ba772d801af7c43177565f",
+        "layout_text_sha256": "c525fcd27c56fa0e0746a35c98feff6f907b8dc8ed13668bef35f913671b630f"
+      },
+      "fia_final_race": {
+        "url": "https://www.fia.com/sites/default/files/decision-document/2024%20Belgian%20Grand%20Prix%20-%20Final%20Race%20Classification.pdf",
+        "pdf_sha256": "2d9dd02f74782f4bad576de3a2839c8e7ca11f219ce3cf05f2731614b6f1c4dc",
+        "layout_text_sha256": "94befb01b1ae2ab589f44fb2b6c04508d1a75cbb1b032f406519e0467c14f0eb"
+      },
+      "archive_display": "27.07.24 19:46 CET",
+      "conservative_publication_upper_bound_utc": "2024-07-27T19:47:00+00:00",
+      "development_landmark_utc": "2024-07-28T12:00:00+00:00",
+      "final_result_archive_upper_bound_utc": "2024-07-28T19:57:00+00:00",
+      "margin_before_landmark_minutes": 973.0,
+      "unclassified_car_numbers": []
+    },
+    "2024_canada_gp": {
+      "fia_qualifying": {
+        "url": "https://www.fia.com/sites/default/files/decision-document/2024%20Canadian%20Grand%20Prix%20-%20Final%20Qualifying%20Classification.pdf",
+        "pdf_sha256": "7c58a985bf520f772ff7d82658563bcffc8c1bfb2c9f9194901716a28c311d94",
+        "layout_text_sha256": "3dc9d63b82a232c117e75ef0e723c306f6346a4ff3bf4cb8147850eb5cb44483"
+      },
+      "fia_final_race": {
+        "url": "https://www.fia.com/sites/default/files/decision-document/2024%20Canadian%20Grand%20Prix%20-%20Final%20Race%20Classification.pdf",
+        "pdf_sha256": "cbd44987cef445c19248bd015ca7b9d390019e1d77706f4f11e463c95ed61b04",
+        "layout_text_sha256": "476dd8eb82a153caa243aae029e0ec6d0df89bf4a4a4339b01ca9c1c61b80d3b"
+      },
+      "archive_display": "09.06.24 01:25 CET",
+      "conservative_publication_upper_bound_utc": "2024-06-09T01:26:00+00:00",
+      "development_landmark_utc": "2024-06-09T17:00:00+00:00",
+      "final_result_archive_upper_bound_utc": "2024-06-10T02:56:00+00:00",
+      "margin_before_landmark_minutes": 934.0,
+      "unclassified_car_numbers": []
+    },
+    "2024_china_gp": {
+      "fia_qualifying": {
+        "url": "https://www.fia.com/sites/default/files/decision-document/2024%20Chinese%20Grand%20Prix%20-%20Final%20Qualifying%20Classification.pdf",
+        "pdf_sha256": "3cfdadbe479289600c88641f0df87e9e34402babbe06f2b99fc7951c8cdb6df4",
+        "layout_text_sha256": "59552ecbe79422130bb6a05d336b312a0153bb4c65cba13aba0514d9819e427f"
+      },
+      "fia_final_race": {
+        "url": "https://www.fia.com/sites/default/files/decision-document/2024%20Chinese%20Grand%20Prix%20-%20Final%20Race%20Classification.pdf",
+        "pdf_sha256": "7ce64efc57a7c5ec7459de59f151fecc915fa8a307da3f07b4e0d5339c5eae24",
+        "layout_text_sha256": "a824f41bae47bdc742bb5970e12c39fc61a731fae7089dcad85663a4813d7e8c"
+      },
+      "archive_display": "20.04.24 15:25 CET",
+      "conservative_publication_upper_bound_utc": "2024-04-20T15:26:00+00:00",
+      "development_landmark_utc": "2024-04-21T06:00:00+00:00",
+      "final_result_archive_upper_bound_utc": "2024-04-21T13:56:00+00:00",
+      "margin_before_landmark_minutes": 874.0,
+      "unclassified_car_numbers": []
+    },
+    "2024_great_britain_gp": {
+      "fia_qualifying": {
+        "url": "https://www.fia.com/sites/default/files/decision-document/2024_british_grand_prix_-_final_qualifying_classification.pdf",
+        "pdf_sha256": "a36264c37f79afa48f260a26516413c8f44e7a0fde62967bd33d2e023dcbdd9a",
+        "layout_text_sha256": "7b3db5cd30ef52b9c06e38f5f92e178a92d943c0ef9980332fd3d29651b18cd0"
+      },
+      "fia_final_race": {
+        "url": "https://www.fia.com/sites/default/files/decision-document/2024%20British%20Grand%20Prix%20-%20Final%20Race%20Classification.pdf",
+        "pdf_sha256": "2f5e048f714e608d15251d4614bc457861ddfba7ef41088045f4f7c98f08083d",
+        "layout_text_sha256": "46335f2d2418bbb23a6563ae02bef8046d525e539d41735221522503eaa28f7d"
+      },
+      "archive_display": "06.07.24 20:00 CET",
+      "conservative_publication_upper_bound_utc": "2024-07-06T20:01:00+00:00",
+      "development_landmark_utc": "2024-07-07T13:00:00+00:00",
+      "final_result_archive_upper_bound_utc": "2024-07-07T20:31:00+00:00",
+      "margin_before_landmark_minutes": 1019.0,
+      "unclassified_car_numbers": []
+    },
+    "2024_japan_gp": {
+      "fia_qualifying": {
+        "url": "https://www.fia.com/sites/default/files/decision-document/2024%20Japanese%20Grand%20Prix%20-%20Final%20Qualifying%20Classification.pdf",
+        "pdf_sha256": "87bb9689eea894f7da9fa4207e6e5dd19179b8d9acc560c01455889bfa95c06f",
+        "layout_text_sha256": "5f5de94b573ddfa8e3f4bf0c9c1faaccd7cb8886fbd19cb5ff7624dae824b0af"
+      },
+      "fia_final_race": {
+        "url": "https://www.fia.com/sites/default/files/decision-document/2024%20Japanese%20Grand%20Prix%20-%20Final%20Race%20Classification.pdf",
+        "pdf_sha256": "069ef85f2631b779ef62c36d90d06eb1c1fae974be4063734678a7a811723a2a",
+        "layout_text_sha256": "a6bba7c7bbcfe68e9c788b62d94bb5a802e83a0dee30e4ea70ec89f243cfa0bb"
+      },
+      "archive_display": "06.04.24 12:15 CET",
+      "conservative_publication_upper_bound_utc": "2024-04-06T12:16:00+00:00",
+      "development_landmark_utc": "2024-04-07T04:00:00+00:00",
+      "final_result_archive_upper_bound_utc": "2024-04-07T11:26:00+00:00",
+      "margin_before_landmark_minutes": 944.0,
+      "unclassified_car_numbers": []
+    },
+    "2024_monaco_gp": {
+      "fia_qualifying": {
+        "url": "https://www.fia.com/sites/default/files/decision-document/2024%20Monaco%20Grand%20Prix%20-%20Final%20Qualifying%20Classification.pdf",
+        "pdf_sha256": "a7128694bd619125b1b7244a82f48ab0e8b3f154c4556a54118038d812c0d4fe",
+        "layout_text_sha256": "64418d4c9530bca2f9171df504b4c2a9c7845fc0fcdcc842853d66756b95360b"
+      },
+      "fia_final_race": {
+        "url": "https://www.fia.com/sites/default/files/decision-document/2024%20Monaco%20Grand%20Prix%20-%20Final%20Race%20Classification.pdf",
+        "pdf_sha256": "0c72a77f0a971b47d1a475b4845bb2117f7c25a6f2d2cfd2c91380bca24ff966",
+        "layout_text_sha256": "b72291ff0a33ebccb6691d2bbfd278830622ce51634db677df3893c79ff52cf8"
+      },
+      "archive_display": "25.05.24 20:40 CET",
+      "conservative_publication_upper_bound_utc": "2024-05-25T20:41:00+00:00",
+      "development_landmark_utc": "2024-05-26T12:00:00+00:00",
+      "final_result_archive_upper_bound_utc": "2024-05-26T19:43:00+00:00",
+      "margin_before_landmark_minutes": 919.0,
+      "unclassified_car_numbers": [
+        20,
+        27
+      ]
+    },
+    "2024_saudi_arabia_gp": {
+      "fia_qualifying": {
+        "url": "https://www.fia.com/sites/default/files/decision-document/2024%20Saudi%20Arabian%20Grand%20Prix%20-%20Final%20Qualifying%20Classification.pdf",
+        "pdf_sha256": "88562e4f2e2b0a992bed024fa52c60b1ae6f22177e819458b6e72e5b774e1add",
+        "layout_text_sha256": "64c27b144cb5fa5780992d8d338fb565b6775f8e35f90369781625f6d597a4cc"
+      },
+      "fia_final_race": {
+        "url": "https://www.fia.com/sites/default/files/decision-document/2024%20Saudi%20Arabian%20Grand%20Prix%20-%20Final%20Race%20Classification.pdf",
+        "pdf_sha256": "6aa785030614f9ad7cda0cc24cc7b8246fde84a8988733650e9be2f78abe414b",
+        "layout_text_sha256": "67ab242e212c15a8eaf4e2d9d2932a12eef4a5059a17e1c5acc8c2b1d11cb150"
+      },
+      "archive_display": "08.03.24 21:26 CET",
+      "conservative_publication_upper_bound_utc": "2024-03-08T21:27:00+00:00",
+      "development_landmark_utc": "2024-03-09T16:00:00+00:00",
+      "final_result_archive_upper_bound_utc": "2024-03-09T22:21:00+00:00",
+      "margin_before_landmark_minutes": 1113.0,
+      "unclassified_car_numbers": [
+        24
+      ]
+    },
+    "2024_singapore_gp": {
+      "fia_qualifying": {
+        "url": "https://www.fia.com/sites/default/files/decision-document/2024%20Singapore%20Grand%20Prix%20-%20Final%20Qualifying%20Classification.pdf",
+        "pdf_sha256": "f2702592e4abfa30e7b301a5f0e6ef90d09fcd931b663c0eed57e60dcb5b9d98",
+        "layout_text_sha256": "cc17376246a4b79e3e5c446eec42a3da44b39fe810fea083de44627bfdfba5a4"
+      },
+      "fia_final_race": {
+        "url": "https://www.fia.com/sites/default/files/decision-document/2024%20Singapore%20Grand%20Prix%20-%20Final%20Race%20Classification.pdf",
+        "pdf_sha256": "3c267103189ff6084e5b65eca1c30f6679c0c8d3d41a4c87546f539c6d62ea8c",
+        "layout_text_sha256": "455c5a9a52d1bb3967af733f4c89b5cfc532545cc5bf3dddeaabc9abe79fa479"
+      },
+      "archive_display": "21.09.24 18:38 CET",
+      "conservative_publication_upper_bound_utc": "2024-09-21T18:39:00+00:00",
+      "development_landmark_utc": "2024-09-22T11:00:00+00:00",
+      "final_result_archive_upper_bound_utc": "2024-09-22T17:37:00+00:00",
+      "margin_before_landmark_minutes": 981.0,
+      "unclassified_car_numbers": []
+    },
+    "2024_spain_gp": {
+      "fia_qualifying": {
+        "url": "https://www.fia.com/sites/default/files/decision-document/2024%20Spanish%20Grand%20Prix%20-%20Final%20Qualifying%20Classification.pdf",
+        "pdf_sha256": "4d6b6163cac368cc46504be9a69b9d0a602e5c85f0ddddc12f08623e2cc97405",
+        "layout_text_sha256": "2669b962daf67979adc67b30912c0e170572414cf05095a5ba2093d7c86d5196"
+      },
+      "fia_final_race": {
+        "url": "https://www.fia.com/sites/default/files/decision-document/2024%20Spanish%20Grand%20Prix%20-%20Final%20Race%20Classification.pdf",
+        "pdf_sha256": "fae024fd31ab84e8134ab1b4f12eb6334c3f332fa9691718847d3027279d84d2",
+        "layout_text_sha256": "d9e1aedc9be2474364ef28235fa5f3845f88ef24bdb2940b9e45900001594e93"
+      },
+      "archive_display": "22.06.24 19:20 CET",
+      "conservative_publication_upper_bound_utc": "2024-06-22T19:21:00+00:00",
+      "development_landmark_utc": "2024-06-23T12:00:00+00:00",
+      "final_result_archive_upper_bound_utc": "2024-06-23T18:46:00+00:00",
+      "margin_before_landmark_minutes": 999.0,
+      "unclassified_car_numbers": []
+    }
+  },
+  "validation": {
+    "weekends": 2,
+    "rows": 40,
+    "rf_mean_hits": 1.5,
+    "baseline_mean_hits": 2.0,
+    "rf_exact_sets": 0,
+    "baseline_exact_sets": 1,
+    "rf_average_precision": 0.48333333333333334,
+    "rf_brier": 0.08510446837872472,
+    "constant_training_prior": 0.1510791366906475,
+    "constant_prior_brier": 0.12750116453599708,
+    "per_race": [
+      {
+        "race_id": "2024_spain_gp",
+        "actual": [
+          1,
+          4,
+          44
+        ],
+        "rf_picks": [
+          1,
+          4,
+          63
+        ],
+        "baseline_picks": [
+          4,
+          1,
+          44
+        ],
+        "rf_hits": 2,
+        "baseline_hits": 3
+      },
+      {
+        "race_id": "2024_austria_gp",
+        "actual": [
+          55,
+          63,
+          81
+        ],
+        "rf_picks": [
+          4,
+          1,
+          55
+        ],
+        "baseline_picks": [
+          1,
+          4,
+          63
+        ],
+        "rf_hits": 1,
+        "baseline_hits": 1
+      }
+    ]
+  },
+  "test": {
+    "weekends": 3,
+    "rows": 60,
+    "rf_mean_hits": 1.6666666666666667,
+    "baseline_mean_hits": 1.6666666666666667,
+    "rf_exact_sets": 0,
+    "baseline_exact_sets": 0,
+    "rf_average_precision": 0.7056437389770723,
+    "rf_brier": 0.07864085758539681,
+    "constant_training_prior": 0.15083798882681565,
+    "constant_prior_brier": 0.12750070222527388,
+    "per_race": [
+      {
+        "race_id": "2024_great_britain_gp",
+        "actual": [
+          1,
+          4,
+          44
+        ],
+        "rf_picks": [
+          44,
+          63,
+          4
+        ],
+        "baseline_picks": [
+          63,
+          44,
+          4
+        ],
+        "rf_hits": 2,
+        "baseline_hits": 2
+      },
+      {
+        "race_id": "2024_belgium_gp",
+        "actual": [
+          16,
+          44,
+          81
+        ],
+        "rf_picks": [
+          16,
+          1,
+          11
+        ],
+        "baseline_picks": [
+          1,
+          16,
+          11
+        ],
+        "rf_hits": 1,
+        "baseline_hits": 1
+      },
+      {
+        "race_id": "2024_singapore_gp",
+        "actual": [
+          1,
+          4,
+          81
+        ],
+        "rf_picks": [
+          1,
+          4,
+          44
+        ],
+        "baseline_picks": [
+          4,
+          1,
+          44
+        ],
+        "rf_hits": 2,
+        "baseline_hits": 2
+      }
+    ]
+  }
+}

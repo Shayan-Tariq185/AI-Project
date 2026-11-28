@@ -1,0 +1,7 @@
+{
+  "race_id": "2024_monaco_gp",
+  "source": "data/2024_monaco/raw/session_result_session_key-9523.json",
+  "verification_status": "cross_source_match_requires_official_penalty_review",
+  "record_timestamp_utc": null,
+  "cache_file_mtime_utc": "2026-11-22T10:43:28.059237480+00:00"
+}

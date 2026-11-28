@@ -1,0 +1,23 @@
+race_id,driver_number,field,previous,candidate,decision
+2024_saudi_arabia_gp,2,practice_gap_seconds,59.582,,Quarantine field
+2024_australia_gp,3,qualifying_gap_seconds,1.5509999999999875,2.17,Source-matched
+2024_great_britain_gp,1,practice_gap_seconds,1.7390000000000043,0.864,Source-matched
+2024_great_britain_gp,2,practice_gap_seconds,3.048000000000002,2.173,Source-matched
+2024_great_britain_gp,3,practice_gap_seconds,4.168999999999997,3.294,Source-matched
+2024_great_britain_gp,4,practice_gap_seconds,1.0600000000000025,0.185,Source-matched
+2024_great_britain_gp,11,practice_gap_seconds,2.6300000000000097,1.755,Source-matched
+2024_great_britain_gp,14,practice_gap_seconds,2.2860000000000014,1.411,Source-matched
+2024_great_britain_gp,16,practice_gap_seconds,1.7999999999999972,0.925,Source-matched
+2024_great_britain_gp,18,practice_gap_seconds,3.0460000000000065,2.171,Source-matched
+2024_great_britain_gp,20,practice_gap_seconds,3.885000000000005,3.01,Source-matched
+2024_great_britain_gp,22,practice_gap_seconds,3.165999999999997,2.291,Source-matched
+2024_great_britain_gp,23,practice_gap_seconds,2.948999999999998,2.074,Source-matched
+2024_great_britain_gp,24,practice_gap_seconds,5.131,4.256,Source-matched
+2024_great_britain_gp,27,practice_gap_seconds,2.686000000000007,1.811,Source-matched
+2024_great_britain_gp,31,practice_gap_seconds,3.7760000000000105,2.901,Source-matched
+2024_great_britain_gp,44,practice_gap_seconds,0.9099999999999966,0.035,Source-matched
+2024_great_britain_gp,55,practice_gap_seconds,1.4849999999999994,0.61,Source-matched
+2024_great_britain_gp,63,practice_gap_seconds,0.875,0.0,Source-matched
+2024_great_britain_gp,77,practice_gap_seconds,3.588000000000008,2.713,Source-matched
+2024_great_britain_gp,81,practice_gap_seconds,0.0,1.125,Source-matched
+2024_belgium_gp,63,practice_gap_seconds,12.080000000000013,,Quarantine field
