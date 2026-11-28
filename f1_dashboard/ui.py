@@ -33,7 +33,7 @@ def brand():
 
 
 def sidebar_note():
-    st.html('<div class="sidebar-note"><span class="apex-pill">DEMO ENVIRONMENT</span><p>Synthetic session data. Illustrative predictions. No live inputs or trained models connected.</p><div class="sidebar-signature">BUILT BY THE TEAM<br>M1 / SHAYAN · INTERFACE &amp; INTEGRATION</div></div>')
+    st.html('<div class="sidebar-note"><span class="apex-pill">DEMO / EXPERIMENTAL</span><p>Forecast, archive and lap examples use synthetic demo inputs. A separate historical development RF is available; no live feed or approved production model is connected.</p><div class="sidebar-signature">BUILT BY THE TEAM<br>M1 / SHAYAN · INTERFACE &amp; INTEGRATION</div></div>')
 
 
 def topline(page):

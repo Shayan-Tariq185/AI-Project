@@ -46,7 +46,8 @@ def create_dataset(directory, test_shift=0, unseen_test_circuit=False):
                     target_available_at_utc=(end+pd.Timedelta(seconds=3)).isoformat(),
                     stint_available_at_utc=(cutoff-pd.Timedelta(seconds=1)).isoformat(), compound=compound))
                 weather.append(dict(session_key=session, date=observed.isoformat(),
-                                    available_at_utc=observed.isoformat(), track_temperature=temperature))
+                                    available_at_utc=observed.isoformat(), track_temperature=temperature,
+                                    rainfall=0))
                 for column in lap_model.INPUT_COLUMNS:
                     lineage.append(dict(task='lap_time', row_key=json.dumps({'example_id': eid}),
                         field_name=column, selected_source='derived', source_record_refs='PENDING',

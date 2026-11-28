@@ -12,7 +12,8 @@ ui.apply_theme()
 
 with st.sidebar:
     ui.brand()
-    page = st.radio("Workspace", ["Podium forecast", "Forecast archive", "Lap-time estimator", "Integration status"], key="page")
+    page = st.radio("Workspace", ["Podium forecast", "Forecast archive", "Lap-time estimator",
+                                   "Integration status", "Experimental podium replay"], key="page")
     ui.sidebar_note()
 
 ui.topline(page)
@@ -117,7 +118,8 @@ elif page == "Forecast archive":
 elif page == "Integration status":
     ui.hero("04 / TEAM GARAGE", "Built to connect.", "Ready for handoff.",
             "A clear view of model deliveries and the data needed to move from the prototype to real predictions.")
-    st.warning("Real model predictions are not enabled in this dashboard. The forecast and lap screens still use demo functions.")
+    st.warning("Approved production-model inference is not enabled. The forecast and lap-estimator screens still use demo functions.")
+    st.info("A separate Experimental podium replay runs the historical development RF. It is not a production model or live forecast.")
     ui.section("Model delivery", "File presence / not approval")
     model_rows = m3_bridge.artifact_status()
     ui.pipeline_cards(model_rows)
@@ -133,6 +135,11 @@ elif page == "Integration status":
         st.code('& ".\\.venv\\Scripts\\python.exe" -m pip install -r requirements-models.txt', language="powershell")
         st.write("The callable bridge uses M3's integration_adapter with RaceInputs and explicit reviewed translation contexts. It preserves the adapter's evidence and result disclosures. It never trains a model or replaces a failed real prediction with demo output.")
         st.caption("See docs/M3_HANDOFF.md for current differences and the integration sequence.")
+
+elif page == "Experimental podium replay":
+    from f1_dashboard import experimental_page
+
+    experimental_page.render(st)
 
 else:
     ui.hero("03 / LAP-TIME LAB", "Every millisecond.", "A little clearer.",

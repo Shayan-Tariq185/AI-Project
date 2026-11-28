@@ -102,7 +102,8 @@ class AppFlowTests(unittest.TestCase):
         app = self.app()
         app.radio(key="page").set_value("Integration status").run()
         self.assert_clean(app)
-        self.assertTrue(any("Real model predictions are not enabled" in v.value for v in app.warning))
+        self.assertTrue(any("Approved production-model inference is not enabled" in v.value for v in app.warning))
+        self.assertTrue(any("Experimental podium replay" in v.value for v in app.info))
         self.assertTrue(any("driver identity" in v.value for v in app.info))
         self.assertEqual(len(app.table), 2)
 

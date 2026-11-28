@@ -1,0 +1,13 @@
+{
+  "scope": "5 original races plus Monaco, Canada and Spain",
+  "original_issue_count": 57,
+  "expanded_issue_count": 84,
+  "original_event_count": 12,
+  "expanded_event_count": 53,
+  "automatic_approval": false,
+  "new_races": [
+    "2024_canada_gp",
+    "2024_monaco_gp",
+    "2024_spain_gp"
+  ]
+}

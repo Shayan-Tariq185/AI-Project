@@ -1,0 +1,3 @@
+# The M3 manifest validates exact file bytes across platforms.
+*.csv text eol=lf
+*.json text eol=lf

@@ -32,8 +32,8 @@ def decisions(value):
             raise ValueError('M2 must approve a positive weather freshness limit')
         if value['A3']['scope'] != 'clean_normal_practice_flying_laps':
             raise ValueError('Only clean normal practice flying laps are supported')
-        if not isinstance(value['A3']['supported_compounds'], list) or not value['A3']['supported_compounds']:
-            raise ValueError('M2 must declare supported compound/regime scope')
+        if set(value['A3']['supported_compounds']) != {'SOFT', 'MEDIUM', 'HARD'}:
+            raise ValueError('A3 historical scope requires exactly dry-practice SOFT/MEDIUM/HARD compounds')
     except (KeyError, TypeError) as exc:
         raise ValueError('Incomplete M2 lap assumption decisions') from exc
     return value
@@ -163,7 +163,7 @@ def weather_checks(data, package):
     weather = package['tables'].get('weather.csv')
     if weather is None:
         raise ValueError('M2 package requires hashed weather.csv')
-    required = {'session_key', 'date', 'available_at_utc', 'track_temperature'}
+    required = {'session_key', 'date', 'available_at_utc', 'track_temperature', 'rainfall'}
     if not required.issubset(weather):
         raise ValueError('M2 practice weather evidence is incomplete')
     weather = weather.copy()
@@ -180,8 +180,12 @@ def weather_checks(data, package):
         if known.empty:
             raise ValueError(f"No weather available at cutoff: {row['example_id']}")
         selected = known[known._date == known._date.max()]
-        if selected.track_temperature.nunique(dropna=False) != 1:
+        if (selected.track_temperature.nunique(dropna=False) != 1
+                or selected.rainfall.nunique(dropna=False) != 1):
             raise ValueError('Conflicting simultaneous practice weather observations')
+        rainfall = selected.rainfall.iloc[0]
+        if data.attrs.get('mode') == 'historical' and (pd.isna(rainfall) or rainfall not in (0, 0.0, False)):
+            raise ValueError(f"A3 requires source-supported dry practice weather: {row['example_id']}")
         observed = utc(row['weather_observed_at_utc'], 'Weather time')
         if observed != selected._date.iloc[0] or not np.isclose(row['track_temperature_c'], selected.track_temperature.iloc[0], rtol=0, atol=1e-9):
             raise ValueError(f"Weather is not the latest eligible observation: {row['example_id']}")
@@ -250,6 +254,7 @@ def historical(data, columns, labels=None, require_all=False):
         if row['compound'] not in package['policy']['A3']['supported_compounds']:
             raise ValueError('Compound/regime not approved by M2')
 
+
     lineage = package['reference'](package['document']['lineage_path'], 'lineage')
     if set(lineage.columns) != set(LINEAGE):
         raise ValueError('M2 lap lineage schema mismatch')
@@ -295,6 +300,25 @@ def historical(data, columns, labels=None, require_all=False):
         raise ValueError('M2 lineage does not cover every lap input field')
     package['examples'] = examples
     return package
+
+
+def a3_review_flags(lap_time_seconds, session_reference_seconds):
+    """Return slow-lap review flags; these thresholds never delete examples.
+
+    The reference is an M2-supplied practice-session benchmark and is used only
+    for review triage, never as a predictive feature or training filter.
+    """
+    values = (lap_time_seconds, session_reference_seconds)
+    if any(isinstance(v, bool) or not isinstance(v, (int, float, np.number))
+           or not np.isfinite(v) or v <= 0 for v in values):
+        raise ValueError('Lap and session-reference times must be finite positive numbers')
+    ratio = float(lap_time_seconds) / float(session_reference_seconds)
+    flags = []
+    if ratio >= 1.07:
+        flags.append('review_at_or_above_107_percent')
+    if ratio >= 1.15:
+        flags.append('review_at_or_above_115_percent')
+    return flags
 
 
 def scenario(data):
