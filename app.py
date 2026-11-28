@@ -13,7 +13,8 @@ ui.apply_theme()
 with st.sidebar:
     ui.brand()
     page = st.radio("Workspace", ["Podium forecast", "Forecast archive", "Lap-time estimator",
-                                   "Integration status", "Experimental podium replay"], key="page")
+                                   "Integration status", "Experimental podium replay",
+                                   "Experimental podium stages", "Experimental lap regression"], key="page")
     ui.sidebar_note()
 
 ui.topline(page)
@@ -119,7 +120,7 @@ elif page == "Integration status":
     ui.hero("04 / TEAM GARAGE", "Built to connect.", "Ready for handoff.",
             "A clear view of model deliveries and the data needed to move from the prototype to real predictions.")
     st.warning("Approved production-model inference is not enabled. The forecast and lap-estimator screens still use demo functions.")
-    st.info("A separate Experimental podium replay runs the historical development RF. It is not a production model or live forecast.")
+    st.info("Experimental podium replay runs the historical rank-only RF. Experimental podium stages and Experimental lap regression use separate academic artifacts.")
     ui.section("Model delivery", "File presence / not approval")
     model_rows = m3_bridge.artifact_status()
     ui.pipeline_cards(model_rows)
@@ -129,7 +130,7 @@ elif page == "Integration status":
     st.subheader("What the team needs next")
     st.write("M2: reviewed race inputs, source availability at the forecast cutoff, driver/circuit identities and official grid evidence.")
     st.write("M3: trained model files with matching metadata, held-out evaluation and supported input categories/ranges.")
-    st.info("Lap interface decision pending: M3's current model also needs a reviewed driver identity and race context. The four-input demo form stays available; real lap prediction needs an agreed driver policy or a model trained for those four inputs.")
+    st.info("The Contract v2 lap interface still needs reviewed driver identity and race context. The separate historical regression uses four inputs.")
     with st.expander("Developer setup and handoff details"):
         st.table(m3_bridge.dependency_status())
         st.code('& ".\\.venv\\Scripts\\python.exe" -m pip install -r requirements-models.txt', language="powershell")
@@ -140,6 +141,11 @@ elif page == "Experimental podium replay":
     from f1_dashboard import experimental_page
 
     experimental_page.render(st)
+
+elif page in {"Experimental podium stages", "Experimental lap regression"}:
+    from f1_dashboard import historical_page
+
+    historical_page.render(st, "lap" if page == "Experimental lap regression" else "podium")
 
 else:
     ui.hero("03 / LAP-TIME LAB", "Every millisecond.", "A little clearer.",
@@ -171,4 +177,4 @@ else:
         except ValueError as error:
             st.error(str(error))
 
-ui.footer()
+ui.footer(experimental=page.startswith("Experimental "))

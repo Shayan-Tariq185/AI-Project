@@ -1,7 +1,9 @@
 # Final Integration Report — AI2002 F1 Dashboard
 
+This report records the original rank-only integration milestone. The subsequent two-model delivery, current test results and remaining production requirements are in [Final Two-Model Acceptance](delivery/FINAL_TWO_MODEL_ACCEPTANCE.md).
+
 **Branch:** `integration/final-ai2002` · **Base:** fetched latest `origin/dev` (`d067d55`, 2026-11-14)
-**Source preserved:** `D:\AI_Project\AI-Project` remained on `m3-modelling`; source uncommitted changes were read/copied selectively and left intact. No commit, push or merge was performed.
+**Source preserved:** The original worktree remained on `m3-modelling`; source uncommitted changes were read/copied selectively and left intact. No commit, push or merge was performed.
 
 ## Integration result
 

@@ -6,8 +6,9 @@ The APEX interface uses a racing-inspired dark theme, locally bundled Barlow Con
 
 ## Features
 
-- **Podium forecast:** choose a real upcoming Grand Prix, inspect readiness, then see three unordered podium picks after qualifying. Use qualifying pace, available practice pace and qualifying-session weather. The FIA final starting grid enables an updated forecast. Preserve timestamped pre-race snapshots and compare against the actual podium by set overlap (0–3 matches).
-- **Lap-time estimator:** a separate model estimates clean lap time in seconds from circuit, tire compound, tire age in laps and track temperature in °C. Show held-out test error in seconds once available.
+- **Experimental podium stages** runs fitted Random Forests with editable historical inputs and three unordered picks. The post-grid stage adds official grid slots and explicit pit-lane status.
+- **Experimental lap regression** predicts a clean dry practice lap in seconds from circuit, compound, tyre age and track temperature. The page shows held-out error context.
+- **Podium forecast**, **Forecast archive** and **Lap-time estimator** retain the demo scenarios, snapshot workflow and illustrative lap formula.
 
 ## Prototype status
 
@@ -17,11 +18,15 @@ The forecast page starts at **Awaiting qualifying data.** Change **Demo readines
 
 The archive includes a **fictional Sample Grand Prix**, fictional result and a **2 / 3** match example. New saves remain pending until a matching result is supplied. Snapshots persist across local app restarts under ignored `data/saved_forecasts/`; download JSON for a portable copy. Hosted local storage may be ephemeral and must be replaced with durable shared storage for deployment. No official result ingestion or scheduler exists yet. The lap formula has no measured test error; the UI says so.
 
-M3's modelling code and `integration_adapter.py` are included under `modelling/`. **Integration status** retains M1's production handoff view; the production bridge remains fail-closed. The experimental historical page is independent of that bridge and never falls back to demo/production output. M3's current lap model also requires driver context, which is not supplied by the existing four-input demo form. See [docs/M3_HANDOFF.md](docs/M3_HANDOFF.md) for adapter details.
+M3's modelling code and `integration_adapter.py` are included under `modelling/`. **Integration status** retains the fail-closed production bridge. The academic models have separate schemas, artifacts and pages. See [M3 handoff](docs/M3_HANDOFF.md) and [academic feature contracts](modelling/HISTORICAL_EXPERIMENTS.md).
 
-## Experimental historical podium model
+## Historical academic results
 
-The experimental Random Forest uses 12 2024 race weekends (239 driver rows, 36 podium labels), with only qualifying position and an explicit unclassified indicator as features. Its chronological whole-race split is 7/2/3 train/validation/test. The previously measured held-out score is **1.6667 correct podium picks per race**, equal to the qualifying top-three baseline; average precision is **0.7056** and Brier score **0.07864**. It is retrospective, not production-approved, not a live forecast, and does not demonstrate improvement. The 2,116 real lap candidates remain quarantined; the lap form continues to show an illustrative demo formula, not a fitted regression model.
+Both richer podium forests use 46 completed weekends in 2023–2024. Each averaged **1.80/3** correct picks across 10 test races versus **1.70/3** for its matched rank-only RF and the applicable rank heuristics. Post-qualifying average precision and Brier were slightly worse than rank-only. The lap Linear Regression averaged **2.72 s MAE** on 983 repeat-circuit test laps versus **2.44 s** for a training-only circuit mean. These retrospective scores are reported with scope, split and coverage in the [final acceptance record](delivery/FINAL_TWO_MODEL_ACCEPTANCE.md).
+
+## Original rank-only replay
+
+The separately preserved 12-weekend 2024 benchmark uses qualifying position and an unclassified indicator. It averaged **1.6667 correct picks per race** on its own three test races, equal to qualifying top three, with average precision **0.7056** and Brier **0.07864**. Its test races and training cohort differ from the matched rank-only comparison above.
 
 After the shared project environment is installed, rebuild the development artifact from tracked source tables and official FIA PDFs whose SHA-256 digests are in the tracked index. The cache lives outside the checkout in Local AppData. First download needs public FIA network access; verified cached PDFs can be reused offline.
 
@@ -40,16 +45,18 @@ This writes only to the ignored development artifact namespace. It does not appr
 
 ## Windows setup and launch
 
-Run in the repository folder. Python 3.11+ is required (64-bit). Create one environment for Streamlit, M3 and tests:
+Run in the repository folder. This sequence was verified with 64-bit CPython 3.14 on Windows. The checked-in historical snapshot allows academic model rebuilding without source downloads.
 
 ```powershell
-py -3.12 -m venv .venv
-& ".\.venv\Scripts\python.exe" -m pip install --upgrade pip
-& ".\.venv\Scripts\python.exe" -m pip install -r requirements-models.txt
-& ".\.venv\Scripts\python.exe" -m streamlit run app.py
+py -3.14 -m venv .venv
+$python = ".\.venv\Scripts\python.exe"
+& $python -m pip install -r requirements-models.txt
+& $python -m modelling.historical_experiments
+& $python -m modelling.historical_experiments --verify
+& $python -m streamlit run app.py
 ```
 
-If `py -3.12` is unavailable, use another installed Python 3.11+ interpreter. Activation is unnecessary; no execution-policy change is needed. Open **http://localhost:8501** if the browser does not open. Stop with **Ctrl+C**.
+An environment created with `uv venv` can use `uv pip install --python $python -r requirements-models.txt` in place of the pip line. Open **http://localhost:8501** if needed. Stop with **Ctrl+C**.
 
 After setup, launch with:
 
@@ -78,7 +85,7 @@ Behavior checks:
 
 | File | Purpose |
 | --- | --- |
-| `app.py` | M1 forecast/archive/lap/Integration status screens plus the independent experimental replay route |
+| `app.py` | Forecast/archive/lap demos, Integration status and three experimental workspaces |
 | `f1_dashboard/ui.py`, `assets/` | Shared UI components, theme, original illustration and local fonts/licenses |
 | `f1_dashboard/demo.py` | Replaceable calendar, synthetic inputs and archive/result fixtures |
 | `f1_dashboard/predictions.py` | Replaceable demo prediction functions |
@@ -86,6 +93,8 @@ Behavior checks:
 | `f1_dashboard/archive.py` | Immutable local JSON snapshots |
 | `f1_dashboard/m3_bridge.py`, `f1_dashboard/model_worker.py` | Optional isolated M3 inference boundary, with explicit failures |
 | `f1_dashboard/experimental_page.py`, `f1_dashboard/development_inference.py` | Historical development RF replay/custom inference, isolated from production artifacts |
+| `f1_dashboard/historical_page.py` | Saved-model inference for both richer podium stages and the historical lap regression |
+| `modelling/historical_experiments.py` | Academic feature-to-artifact build, evaluation and reload verification |
 | `docs/M3_HANDOFF.md` | Current M3 compatibility, setup and team integration sequence |
 | `tests/` | Forecast integrity, storage and Streamlit flow checks |
 
@@ -101,4 +110,4 @@ Each member uses their own branch. Shayan runs all Git/GitHub commands. Review s
 
 ## Deployment handoff
 
-After team testing, use a Streamlit-compatible Python host with entry point `app.py` and dependencies from `requirements.txt`. The demo needs no credentials. Future live credentials belong in environment variables or Streamlit secrets. Confirm durable writable archive storage before shared use. This deliverable runs locally; nothing has been deployed.
+This deliverable runs locally. A hosted demo would use the `app.py` entry point and `requirements.txt`. The experimental workspaces additionally need `requirements-models.txt` and the local academic artifact build. Durable archive storage and a live provider would be separate deployment work.

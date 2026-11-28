@@ -1,0 +1,1319 @@
+{
+  "post_qualifying": {
+    "schema": "academic-history-v1",
+    "rows": 919,
+    "features": [
+      "qualifying_position",
+      "qualifying_gap_seconds",
+      "practice_gap_seconds",
+      "qualifying_air_temp_c",
+      "qualifying_track_temp_c",
+      "qualifying_rainfall",
+      "practice_air_temp_c",
+      "practice_track_temp_c",
+      "practice_rainfall"
+    ],
+    "groups": {
+      "train": [
+        "2023-bahrain",
+        "2023-saudi-arabian",
+        "2023-australian",
+        "2023-azerbaijan",
+        "2023-miami",
+        "2023-monaco",
+        "2023-spanish",
+        "2023-canadian",
+        "2023-austrian",
+        "2023-british",
+        "2023-hungarian",
+        "2023-belgian",
+        "2023-dutch",
+        "2023-italian",
+        "2023-singapore",
+        "2023-japanese",
+        "2023-qatar",
+        "2023-united-states",
+        "2023-mexico-city",
+        "2023-sao-paulo",
+        "2023-las-vegas",
+        "2023-abu-dhabi"
+      ],
+      "validation": [
+        "2024-bahrain",
+        "2024-saudi-arabian",
+        "2024-australian",
+        "2024-japanese",
+        "2024-chinese",
+        "2024-miami",
+        "2024-emilia-romagna",
+        "2024-monaco",
+        "2024-canadian",
+        "2024-spanish",
+        "2024-austrian",
+        "2024-british",
+        "2024-hungarian",
+        "2024-belgian"
+      ],
+      "test": [
+        "2024-dutch",
+        "2024-italian",
+        "2024-azerbaijan",
+        "2024-singapore",
+        "2024-united-states",
+        "2024-mexico-city",
+        "2024-sao-paulo",
+        "2024-las-vegas",
+        "2024-qatar",
+        "2024-abu-dhabi"
+      ]
+    },
+    "missing_counts": {
+      "qualifying_position": 12,
+      "qualifying_gap_seconds": 12,
+      "practice_gap_seconds": 43,
+      "qualifying_air_temp_c": 0,
+      "qualifying_track_temp_c": 0,
+      "qualifying_rainfall": 0,
+      "practice_air_temp_c": 0,
+      "practice_track_temp_c": 0,
+      "practice_rainfall": 0
+    },
+    "tuning": {
+      "rich_rf": {
+        "selected": [
+          3,
+          3
+        ],
+        "candidates": [
+          {
+            "depth": 3,
+            "leaf": 3,
+            "correct_picks_per_race": 2.0714285714285716,
+            "exact_three_rate": 0.2857142857142857,
+            "per_race_correct": {
+              "2024-australian": 1,
+              "2024-austrian": 1,
+              "2024-bahrain": 2,
+              "2024-belgian": 1,
+              "2024-british": 2,
+              "2024-canadian": 3,
+              "2024-chinese": 2,
+              "2024-emilia-romagna": 2,
+              "2024-hungarian": 2,
+              "2024-japanese": 2,
+              "2024-miami": 2,
+              "2024-monaco": 3,
+              "2024-saudi-arabian": 3,
+              "2024-spanish": 3
+            },
+            "precision_at_3": 0.6904761904761905,
+            "recall_at_3": 0.6904761904761905,
+            "f1_at_3": 0.6904761904761905,
+            "average_precision": 0.7008589352239707,
+            "brier": 0.07386817217830904
+          },
+          {
+            "depth": 5,
+            "leaf": 3,
+            "correct_picks_per_race": 1.9285714285714286,
+            "exact_three_rate": 0.21428571428571427,
+            "per_race_correct": {
+              "2024-australian": 1,
+              "2024-austrian": 1,
+              "2024-bahrain": 1,
+              "2024-belgian": 1,
+              "2024-british": 2,
+              "2024-canadian": 3,
+              "2024-chinese": 2,
+              "2024-emilia-romagna": 2,
+              "2024-hungarian": 2,
+              "2024-japanese": 2,
+              "2024-miami": 2,
+              "2024-monaco": 3,
+              "2024-saudi-arabian": 3,
+              "2024-spanish": 2
+            },
+            "precision_at_3": 0.6428571428571429,
+            "recall_at_3": 0.6428571428571429,
+            "f1_at_3": 0.6428571428571429,
+            "average_precision": 0.7159822590868499,
+            "brier": 0.07059180473719126
+          },
+          {
+            "depth": null,
+            "leaf": 3,
+            "correct_picks_per_race": 1.9285714285714286,
+            "exact_three_rate": 0.21428571428571427,
+            "per_race_correct": {
+              "2024-australian": 1,
+              "2024-austrian": 1,
+              "2024-bahrain": 1,
+              "2024-belgian": 1,
+              "2024-british": 2,
+              "2024-canadian": 3,
+              "2024-chinese": 2,
+              "2024-emilia-romagna": 2,
+              "2024-hungarian": 2,
+              "2024-japanese": 2,
+              "2024-miami": 2,
+              "2024-monaco": 3,
+              "2024-saudi-arabian": 3,
+              "2024-spanish": 2
+            },
+            "precision_at_3": 0.6428571428571429,
+            "recall_at_3": 0.6428571428571429,
+            "f1_at_3": 0.6428571428571429,
+            "average_precision": 0.7327887120053478,
+            "brier": 0.07040112361210597
+          },
+          {
+            "depth": 5,
+            "leaf": 8,
+            "correct_picks_per_race": 2.0,
+            "exact_three_rate": 0.2857142857142857,
+            "per_race_correct": {
+              "2024-australian": 1,
+              "2024-austrian": 1,
+              "2024-bahrain": 1,
+              "2024-belgian": 1,
+              "2024-british": 2,
+              "2024-canadian": 3,
+              "2024-chinese": 2,
+              "2024-emilia-romagna": 2,
+              "2024-hungarian": 2,
+              "2024-japanese": 2,
+              "2024-miami": 2,
+              "2024-monaco": 3,
+              "2024-saudi-arabian": 3,
+              "2024-spanish": 3
+            },
+            "precision_at_3": 0.6666666666666666,
+            "recall_at_3": 0.6666666666666666,
+            "f1_at_3": 0.6666666666666666,
+            "average_precision": 0.7245291123350897,
+            "brier": 0.07060174617184455
+          }
+        ]
+      },
+      "rank_only_rf": {
+        "selected": [
+          3,
+          3
+        ],
+        "candidates": [
+          {
+            "depth": 3,
+            "leaf": 3,
+            "correct_picks_per_race": 2.0,
+            "exact_three_rate": 0.2857142857142857,
+            "per_race_correct": {
+              "2024-australian": 1,
+              "2024-austrian": 1,
+              "2024-bahrain": 1,
+              "2024-belgian": 1,
+              "2024-british": 2,
+              "2024-canadian": 3,
+              "2024-chinese": 2,
+              "2024-emilia-romagna": 2,
+              "2024-hungarian": 2,
+              "2024-japanese": 2,
+              "2024-miami": 2,
+              "2024-monaco": 3,
+              "2024-saudi-arabian": 3,
+              "2024-spanish": 3
+            },
+            "precision_at_3": 0.6666666666666666,
+            "recall_at_3": 0.6666666666666666,
+            "f1_at_3": 0.6666666666666666,
+            "average_precision": 0.6763038548752834,
+            "brier": 0.07202382105348563
+          },
+          {
+            "depth": 5,
+            "leaf": 3,
+            "correct_picks_per_race": 2.0,
+            "exact_three_rate": 0.2857142857142857,
+            "per_race_correct": {
+              "2024-australian": 1,
+              "2024-austrian": 1,
+              "2024-bahrain": 1,
+              "2024-belgian": 1,
+              "2024-british": 2,
+              "2024-canadian": 3,
+              "2024-chinese": 2,
+              "2024-emilia-romagna": 2,
+              "2024-hungarian": 2,
+              "2024-japanese": 2,
+              "2024-miami": 2,
+              "2024-monaco": 3,
+              "2024-saudi-arabian": 3,
+              "2024-spanish": 3
+            },
+            "precision_at_3": 0.6666666666666666,
+            "recall_at_3": 0.6666666666666666,
+            "f1_at_3": 0.6666666666666666,
+            "average_precision": 0.6750283446712019,
+            "brier": 0.07195919626216223
+          },
+          {
+            "depth": null,
+            "leaf": 3,
+            "correct_picks_per_race": 2.0,
+            "exact_three_rate": 0.2857142857142857,
+            "per_race_correct": {
+              "2024-australian": 1,
+              "2024-austrian": 1,
+              "2024-bahrain": 1,
+              "2024-belgian": 1,
+              "2024-british": 2,
+              "2024-canadian": 3,
+              "2024-chinese": 2,
+              "2024-emilia-romagna": 2,
+              "2024-hungarian": 2,
+              "2024-japanese": 2,
+              "2024-miami": 2,
+              "2024-monaco": 3,
+              "2024-saudi-arabian": 3,
+              "2024-spanish": 3
+            },
+            "precision_at_3": 0.6666666666666666,
+            "recall_at_3": 0.6666666666666666,
+            "f1_at_3": 0.6666666666666666,
+            "average_precision": 0.6750283446712019,
+            "brier": 0.07237543931467678
+          },
+          {
+            "depth": 5,
+            "leaf": 8,
+            "correct_picks_per_race": 2.0,
+            "exact_three_rate": 0.2857142857142857,
+            "per_race_correct": {
+              "2024-australian": 1,
+              "2024-austrian": 1,
+              "2024-bahrain": 1,
+              "2024-belgian": 1,
+              "2024-british": 2,
+              "2024-canadian": 3,
+              "2024-chinese": 2,
+              "2024-emilia-romagna": 2,
+              "2024-hungarian": 2,
+              "2024-japanese": 2,
+              "2024-miami": 2,
+              "2024-monaco": 3,
+              "2024-saudi-arabian": 3,
+              "2024-spanish": 3
+            },
+            "precision_at_3": 0.6666666666666666,
+            "recall_at_3": 0.6666666666666666,
+            "f1_at_3": 0.6666666666666666,
+            "average_precision": 0.6763038548752833,
+            "brier": 0.08750534117666604
+          }
+        ]
+      }
+    },
+    "metrics": {
+      "validation": {
+        "rich_rf": {
+          "correct_picks_per_race": 2.0714285714285716,
+          "exact_three_rate": 0.2857142857142857,
+          "per_race_correct": {
+            "2024-australian": 1,
+            "2024-austrian": 1,
+            "2024-bahrain": 2,
+            "2024-belgian": 1,
+            "2024-british": 2,
+            "2024-canadian": 3,
+            "2024-chinese": 2,
+            "2024-emilia-romagna": 2,
+            "2024-hungarian": 2,
+            "2024-japanese": 2,
+            "2024-miami": 2,
+            "2024-monaco": 3,
+            "2024-saudi-arabian": 3,
+            "2024-spanish": 3
+          },
+          "precision_at_3": 0.6904761904761905,
+          "recall_at_3": 0.6904761904761905,
+          "f1_at_3": 0.6904761904761905,
+          "average_precision": 0.7008589352239707,
+          "brier": 0.07386817217830904
+        },
+        "rank_only_rf": {
+          "correct_picks_per_race": 2.0,
+          "exact_three_rate": 0.2857142857142857,
+          "per_race_correct": {
+            "2024-australian": 1,
+            "2024-austrian": 1,
+            "2024-bahrain": 1,
+            "2024-belgian": 1,
+            "2024-british": 2,
+            "2024-canadian": 3,
+            "2024-chinese": 2,
+            "2024-emilia-romagna": 2,
+            "2024-hungarian": 2,
+            "2024-japanese": 2,
+            "2024-miami": 2,
+            "2024-monaco": 3,
+            "2024-saudi-arabian": 3,
+            "2024-spanish": 3
+          },
+          "precision_at_3": 0.6666666666666666,
+          "recall_at_3": 0.6666666666666666,
+          "f1_at_3": 0.6666666666666666,
+          "average_precision": 0.6763038548752834,
+          "brier": 0.07202382105348563
+        },
+        "qualifying_position": {
+          "correct_picks_per_race": 2.0,
+          "exact_three_rate": 0.2857142857142857,
+          "per_race_correct": {
+            "2024-australian": 1,
+            "2024-austrian": 1,
+            "2024-bahrain": 1,
+            "2024-belgian": 1,
+            "2024-british": 2,
+            "2024-canadian": 3,
+            "2024-chinese": 2,
+            "2024-emilia-romagna": 2,
+            "2024-hungarian": 2,
+            "2024-japanese": 2,
+            "2024-miami": 2,
+            "2024-monaco": 3,
+            "2024-saudi-arabian": 3,
+            "2024-spanish": 3
+          },
+          "precision_at_3": 0.6666666666666666,
+          "recall_at_3": 0.6666666666666666,
+          "f1_at_3": 0.6666666666666666
+        }
+      },
+      "test": {
+        "rich_rf": {
+          "correct_picks_per_race": 1.8,
+          "exact_three_rate": 0.1,
+          "per_race_correct": {
+            "2024-abu-dhabi": 2,
+            "2024-azerbaijan": 2,
+            "2024-dutch": 2,
+            "2024-italian": 2,
+            "2024-las-vegas": 2,
+            "2024-mexico-city": 2,
+            "2024-qatar": 1,
+            "2024-sao-paulo": 0,
+            "2024-singapore": 3,
+            "2024-united-states": 2
+          },
+          "precision_at_3": 0.6,
+          "recall_at_3": 0.6,
+          "f1_at_3": 0.6,
+          "average_precision": 0.5955263569124483,
+          "brier": 0.08218835090105835
+        },
+        "rank_only_rf": {
+          "correct_picks_per_race": 1.7,
+          "exact_three_rate": 0.0,
+          "per_race_correct": {
+            "2024-abu-dhabi": 2,
+            "2024-azerbaijan": 2,
+            "2024-dutch": 2,
+            "2024-italian": 2,
+            "2024-las-vegas": 2,
+            "2024-mexico-city": 2,
+            "2024-qatar": 1,
+            "2024-sao-paulo": 0,
+            "2024-singapore": 2,
+            "2024-united-states": 2
+          },
+          "precision_at_3": 0.5666666666666667,
+          "recall_at_3": 0.5666666666666667,
+          "f1_at_3": 0.5666666666666667,
+          "average_precision": 0.5976985236985237,
+          "brier": 0.0815081434397224
+        },
+        "qualifying_position": {
+          "correct_picks_per_race": 1.7,
+          "exact_three_rate": 0.0,
+          "per_race_correct": {
+            "2024-abu-dhabi": 2,
+            "2024-azerbaijan": 2,
+            "2024-dutch": 2,
+            "2024-italian": 2,
+            "2024-las-vegas": 2,
+            "2024-mexico-city": 2,
+            "2024-qatar": 1,
+            "2024-sao-paulo": 0,
+            "2024-singapore": 2,
+            "2024-united-states": 2
+          },
+          "precision_at_3": 0.5666666666666667,
+          "recall_at_3": 0.5666666666666667,
+          "f1_at_3": 0.5666666666666667
+        }
+      }
+    },
+    "source_manifest_sha256": "624e9f14caa5b326e979b106e974271589e20253f8f8f4e75882435577f9c9a0"
+  },
+  "post_grid": {
+    "schema": "academic-history-v1",
+    "rows": 918,
+    "features": [
+      "qualifying_position",
+      "qualifying_gap_seconds",
+      "practice_gap_seconds",
+      "qualifying_air_temp_c",
+      "qualifying_track_temp_c",
+      "qualifying_rainfall",
+      "practice_air_temp_c",
+      "practice_track_temp_c",
+      "practice_rainfall",
+      "grid_position",
+      "pit_lane"
+    ],
+    "groups": {
+      "train": [
+        "2023-bahrain",
+        "2023-saudi-arabian",
+        "2023-australian",
+        "2023-azerbaijan",
+        "2023-miami",
+        "2023-monaco",
+        "2023-spanish",
+        "2023-canadian",
+        "2023-austrian",
+        "2023-british",
+        "2023-hungarian",
+        "2023-belgian",
+        "2023-dutch",
+        "2023-italian",
+        "2023-singapore",
+        "2023-japanese",
+        "2023-qatar",
+        "2023-united-states",
+        "2023-mexico-city",
+        "2023-sao-paulo",
+        "2023-las-vegas",
+        "2023-abu-dhabi"
+      ],
+      "validation": [
+        "2024-bahrain",
+        "2024-saudi-arabian",
+        "2024-australian",
+        "2024-japanese",
+        "2024-chinese",
+        "2024-miami",
+        "2024-emilia-romagna",
+        "2024-monaco",
+        "2024-canadian",
+        "2024-spanish",
+        "2024-austrian",
+        "2024-british",
+        "2024-hungarian",
+        "2024-belgian"
+      ],
+      "test": [
+        "2024-dutch",
+        "2024-italian",
+        "2024-azerbaijan",
+        "2024-singapore",
+        "2024-united-states",
+        "2024-mexico-city",
+        "2024-sao-paulo",
+        "2024-las-vegas",
+        "2024-qatar",
+        "2024-abu-dhabi"
+      ]
+    },
+    "missing_counts": {
+      "qualifying_position": 12,
+      "qualifying_gap_seconds": 12,
+      "practice_gap_seconds": 43,
+      "qualifying_air_temp_c": 0,
+      "qualifying_track_temp_c": 0,
+      "qualifying_rainfall": 0,
+      "practice_air_temp_c": 0,
+      "practice_track_temp_c": 0,
+      "practice_rainfall": 0,
+      "grid_position": 34,
+      "pit_lane": 0
+    },
+    "tuning": {
+      "rich_rf": {
+        "selected": [
+          5,
+          8
+        ],
+        "candidates": [
+          {
+            "depth": 3,
+            "leaf": 3,
+            "correct_picks_per_race": 2.0,
+            "exact_three_rate": 0.2857142857142857,
+            "per_race_correct": {
+              "2024-australian": 1,
+              "2024-austrian": 1,
+              "2024-bahrain": 1,
+              "2024-belgian": 1,
+              "2024-british": 2,
+              "2024-canadian": 3,
+              "2024-chinese": 2,
+              "2024-emilia-romagna": 2,
+              "2024-hungarian": 2,
+              "2024-japanese": 2,
+              "2024-miami": 2,
+              "2024-monaco": 3,
+              "2024-saudi-arabian": 3,
+              "2024-spanish": 3
+            },
+            "precision_at_3": 0.6666666666666666,
+            "recall_at_3": 0.6666666666666666,
+            "f1_at_3": 0.6666666666666666,
+            "average_precision": 0.7630644613942821,
+            "brier": 0.06959115836158526
+          },
+          {
+            "depth": 5,
+            "leaf": 3,
+            "correct_picks_per_race": 2.0,
+            "exact_three_rate": 0.2857142857142857,
+            "per_race_correct": {
+              "2024-australian": 1,
+              "2024-austrian": 1,
+              "2024-bahrain": 1,
+              "2024-belgian": 1,
+              "2024-british": 2,
+              "2024-canadian": 3,
+              "2024-chinese": 2,
+              "2024-emilia-romagna": 2,
+              "2024-hungarian": 2,
+              "2024-japanese": 2,
+              "2024-miami": 2,
+              "2024-monaco": 3,
+              "2024-saudi-arabian": 3,
+              "2024-spanish": 3
+            },
+            "precision_at_3": 0.6666666666666666,
+            "recall_at_3": 0.6666666666666666,
+            "f1_at_3": 0.6666666666666666,
+            "average_precision": 0.751025736406203,
+            "brier": 0.06690734354316473
+          },
+          {
+            "depth": null,
+            "leaf": 3,
+            "correct_picks_per_race": 1.9285714285714286,
+            "exact_three_rate": 0.21428571428571427,
+            "per_race_correct": {
+              "2024-australian": 1,
+              "2024-austrian": 1,
+              "2024-bahrain": 1,
+              "2024-belgian": 1,
+              "2024-british": 2,
+              "2024-canadian": 3,
+              "2024-chinese": 2,
+              "2024-emilia-romagna": 2,
+              "2024-hungarian": 2,
+              "2024-japanese": 2,
+              "2024-miami": 2,
+              "2024-monaco": 3,
+              "2024-saudi-arabian": 3,
+              "2024-spanish": 2
+            },
+            "precision_at_3": 0.6428571428571429,
+            "recall_at_3": 0.6428571428571429,
+            "f1_at_3": 0.6428571428571429,
+            "average_precision": 0.7543005741449436,
+            "brier": 0.0661734772665018
+          },
+          {
+            "depth": 5,
+            "leaf": 8,
+            "correct_picks_per_race": 2.0,
+            "exact_three_rate": 0.2857142857142857,
+            "per_race_correct": {
+              "2024-australian": 1,
+              "2024-austrian": 1,
+              "2024-bahrain": 1,
+              "2024-belgian": 1,
+              "2024-british": 2,
+              "2024-canadian": 3,
+              "2024-chinese": 2,
+              "2024-emilia-romagna": 2,
+              "2024-hungarian": 2,
+              "2024-japanese": 2,
+              "2024-miami": 2,
+              "2024-monaco": 3,
+              "2024-saudi-arabian": 3,
+              "2024-spanish": 3
+            },
+            "precision_at_3": 0.6666666666666666,
+            "recall_at_3": 0.6666666666666666,
+            "f1_at_3": 0.6666666666666666,
+            "average_precision": 0.7706362935344393,
+            "brier": 0.06629448302378883
+          }
+        ]
+      },
+      "rank_only_rf": {
+        "selected": [
+          3,
+          3
+        ],
+        "candidates": [
+          {
+            "depth": 3,
+            "leaf": 3,
+            "correct_picks_per_race": 2.0,
+            "exact_three_rate": 0.2857142857142857,
+            "per_race_correct": {
+              "2024-australian": 1,
+              "2024-austrian": 1,
+              "2024-bahrain": 1,
+              "2024-belgian": 1,
+              "2024-british": 2,
+              "2024-canadian": 3,
+              "2024-chinese": 2,
+              "2024-emilia-romagna": 2,
+              "2024-hungarian": 2,
+              "2024-japanese": 2,
+              "2024-miami": 2,
+              "2024-monaco": 3,
+              "2024-saudi-arabian": 3,
+              "2024-spanish": 3
+            },
+            "precision_at_3": 0.6666666666666666,
+            "recall_at_3": 0.6666666666666666,
+            "f1_at_3": 0.6666666666666666,
+            "average_precision": 0.6763038548752834,
+            "brier": 0.07192851436193015
+          },
+          {
+            "depth": 5,
+            "leaf": 3,
+            "correct_picks_per_race": 2.0,
+            "exact_three_rate": 0.2857142857142857,
+            "per_race_correct": {
+              "2024-australian": 1,
+              "2024-austrian": 1,
+              "2024-bahrain": 1,
+              "2024-belgian": 1,
+              "2024-british": 2,
+              "2024-canadian": 3,
+              "2024-chinese": 2,
+              "2024-emilia-romagna": 2,
+              "2024-hungarian": 2,
+              "2024-japanese": 2,
+              "2024-miami": 2,
+              "2024-monaco": 3,
+              "2024-saudi-arabian": 3,
+              "2024-spanish": 3
+            },
+            "precision_at_3": 0.6666666666666666,
+            "recall_at_3": 0.6666666666666666,
+            "f1_at_3": 0.6666666666666666,
+            "average_precision": 0.6750283446712019,
+            "brier": 0.07200932914425308
+          },
+          {
+            "depth": null,
+            "leaf": 3,
+            "correct_picks_per_race": 2.0,
+            "exact_three_rate": 0.2857142857142857,
+            "per_race_correct": {
+              "2024-australian": 1,
+              "2024-austrian": 1,
+              "2024-bahrain": 1,
+              "2024-belgian": 1,
+              "2024-british": 2,
+              "2024-canadian": 3,
+              "2024-chinese": 2,
+              "2024-emilia-romagna": 2,
+              "2024-hungarian": 2,
+              "2024-japanese": 2,
+              "2024-miami": 2,
+              "2024-monaco": 3,
+              "2024-saudi-arabian": 3,
+              "2024-spanish": 3
+            },
+            "precision_at_3": 0.6666666666666666,
+            "recall_at_3": 0.6666666666666666,
+            "f1_at_3": 0.6666666666666666,
+            "average_precision": 0.6733681567865242,
+            "brier": 0.0724228858768869
+          },
+          {
+            "depth": 5,
+            "leaf": 8,
+            "correct_picks_per_race": 2.0,
+            "exact_three_rate": 0.2857142857142857,
+            "per_race_correct": {
+              "2024-australian": 1,
+              "2024-austrian": 1,
+              "2024-bahrain": 1,
+              "2024-belgian": 1,
+              "2024-british": 2,
+              "2024-canadian": 3,
+              "2024-chinese": 2,
+              "2024-emilia-romagna": 2,
+              "2024-hungarian": 2,
+              "2024-japanese": 2,
+              "2024-miami": 2,
+              "2024-monaco": 3,
+              "2024-saudi-arabian": 3,
+              "2024-spanish": 3
+            },
+            "precision_at_3": 0.6666666666666666,
+            "recall_at_3": 0.6666666666666666,
+            "f1_at_3": 0.6666666666666666,
+            "average_precision": 0.6763038548752833,
+            "brier": 0.08713446754627256
+          }
+        ]
+      }
+    },
+    "metrics": {
+      "validation": {
+        "rich_rf": {
+          "correct_picks_per_race": 2.0,
+          "exact_three_rate": 0.2857142857142857,
+          "per_race_correct": {
+            "2024-australian": 1,
+            "2024-austrian": 1,
+            "2024-bahrain": 1,
+            "2024-belgian": 1,
+            "2024-british": 2,
+            "2024-canadian": 3,
+            "2024-chinese": 2,
+            "2024-emilia-romagna": 2,
+            "2024-hungarian": 2,
+            "2024-japanese": 2,
+            "2024-miami": 2,
+            "2024-monaco": 3,
+            "2024-saudi-arabian": 3,
+            "2024-spanish": 3
+          },
+          "precision_at_3": 0.6666666666666666,
+          "recall_at_3": 0.6666666666666666,
+          "f1_at_3": 0.6666666666666666,
+          "average_precision": 0.7706362935344393,
+          "brier": 0.06629448302378883
+        },
+        "rank_only_rf": {
+          "correct_picks_per_race": 2.0,
+          "exact_three_rate": 0.2857142857142857,
+          "per_race_correct": {
+            "2024-australian": 1,
+            "2024-austrian": 1,
+            "2024-bahrain": 1,
+            "2024-belgian": 1,
+            "2024-british": 2,
+            "2024-canadian": 3,
+            "2024-chinese": 2,
+            "2024-emilia-romagna": 2,
+            "2024-hungarian": 2,
+            "2024-japanese": 2,
+            "2024-miami": 2,
+            "2024-monaco": 3,
+            "2024-saudi-arabian": 3,
+            "2024-spanish": 3
+          },
+          "precision_at_3": 0.6666666666666666,
+          "recall_at_3": 0.6666666666666666,
+          "f1_at_3": 0.6666666666666666,
+          "average_precision": 0.6763038548752834,
+          "brier": 0.07192851436193015
+        },
+        "qualifying_position": {
+          "correct_picks_per_race": 2.0,
+          "exact_three_rate": 0.2857142857142857,
+          "per_race_correct": {
+            "2024-australian": 1,
+            "2024-austrian": 1,
+            "2024-bahrain": 1,
+            "2024-belgian": 1,
+            "2024-british": 2,
+            "2024-canadian": 3,
+            "2024-chinese": 2,
+            "2024-emilia-romagna": 2,
+            "2024-hungarian": 2,
+            "2024-japanese": 2,
+            "2024-miami": 2,
+            "2024-monaco": 3,
+            "2024-saudi-arabian": 3,
+            "2024-spanish": 3
+          },
+          "precision_at_3": 0.6666666666666666,
+          "recall_at_3": 0.6666666666666666,
+          "f1_at_3": 0.6666666666666666
+        },
+        "grid_position": {
+          "correct_picks_per_race": 2.2142857142857144,
+          "exact_three_rate": 0.35714285714285715,
+          "per_race_correct": {
+            "2024-australian": 2,
+            "2024-austrian": 1,
+            "2024-bahrain": 1,
+            "2024-belgian": 2,
+            "2024-british": 2,
+            "2024-canadian": 3,
+            "2024-chinese": 2,
+            "2024-emilia-romagna": 3,
+            "2024-hungarian": 2,
+            "2024-japanese": 2,
+            "2024-miami": 2,
+            "2024-monaco": 3,
+            "2024-saudi-arabian": 3,
+            "2024-spanish": 3
+          },
+          "precision_at_3": 0.7380952380952381,
+          "recall_at_3": 0.7380952380952381,
+          "f1_at_3": 0.7380952380952381
+        }
+      },
+      "test": {
+        "rich_rf": {
+          "correct_picks_per_race": 1.8,
+          "exact_three_rate": 0.1,
+          "per_race_correct": {
+            "2024-abu-dhabi": 2,
+            "2024-azerbaijan": 2,
+            "2024-dutch": 2,
+            "2024-italian": 2,
+            "2024-las-vegas": 2,
+            "2024-mexico-city": 2,
+            "2024-qatar": 1,
+            "2024-sao-paulo": 0,
+            "2024-singapore": 3,
+            "2024-united-states": 2
+          },
+          "precision_at_3": 0.6,
+          "recall_at_3": 0.6,
+          "f1_at_3": 0.6,
+          "average_precision": 0.6183675425054305,
+          "brier": 0.08040672205599546
+        },
+        "rank_only_rf": {
+          "correct_picks_per_race": 1.7,
+          "exact_three_rate": 0.0,
+          "per_race_correct": {
+            "2024-abu-dhabi": 2,
+            "2024-azerbaijan": 2,
+            "2024-dutch": 2,
+            "2024-italian": 2,
+            "2024-las-vegas": 2,
+            "2024-mexico-city": 2,
+            "2024-qatar": 1,
+            "2024-sao-paulo": 0,
+            "2024-singapore": 2,
+            "2024-united-states": 2
+          },
+          "precision_at_3": 0.5666666666666667,
+          "recall_at_3": 0.5666666666666667,
+          "f1_at_3": 0.5666666666666667,
+          "average_precision": 0.5976985236985237,
+          "brier": 0.08143873913149921
+        },
+        "qualifying_position": {
+          "correct_picks_per_race": 1.7,
+          "exact_three_rate": 0.0,
+          "per_race_correct": {
+            "2024-abu-dhabi": 2,
+            "2024-azerbaijan": 2,
+            "2024-dutch": 2,
+            "2024-italian": 2,
+            "2024-las-vegas": 2,
+            "2024-mexico-city": 2,
+            "2024-qatar": 1,
+            "2024-sao-paulo": 0,
+            "2024-singapore": 2,
+            "2024-united-states": 2
+          },
+          "precision_at_3": 0.5666666666666667,
+          "recall_at_3": 0.5666666666666667,
+          "f1_at_3": 0.5666666666666667
+        },
+        "grid_position": {
+          "correct_picks_per_race": 1.7,
+          "exact_three_rate": 0.0,
+          "per_race_correct": {
+            "2024-abu-dhabi": 2,
+            "2024-azerbaijan": 2,
+            "2024-dutch": 2,
+            "2024-italian": 2,
+            "2024-las-vegas": 2,
+            "2024-mexico-city": 2,
+            "2024-qatar": 1,
+            "2024-sao-paulo": 0,
+            "2024-singapore": 2,
+            "2024-united-states": 2
+          },
+          "precision_at_3": 0.5666666666666667,
+          "recall_at_3": 0.5666666666666667,
+          "f1_at_3": 0.5666666666666667
+        }
+      }
+    },
+    "source_manifest_sha256": "624e9f14caa5b326e979b106e974271589e20253f8f8f4e75882435577f9c9a0"
+  },
+  "lap": {
+    "schema": "academic-history-v1",
+    "rows": 7053,
+    "features": [
+      "circuit",
+      "compound",
+      "tyre_age_laps",
+      "track_temperature_c"
+    ],
+    "groups": {
+      "train": [
+        "2023-bahrain",
+        "2023-saudi-arabian",
+        "2023-australian",
+        "2023-azerbaijan",
+        "2023-miami",
+        "2023-monaco",
+        "2023-spanish",
+        "2023-austrian",
+        "2023-british",
+        "2023-hungarian",
+        "2023-italian",
+        "2023-singapore",
+        "2023-japanese",
+        "2023-qatar",
+        "2023-united-states",
+        "2023-mexico-city",
+        "2023-sao-paulo",
+        "2023-las-vegas",
+        "2023-abu-dhabi"
+      ],
+      "validation": [
+        "2024-bahrain",
+        "2024-saudi-arabian",
+        "2024-australian",
+        "2024-japanese",
+        "2024-chinese",
+        "2024-miami",
+        "2024-emilia-romagna",
+        "2024-monaco",
+        "2024-canadian",
+        "2024-spanish",
+        "2024-austrian",
+        "2024-hungarian"
+      ],
+      "test": [
+        "2024-italian",
+        "2024-azerbaijan",
+        "2024-singapore",
+        "2024-united-states",
+        "2024-mexico-city",
+        "2024-sao-paulo",
+        "2024-las-vegas",
+        "2024-qatar",
+        "2024-abu-dhabi"
+      ]
+    },
+    "missing_counts": {
+      "circuit": 0,
+      "compound": 0,
+      "tyre_age_laps": 0,
+      "track_temperature_c": 0
+    },
+    "tuning": {
+      "quadratic_age": true,
+      "candidates": [
+        {
+          "quadratic_age": false,
+          "n": 871,
+          "mae": 1.5024684346518038,
+          "rmse": 1.8067495576117232,
+          "r2": 0.9655293253136378,
+          "median_ae": 1.4020951723127837,
+          "bias": 0.8403506766226824
+        },
+        {
+          "quadratic_age": true,
+          "n": 871,
+          "mae": 1.483065446540885,
+          "rmse": 1.7879470930754497,
+          "r2": 0.966243050290127,
+          "median_ae": 1.3446871928755968,
+          "bias": 0.8282033341694515
+        }
+      ]
+    },
+    "metrics": {
+      "validation": {
+        "supported_circuit_lr": {
+          "n": 871,
+          "mae": 1.483065446540885,
+          "rmse": 1.7879470930754497,
+          "r2": 0.966243050290127,
+          "median_ae": 1.3446871928755968,
+          "bias": 0.8282033341694515
+        },
+        "supported_train_circuit_mean": {
+          "n": 871,
+          "mae": 1.6378800595086858,
+          "rmse": 1.9010331283797837,
+          "r2": 0.9618378143389943,
+          "median_ae": 1.5610880829067355,
+          "bias": 0.337300077049993
+        },
+        "supported_train_global_mean": {
+          "n": 871,
+          "mae": 9.678451657487843,
+          "rmse": 10.598091205276477,
+          "r2": -0.18606686990256316,
+          "median_ae": 8.002851141080924,
+          "bias": 4.197663210243984
+        },
+        "unseen_circuits": [
+          "Imola",
+          "Montreal",
+          "Shanghai"
+        ],
+        "unseen_laps": 344,
+        "unseen_train_global_mean": {
+          "n": 344,
+          "mae": 11.541749800974255,
+          "rmse": 12.092113707921685,
+          "r2": -0.008094789129377444,
+          "median_ae": 11.2305,
+          "bias": -1.083563350383254
+        },
+        "absolute_error_p90_s": 2.925666740577043,
+        "by_circuit": {
+          "Catalunya": {
+            "n": 78,
+            "mae": 1.1294542596969932,
+            "rmse": 1.4956680465369878,
+            "r2": -0.04217174022942438,
+            "median_ae": 0.8126294717273836,
+            "bias": -1.0528466059871049
+          },
+          "Hungaroring": {
+            "n": 69,
+            "mae": 1.778672810825422,
+            "rmse": 1.9041892981133772,
+            "r2": -5.940252069172539,
+            "median_ae": 1.8363342250008685,
+            "bias": 1.778672810825422
+          },
+          "Jeddah": {
+            "n": 79,
+            "mae": 0.9046537331689045,
+            "rmse": 1.0769715033327065,
+            "r2": 0.4277168883520228,
+            "median_ae": 0.8412874130206944,
+            "bias": 0.2717878498356252
+          },
+          "Melbourne": {
+            "n": 89,
+            "mae": 1.5535420932871447,
+            "rmse": 1.8211503214612945,
+            "r2": -1.725174823191395,
+            "median_ae": 1.5145484804620537,
+            "bias": 1.4031523379947224
+          },
+          "Miami": {
+            "n": 138,
+            "mae": 1.1121418722579497,
+            "rmse": 1.418288567750801,
+            "r2": 0.06712747458653301,
+            "median_ae": 0.8683156666684653,
+            "bias": -0.8589086376624233
+          },
+          "Monte Carlo": {
+            "n": 95,
+            "mae": 1.7998195880637637,
+            "rmse": 1.99635107320242,
+            "r2": -3.832436712852549,
+            "median_ae": 1.9513491060707366,
+            "bias": 1.644267554836378
+          },
+          "Sakhir": {
+            "n": 61,
+            "mae": 2.391892728472761,
+            "rmse": 2.6115136005099355,
+            "r2": -2.92978945264048,
+            "median_ae": 2.542675360493959,
+            "bias": 2.3582891812267173
+          },
+          "Spielberg": {
+            "n": 173,
+            "mae": 1.360685081551959,
+            "rmse": 1.5727569799529595,
+            "r2": -0.7591865374238975,
+            "median_ae": 1.3303842649290658,
+            "bias": 1.2038842660084685
+          },
+          "Suzuka": {
+            "n": 89,
+            "mae": 1.8587510306506732,
+            "rmse": 2.3046988973588567,
+            "r2": -0.1514546809708559,
+            "median_ae": 1.8919844779110946,
+            "bias": 1.6247558806376545
+          }
+        },
+        "by_compound": {
+          "HARD": {
+            "n": 212,
+            "mae": 1.4677667561298184,
+            "rmse": 1.722695173686191,
+            "r2": 0.9778421499177542,
+            "median_ae": 1.3810748688567074,
+            "bias": 0.42846665479739765
+          },
+          "MEDIUM": {
+            "n": 193,
+            "mae": 1.3733843692914458,
+            "rmse": 1.7478944391096118,
+            "r2": 0.9686035552192838,
+            "median_ae": 1.1444324101678802,
+            "bias": 0.695163114378362
+          },
+          "SOFT": {
+            "n": 466,
+            "mae": 1.5354512196659664,
+            "rmse": 1.8329275534596852,
+            "r2": 0.9538495437270004,
+            "median_ae": 1.4458618309459226,
+            "bias": 1.0651581377028327
+          }
+        }
+      },
+      "test": {
+        "supported_circuit_lr": {
+          "n": 983,
+          "mae": 2.7210982615082067,
+          "rmse": 3.524646431861193,
+          "r2": 0.8431199201658671,
+          "median_ae": 2.126383857210115,
+          "bias": 2.4894847458960148
+        },
+        "supported_train_circuit_mean": {
+          "n": 983,
+          "mae": 2.4376729109700768,
+          "rmse": 3.0311390678942898,
+          "r2": 0.8839758461710358,
+          "median_ae": 2.1424999999999983,
+          "bias": 2.2833667064737195
+        },
+        "supported_train_global_mean": {
+          "n": 983,
+          "mae": 7.256749462332632,
+          "rmse": 8.925553940132609,
+          "r2": -0.006020992829434357,
+          "median_ae": 7.206851141080932,
+          "bias": -0.690503226533625
+        },
+        "unseen_circuits": [],
+        "unseen_laps": 0,
+        "unseen_train_global_mean": null,
+        "absolute_error_p90_s": 6.599184031527637,
+        "by_circuit": {
+          "Austin": {
+            "n": 175,
+            "mae": 2.747055531814288,
+            "rmse": 3.061002891089209,
+            "r2": -2.490278317071229,
+            "median_ae": 2.6842094766122244,
+            "bias": 2.6710002165434634
+          },
+          "Baku": {
+            "n": 29,
+            "mae": 1.183611363341834,
+            "rmse": 1.5096734638566307,
+            "r2": -0.2660272751655586,
+            "median_ae": 1.1106166224458462,
+            "bias": 0.6643424946997963
+          },
+          "Interlagos": {
+            "n": 180,
+            "mae": 1.0034719652219652,
+            "rmse": 1.2253295355591904,
+            "r2": 0.15869813529079702,
+            "median_ae": 0.9511303285921571,
+            "bias": 0.46278864586553964
+          },
+          "Las Vegas": {
+            "n": 46,
+            "mae": 1.3001743279467775,
+            "rmse": 1.5677728671680005,
+            "r2": -0.08086541461296615,
+            "median_ae": 1.1414649159350958,
+            "bias": 0.5479130160311493
+          },
+          "Lusail": {
+            "n": 175,
+            "mae": 6.735910019946467,
+            "rmse": 6.844582475205141,
+            "r2": -28.935952542972696,
+            "median_ae": 6.745005316878093,
+            "bias": 6.735910019946467
+          },
+          "Mexico City": {
+            "n": 112,
+            "mae": 2.753285747101477,
+            "rmse": 2.9478424895706734,
+            "r2": -4.173395630671084,
+            "median_ae": 2.8638135486842557,
+            "bias": 2.753285747101477
+          },
+          "Monza": {
+            "n": 101,
+            "mae": 1.0617916012397381,
+            "rmse": 1.2950804723485025,
+            "r2": 0.34965258535355204,
+            "median_ae": 0.9127838341048289,
+            "bias": 0.46580201271838967
+          },
+          "Singapore": {
+            "n": 79,
+            "mae": 2.3302576847660275,
+            "rmse": 2.5288037712906752,
+            "r2": -2.7659521926744235,
+            "median_ae": 2.3840762650347784,
+            "bias": 2.2426277678392736
+          },
+          "Yas Marina Circuit": {
+            "n": 86,
+            "mae": 1.6379488912200155,
+            "rmse": 1.793127339751857,
+            "r2": -3.778571694362814,
+            "median_ae": 1.7002130592306557,
+            "bias": 1.6348921612941334
+          }
+        },
+        "by_compound": {
+          "HARD": {
+            "n": 180,
+            "mae": 3.454183246559676,
+            "rmse": 4.003032601869165,
+            "r2": 0.4009454771900396,
+            "median_ae": 3.116735504908867,
+            "bias": 3.4084048209717355
+          },
+          "MEDIUM": {
+            "n": 391,
+            "mae": 3.1892081158621983,
+            "rmse": 4.15210877693146,
+            "r2": 0.6668885323907172,
+            "median_ae": 2.242046269319914,
+            "bias": 2.996941183834611
+          },
+          "SOFT": {
+            "n": 412,
+            "mae": 1.9565685276206457,
+            "rmse": 2.5056866213151268,
+            "r2": 0.9171541698014521,
+            "median_ae": 1.6196901654234637,
+            "bias": 1.6064238702949933
+          }
+        }
+      }
+    },
+    "source_manifest_sha256": "624e9f14caa5b326e979b106e974271589e20253f8f8f4e75882435577f9c9a0"
+  }
+}

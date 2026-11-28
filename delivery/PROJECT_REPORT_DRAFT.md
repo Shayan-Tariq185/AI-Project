@@ -1,29 +1,106 @@
-# AI2002 F1 Race Prediction and Analytics Dashboard — Project Report Draft
+# AI2002 F1 Race Prediction and Analytics Dashboard
 
-## Problem and objectives
+Final project report · 28 November 2026 · APEX
 
-The project explores whether pre-race qualifying information can support podium picks and whether practice-session information can support lap-time estimation. It also delivers an interactive Streamlit dashboard that makes the task, model state and limitations visible. The project brief/rubric was not available in the repository, so this draft reflects implemented contracts and evidence rather than assumed grading requirements.
+## Objectives and scope
 
-## Data and preparation
+We built two supervised learning workflows for Formula 1. A Random Forest ranks race entrants for three unordered podium picks after qualifying or after the grid is known. Linear Regression estimates the duration of a clean dry practice flying lap from four predictors. APEX exposes both workflows through Streamlit and retains the earlier synthetic demonstrations and gated production integration.
 
-The podium experiment uses 12 completed 2024 Grand Prix weekends: 239 driver-race rows and 36 podium-positive labels. Qualifying classifications and race podiums are cross-checked against official FIA documents whose PDF digests are recorded in `modelling/data/handoffs_2024/audit/fia_document_index.csv`. Qualifying features and podium labels remain separate tables, joined by race and driver identity. Unclassified entrants retain a missing qualifying rank and receive a separate indicator for model use. There are no imputed practice or weather features.
+We found no official course brief or rubric in the checkout. The evaluation follows the project requirements and modelling contracts in the repository. The intended production release remains a separate approval process.
 
-The FIA PDF preparation command downloads only indexed qualifying and race documents, checks exact SHA-256 values and extracts layout text to an external user cache. It does not confer historical point-in-time availability or approval. Lap candidates remain quarantined; the available evidence is insufficient to certify historical lap-start feature availability, all valid targets, stint/tyre-age state and clean-lap eligibility together.
+## Architecture and model flow
 
-## Algorithms and evaluation
+![Architecture diagram](architecture.png)
 
-The actual podium estimator is `sklearn.ensemble.RandomForestClassifier` with 200 trees, depth 4, minimum leaf size 3, seed 42 and one worker. Its only inputs are qualifying position and an explicit unclassified indicator. It excludes grids, final positions and all target/outcome fields. The chronology-preserving split assigns 7 weekends to train, 2 to validation and 3 to held-out test. Model parameters are fixed; the test set was not used for tuning. Final fitting uses train plus validation, excluding test weekends.
+Public archives supply qualifying, practice laps and session weather. The Formula 1 official starting-grid archive supplies grid positions and notes. Race classifications contribute the podium label only. The build verifies source integrity, creates stage-specific inputs, partitions entire weekends, fits preprocessing and estimators on 2023, selects using early 2024, and scores late 2024. Hash-checked local packages feed the experimental pages. M1’s synthetic demo functions and the Contract v2 integration bridge are separate paths.
 
-Previously measured held-out results are 1.6667 correct podium picks out of three per race, equal to the qualifying top-three baseline (also 1.6667); average precision is 0.7056 and Brier score is 0.07864. There were no exact 3/3 weekends. These results are retrospective development metrics, not proof of a deployable forecast or superiority. Saved-estimator parity was checked on held-out rows as documented in `modelling/EXPERIMENTAL_WORKING_APP_REPORT.md`.
+## Data, schema and preprocessing
 
-No real lap-time LinearRegression has been fit or evaluated. Existing lap UI estimates are explicitly demo-only; no lap regression metrics are claimed.
+| Workflow | IDs and timing | Inputs | Target and rows |
+|---|---|---|---|
+| Post-qualifying | Weekend and qualifying entrant, after normal qualifying | Qualifying rank and gap, preceding normal practice pace gap, practice and qualifying air temperature, track temperature and rainfall | Top-three race classification; 919 entrant rows, 46 weekends |
+| Post-grid | Same weekend and official start roster | Post-qualifying inputs plus numeric slot and explicit pit-lane flag | Top-three race classification; 918 entrant rows, 46 weekends |
+| Practice-lap regression | Weekend, session, driver and lap key | Circuit, dry compound, tyre age at lap start and observed track temperature | Lap duration in seconds; 4,126 fast eligible practice laps, 40 weekends |
 
-## Application and testing
+The post-qualifying model uses the final normal practice ending before qualifying, plus qualifying classification and weather bounded to the qualifying session. Practice data alone would be available earlier, so the persisted post-qualifying schema does not support a pre-qualifying forecast. The post-grid model uses the standalone official grid table and named pit-lane notes. Thirty-four pit starters have a null slot and a binary indicator. Archived sources capture event observations but do not attest historical publication times or all revisions.
 
-Streamlit retains the M1 demo forecast, archive and lap estimator. An independent historical experimental podium workspace uses the saved development RF and supports historical replay or user-provided qualifying order. It keeps actual results separate from inference inputs, labels non-held-out versus held-out replays, and errors if the experimental artifact cannot be loaded. The approved production bridge continues to discover only approved Contract v2 artifacts and needs reviewed context.
+There are 12 missing qualifying positions and gaps and 43 missing practice gaps at each podium stage. The RF pipeline learns median values and adds missingness indicators from training. It processes pit-lane entrants explicitly. Identities and target fields are excluded from the estimator input columns. Race labels remain in separate tables.
 
-The actual tests run for this delivery and their results are listed in the root `FINAL_SUBMISSION_CHECKLIST.md`; test commands are in README. The environment lacked the `pypdf` dependency at final validation, which prevents the newly documented source-download/rebuild path from being executed in this checkout until dependencies are installed. Do not interpret the previously saved ignored artifact as evidence of fresh-checkout reproducibility.
+The original M2 lap handoff logged 2,116 candidates and 216 boundary exceptions, yielding 1,900 retained candidates under a production quarantine. The academic cohort uses a separate public timing snapshot with archived pit-in, pit-out, deletion, accuracy and track-status observations. We require unique timed laps with three positive sectors, valid boundaries, clear track status, no pit markers, no recorded deletion and a consistent adjacent-lap tyre history. The selected age preserves prior use of the tyre set. Dry weather is selected at or before lap start, from the same session and within 300 seconds. A 107% session pace cutoff flags 2,927 of 7,053 eligible rows for review and leaves 4,126 for modelling. It defines the retrospective target cohort. The cutoff never enters inference or the held-out circuit baselines.
 
-## Limitations and conclusion
+The academic LR uses four supportable input concepts in place of the full thirteen-feature Contract v2 path. Driver, rolling pace and other context would require stronger historical guarantees and join coverage. The academic contract documents precise fields and joins. [Academic feature contracts](../modelling/HISTORICAL_EXPERIMENTS.md)
 
-The project has a genuine, runnable historical RF inference route after artifact rebuild, alongside demo pages. It is not a live upcoming-race service and has no approved production model. Strict Contract v2 gates remain fail-closed because historical feature publication/roster availability attestations and dated review are absent. Real lap regression remains incomplete because the candidate rows do not jointly prove feature timing and valid target/clean-lap provenance. The next milestone is to complete a clean checkout rebuild and presentation, then obtain only the specific missing evidence/owner approvals required for any production stage.
+## Algorithms and split
+
+| Workflow | Train (2023) | Validation (early 2024) | Test (late 2024) |
+|---|---|---|---|
+| Each Random Forest | 22 weekends | 14 weekends | 10 weekends |
+| Linear Regression | 19 weekends / 1,928 laps | 12 weekends / 1,215 laps | 9 weekends / 983 laps |
+
+Each classifier uses 300 decision trees, a fixed seed and a single worker. Validation selects depth and minimum leaf size by top-three set overlap, average precision and Brier score. On the same stage rosters and split we train rank-only comparators and score qualifying and grid top-three rules. The preserved original 12-race rank-only replay follows its independent seven/two/three protocol and averaged 1.667/3 on its own test.
+
+The lap pipeline one-hot encodes circuit and compound and scales numeric inputs on training. Ordinary least squares fits the coefficients. Validation on known circuits selects a quadratic age basis over a linear age basis. Montreal, Shanghai and Imola contribute 344 unseen-circuit validation laps. The circuit model abstains on those; the training-global-mean comparator is scored separately. All test laps are from nine repeated circuits. The held-out circuit baseline uses only 2023 lap durations.
+
+## Held-out podium evaluation
+
+| Stage or comparator | Hits / race | Exact three | AP | Brier | Precision / recall / F1 at 3 |
+|---|---|---|---|---|---|
+| Post-qualifying RF | 1.80 | 10% | 0.5955 | 0.08219 | 0.600 / 0.600 / 0.600 |
+| Matched qualifying-rank RF, post-qualifying | 1.70 | 0% | 0.5977 | 0.08151 | 0.567 / 0.567 / 0.567 |
+| Post-grid RF | 1.80 | 10% | 0.6184 | 0.08041 | 0.600 / 0.600 / 0.600 |
+| Matched qualifying-rank RF, post-grid | 1.70 | 0% | 0.5977 | 0.08144 | 0.567 / 0.567 / 0.567 |
+| Qualifying and grid rules, where applicable | 1.70 | 0% | — | — | 0.567 / 0.567 / 0.567 |
+
+Each model selects exactly three drivers. The richer models each match one more driver across the ten test races. Post-qualifying AP and Brier are slightly worse than rank-only, while post-grid is slightly better on both. This is a small retrospective sample with uncalibrated scores and mixed evidence for a general improvement. Per-race results and predictions are exported alongside each artifact.
+
+## Held-out lap evaluation
+
+| Estimator | MAE (s) | RMSE (s) | R² | Median absolute error (s) | Bias, predicted − actual (s) |
+|---|---|---|---|---|---|
+| Linear Regression | 2.721 | 3.525 | 0.843 | 2.126 | +2.489 |
+| Training circuit mean | 2.438 | 3.031 | 0.884 | 2.142 | +2.283 |
+| Training global mean | 7.257 | 8.926 | −0.006 | 7.207 | −0.691 |
+
+Regression improves on the global mean and trails the circuit mean on MAE, RMSE and R². It tends to overpredict durations. Pooled test absolute error at the 90th percentile is 6.60 seconds. This empirical error context is shown in the app. It does not establish an individual prediction interval.
+
+| Compound | Test laps | MAE (s) | RMSE (s) | Bias (s) |
+|---|---|---|---|---|
+| HARD | 180 | 3.45 | 4.00 | +3.41 |
+| MEDIUM | 391 | 3.19 | 4.15 | +3.00 |
+| SOFT | 412 | 1.96 | 2.51 | +1.61 |
+
+| Circuit | Laps | MAE (s) |
+|---|---|---|
+| Austin | 175 | 2.75 |
+| Baku | 29 | 1.18 |
+| Interlagos | 180 | 1.00 |
+| Las Vegas | 46 | 1.30 |
+| Lusail | 175 | 6.74 |
+| Mexico City | 112 | 2.75 |
+| Monza | 101 | 1.06 |
+| Singapore | 79 | 2.33 |
+| Yas Marina Circuit | 86 | 1.64 |
+
+## Dashboard and acceptance
+
+![Random Forest podium replay in APEX](screenshots/podium.png)
+
+Users select a historical weekend and stage, edit pace, weather or eligible grid data and run prediction. Driver identities stay fixed to the historical roster. The actual podium is disclosed after inference. Artifact failures surface in the page without substituted predictions.
+
+![Practice-lap inference in APEX](screenshots/lap.png)
+
+Users select a supported circuit/compound and provide tyre age and temperature within observed marginal bounds. Results display in seconds and mm:ss.sss. Qualifying and race laps, wet conditions and unseen circuit layouts are outside this model’s evaluated scope.
+
+Acceptance covered the original dashboard and gates, actual model inference in Streamlit AppTest, hash tamper rejection, whole-weekend chronology, the M2 validator and M3 adapter/model tests. The acceptance record lists exact runs and clean-build evidence. [Final two-model acceptance](FINAL_TWO_MODEL_ACCEPTANCE.md)
+
+## Limitations and submission
+
+The new cache contains 2023–2024 data from public historical endpoints. It represents a fixed snapshot with observed times and digest-verified retrieval, plus official archived grid tables. Contract v2 requires reviewed source publication times, roster and identity anchors and approvals. These conditions remain outstanding. Drivers, circuit surfaces, car development and weather can change across seasons. The lap results are conditional on a clean, fast and dry completed lap. Fuel load, driver effects and track evolution are unmodelled.
+
+The source snapshot, code, saved model paths, recorded test predictions and build commands support offline inference after dependency installation. The submission includes an editable report, slides and a five-minute demo script. Confirm the required upload format with the course team.
+
+## Source references
+
+- F1Archive public API, session timing, weather, qualifying, and classification records. [API reference](https://f1archive.org/api/docs)
+- Formula 1 official historical starting grids, linked from the results index. [2023 index](https://www.formula1.com/en/results/2023/races) · [2024 index](https://www.formula1.com/en/results/2024/races)
+- OpenF1 data definitions used by the original M2 handoff. [OpenF1 documentation](https://openf1.org/docs/)

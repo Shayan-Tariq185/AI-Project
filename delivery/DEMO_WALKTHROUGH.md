@@ -1,19 +1,14 @@
-# Five-Minute Classroom Demonstration
+# Five-minute team demo
 
-## Before class
+Before presenting, run the Windows setup in [README](../README.md), build and verify the academic artifacts, start Streamlit, and open the slide deck. Leave the dashboard on Integration status. The demo uses checked-in history once the artifacts exist.
 
-1. Install Python 3.11+ dependencies as shown in README.
-2. Rebuild the RF artifact from the checked-in race tables and hash-verified FIA PDFs. Public FIA access is needed the first time; the verified user cache can then be reused.
-3. Launch `python -m streamlit run app.py` and open `http://localhost:8501`.
-4. Confirm the navigation includes M1's forecast/archive/lap and Integration status pages plus **Experimental podium replay**.
+| Time | Speaker | Click order and speaking points |
+|---|---|---|
+| 0:00–0:40 | M1 · Interface | Slides 1–2. Show **Integration status**. Name the two prediction tasks. Explain that the existing forecast, archive and lap estimator are demos, and that Contract v2 gates require approval. |
+| 0:40–1:30 | M2 · Data | Slide 3. Explain the 46 weekends, grouped chronology, official grid and named pit-lane notes, session-bounded weather, and separate labels. Explain why post-qualifying omits the grid. |
+| 1:30–2:30 | M1 · Interface | Switch to browser → **Experimental podium stages** → **Post-qualifying** → **2024-dutch** → **Predict experimental podium** → **Driver scores and archived actual podium**. Explain unordered picks and retrospectively revealed labels. Switch stage to **Post-grid**, keep or reselect **2024-dutch**, point to `pit_lane` and the blank slot, then predict again. |
+| 2:30–3:25 | M3 · Modelling | Slides 3 and 5. Each richer RF scored 1.80/3 vs 1.70/3 on ten races. AP/Brier changes were mixed across stages. LR used dry, clean timing, tyres and weather. State 2.72 s MAE vs 2.44 s from the training circuit mean. |
+| 3:25–4:30 | M3 · Modelling | Browser → **Experimental lap regression** → circuit **Monza** → choose **SOFT** → set age to **4** and leave the default temperature → **Predict experimental lap time**. Read the seconds and mm:ss.sss outputs and explain the pooled held-out error context. Use **Lap-time estimator** briefly to show the separately labeled demo formula. |
+| 4:30–5:00 | M2 · Data | Slide 7. Show that both packages rebuild from the checked-in snapshot. State that archived publication timing, release review and course submission format remain open. |
 
-## Live sequence
-
-1. **0:00–0:45 — Scope:** Open the app. Point out that the forecast/archive/lap pages remain demo-only and that no production artifact is approved.
-2. **0:45–1:30 — Model facts:** Open Experimental podium replay. Show the explicit warning, features (qualifying position + unclassified flag), 7/2/3 chronological race split, and held-out metrics.
-3. **1:30–2:45 — Held-out prediction:** Select one of the three held-out races and run it. Show model-generated probabilities and top-three picks, then separately open the post-prediction comparison for actual podium and qualifying baseline.
-4. **2:45–3:30 — Honest comparison:** Explain that held-out RF picks average 1.6667 correct per race, tied with qualifying top three, with AP 0.7056 and Brier 0.07864. This small experiment does not show superiority.
-5. **3:30–4:15 — Interactive input:** Enter a small valid qualifying CSV (unique drivers/ranks, at least three classified drivers) and run an explicitly hypothetical prediction. Mention that this path cannot verify a complete real roster or cutoff.
-6. **4:15–5:00 — Lap and release boundary:** Open the lap estimator and identify it as a demo, not a trained LR. Close by explaining why the draft lap set remains quarantined and what evidence is needed before production release.
-
-If the ignored development artifact is absent on a clean checkout, follow the RF rebuild steps in README before presenting. Do not use any prediction as an official forecast.
+If live screen sharing fails, use slides 4 and 6, which show captured inference from the fitted artifacts. The original rank-only replay is optional and requires its separate FIA evidence setup.
