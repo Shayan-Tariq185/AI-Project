@@ -256,3 +256,80 @@ def test_packet_forecast_apptest(packages, monkeypatch, tmp_path):
     assert app.subheader[0].value == "Test-only event"
     assert any("Experimental pre-race snapshot" in item.value for item in app.info)
     assert any("Experimental podium pick" in item.proto.body for item in app.get("html"))
+
+def test_provider_sealed_prospective_and_revised_result(packages, tmp_path, monkeypatch):
+    import json
+    from f1_dashboard import event_records
+    from f1_dashboard.contracts import utc
+    from f1_dashboard.event_sources import PublicSources, canonical, digest, publish
+
+    sources = PublicSources(tmp_path)
+    packet = event_packet("post_grid")
+    packet["race"]["race_id"] = "test-only"
+    stamp = "2025-02-02T11:30:00Z"
+
+    def capture(url, value, fetched=stamp):
+        from f1_dashboard.event_sources import Capture
+
+        data = canonical(value)
+        sha = digest(data)
+        response = Capture(url, fetched, sha, "application/json", data)
+        r = response.reference
+        publish(tmp_path / "sha256" / sha, data)
+        publish(sources._directory(url) / (digest(canonical(r)) + ".json"), canonical(r))
+        return response
+
+    for section, evidence in packet["sources"].items():
+        ref = capture(evidence["url"], {"fixture_only": section})
+        evidence.update(capture=ref.reference, companions=[])
+    late = packet["sources"]["roster"]["capture"].copy()
+    late["fetched_utc"] = "2025-02-03T12:00:00Z"
+    from copy import deepcopy
+    bad = deepcopy(packet)
+    bad["sources"]["roster"]["capture"] = late
+    with pytest.raises(ValueError, match="unavailable by cutoff"):
+        event_records.seal_prospective(bad, sources, model_dir=packages)
+    with pytest.raises(ValueError, match="Offline"):
+        event_records.seal_prospective(packet, PublicSources(tmp_path, offline=True), model_dir=packages)
+    path, envelope = event_records.seal_prospective(packet, sources, model_dir=packages)
+    assert event_records.seal_prospective(packet, sources, model_dir=packages)[0] == path
+    assert event_records.read_forecast(path, sources) == envelope
+    assert event_records.performance(sources)["pending"][0]["stage"] == "post_grid"
+    original = path.read_bytes()
+    result_store = tmp_path / "results" / "test-only"
+    for edition, winner in ((2, 1), (3, 8)):
+        published = f"2099-12-03T1{edition + 3}:00:00Z"
+        when = "2099-12-03T18:00:00Z"
+        refs = [capture(f"https://www.fia.com/test-only/edition-{edition}/{i}", {"i": i}, when).reference
+                for i in range(3)]
+        podium = [winner, 2, 3]
+        actual = [{"driver_number": n, "position": podium.index(n) + 1 if n in podium else None,
+                   "status": "CLASSIFIED" if n in podium else "DNF"} for n in range(1, 21)]
+        doc = {"number": edition, "published_utc": published}
+        name = digest(canonical({"document": doc, "pdf": refs[1]["sha256"], "rows": actual}))
+        record = {"schema": "apex-official-result-v1", "race": packet["race"], "rows": actual,
+                  "reconciled_utc": when, "document": doc, "edition": name, "sources": refs}
+        event_records._save_sealed(result_store / (name + ".json"), record)
+    perf = event_records.performance(sources)
+    assert perf["scores"][0]["result_edition"] == name
+    assert perf["aggregate"]["post_grid"]["events"] == 1
+    assert len(list(result_store.glob("*.json"))) == 2 and path.read_bytes() == original
+    ruined = json.loads(original)
+    ruined["record"]["forecast"]["picks"][0] = "20"
+    path.write_text(json.dumps(ruined))
+    assert "hash mismatch" in event_records.performance(sources)["errors"][0]
+
+
+def test_public_provider_view_without_live_service(monkeypatch):
+    from f1_dashboard import event_page
+
+    def status_fixture(sources, event, now):
+        assert event == "qatar"
+        return {"qualifying": "Awaiting published final qualifying"}
+
+    monkeypatch.setattr(event_page, "status_for", status_fixture)
+    app = AppTest.from_file(str(ROOT / "app.py"), default_timeout=30).run()
+    app.selectbox(key="forecast_mode").select("Public event ingestion").run()
+    next(b for b in app.button if b.label == "Check provider availability").click().run()
+    assert not app.exception and not app.error
+    assert any("Awaiting published final qualifying" in str(item.value) for item in app.json)

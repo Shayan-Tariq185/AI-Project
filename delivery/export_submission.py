@@ -41,7 +41,7 @@ def architecture():
         (926, 125, 1301, 260, "Persisted sklearn pipelines\nTwo Random Forest stages\nPractice Linear Regression"),
         (48, 365, 423, 500, "Synthetic demo workspace\nForecast, archive and lap\nIllustrative computations"),
         (487, 365, 862, 500, "Contract v2 gates\nEvidence and approvals\nRelease pending"),
-        (926, 365, 1301, 500, "Experimental Streamlit\nReplay and event packets\nHash-checked inference"),
+        (926, 365, 1301, 500, "Experimental Streamlit\nReplay and public sources\nHash-linked event evidence"),
     ]
     for left, top, right, bottom, contents in boxes:
         draw.rounded_rectangle((left, top, right, bottom), radius=15, fill="#13253d")
@@ -118,7 +118,9 @@ def report():
         elif line.startswith("# "):
             document.add_heading(plain(line[2:]), level=0)
         elif line.startswith("## "):
-            document.add_heading(plain(line[3:]), level=1)
+            heading = document.add_heading(plain(line[3:]), level=1)
+            if line == "## Dashboard and acceptance":
+                heading.paragraph_format.page_break_before = True
         elif line.startswith("- "):
             document.add_paragraph(plain(line[2:]), style="List Bullet")
         else:

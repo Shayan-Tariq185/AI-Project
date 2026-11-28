@@ -7,3 +7,5 @@ __pycache__/
 .env.*
 data/saved_forecasts/
 *.log
+data/event_evidence/
+delivery/submission-staging/

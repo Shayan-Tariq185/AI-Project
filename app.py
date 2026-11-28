@@ -23,7 +23,16 @@ if page == "Podium forecast":
     ui.hero("01 / RACE FORECAST", "Read the race.", "Call the podium.",
             "Qualifying pace. Session weather. Starting grid. Explore the three-driver podium set, in any finishing order.")
     mode = st.selectbox("Forecast input mode", ["Synthetic demo", "Source-backed upcoming packet",
-                                               "User-entered RF scenario"], key="forecast_mode")
+                                               "User-entered RF scenario", "Public event ingestion"], key="forecast_mode")
+    if mode == "Public event ingestion":
+        try:
+            from f1_dashboard import event_page
+        except ImportError:
+            st.error("Install requirements-models.txt to enable public event ingestion.")
+        else:
+            event_page.render(st)
+        ui.footer(experimental=True, packet=True)
+        st.stop()
     if mode != "Synthetic demo":
         try:
             from f1_dashboard import forecast_page
@@ -131,6 +140,12 @@ elif page == "Forecast archive":
                        file_name=f"{record['forecast_id']}.json", mime="application/json")
     with st.expander("Saved input snapshot"):
         st.json(record["input_snapshot"])
+    try:
+        from f1_dashboard import event_page
+    except ImportError:
+        pass
+    else:
+        event_page.render_results(st)
 
 elif page == "Integration status":
     ui.hero("04 / TEAM GARAGE", "Built to connect.", "Ready for handoff.",

@@ -48,16 +48,41 @@ def _evidence(sources, required, cutoff):
     _fields(sources, required, "Source evidence")
     observed = {}
     for section, record in sources.items():
-        _fields(record, {"url", "observed_through_utc", "published_utc"}, section)
+        basic = {"url", "observed_through_utc", "published_utc"}
+        captured = isinstance(record, dict) and "capture" in record
+        _fields(record, basic | ({"capture", "companions"} if captured else set()), section)
         source_url(record["url"], official=section in {"schedule", "grid"})
-        observed[section] = _timestamp(record["observed_through_utc"])
-        if not observed[section] <= _timestamp(record["published_utc"]) <= cutoff:
-            raise ValueError(f"{section} evidence must be observed and published by the cutoff.")
-    if observed["qualifying_weather"] > observed["qualifying"]:
+        observation = record["observed_through_utc"]
+        observed[section] = _timestamp(observation) if observation is not None or not captured else None
+        publication = record["published_utc"]
+        if not captured:
+            if not observed[section] <= _timestamp(publication) <= cutoff:
+                raise ValueError(f"{section} evidence must be observed and published by the cutoff.")
+            continue
+        capture = record["capture"]
+        if record["url"] != capture["url"] or not isinstance(record["companions"], list):
+            raise ValueError(f"{section} capture identity or companion references are invalid.")
+        for reference in [capture, *record["companions"]]:
+            _fields(reference, {"url", "fetched_utc", "sha256", "content_type"}, "Capture reference")
+            source_url(reference["url"])
+            sha = reference["sha256"]
+            if (not isinstance(sha, str) or len(sha) != 64 or
+                    any(c not in "0123456789abcdef" for c in sha) or _timestamp(reference["fetched_utc"]) > cutoff):
+                raise ValueError(f"{section} capture was unavailable by cutoff or has invalid integrity.")
+        fetched = _timestamp(capture["fetched_utc"])
+        published = _timestamp(publication) if publication is not None else None
+        if ((observed[section] is not None and observed[section] > (published or fetched))
+                or (published is not None and published > fetched)):
+            raise ValueError(f"{section} observation, publication and capture times conflict.")
+        if section == "qualifying_weather" and observed[section] is None:
+            raise ValueError("Qualifying weather requires documented observation times.")
+        if section in {"qualifying", "grid"} and publication is None:
+            raise ValueError(f"{section} requires an explicit official publication timestamp.")
+    if observed["qualifying"] is not None and observed["qualifying_weather"] > observed["qualifying"]:
         raise ValueError("Qualifying weather must fall within the completed qualifying evidence.")
-    if "practice" in observed and observed["practice"] >= observed["qualifying"]:
+    if observed.get("practice") is not None and observed["qualifying"] is not None and observed["practice"] >= observed["qualifying"]:
         raise ValueError("Practice evidence must precede qualifying.")
-    if "grid" in observed and observed["grid"] < observed["qualifying"]:
+    if observed.get("grid") is not None and observed["qualifying"] is not None and observed["grid"] < observed["qualifying"]:
         raise ValueError("Final grid evidence must follow qualifying.")
 
 
@@ -151,6 +176,6 @@ def compare_official_result(snapshot, result, *, now=None):
     if result["source_url"] in {record["url"] for record in snapshot["input_snapshot"]["sources"].values()}:
         raise ValueError("Supply an independent race classification source.")
     podium = result["podium"]
-    if not isinstance(podium, list) or any(type(n) is not int or not 1 <= n <= 99 for n in podium):
+    if not isinstance(podium, list) or any(type(n) is not int or not 1 <= n <= 999 for n in podium):
         raise ValueError("Supply three official driver numbers in finishing order.")
     return matched_picks(snapshot["picks"], list(map(str, podium)))

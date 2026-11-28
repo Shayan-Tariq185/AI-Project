@@ -1,5 +1,7 @@
 # APEX final content audit
 
+The [final release status](FINAL_RELEASE_STATUS.md) covers the later public-provider capture, reconciliation and submission milestone. This audit records its earlier baseline.
+
 ## Implementation milestone status
 
 **Verdict.** The retrospective workflows retain their frozen models and results. Lap eligibility now matches the test coverage reporting. The primary forecast can run a saved RF prospectively from an operator-reviewed packet. No genuine upcoming event has been run against independently verified inputs, and the production approval gates remain in place.

@@ -9,7 +9,7 @@ from modelling.historical_data import RF_FEATURES
 def podium_inputs(rows, stage):
     features = RF_FEATURES[stage]
     numbers = rows.driver_number
-    if not 18 <= len(rows) <= 22 or numbers.duplicated().any() or not (numbers.between(1, 99) & numbers.mod(1).eq(0)).all():
+    if not 18 <= len(rows) <= 22 or numbers.duplicated().any() or not (numbers.between(1, 999) & numbers.mod(1).eq(0)).all():
         raise ValueError("Provide a complete, unique supported entrant field.")
     result = rows[features].apply(pd.to_numeric, errors="raise").astype(float)
     for field in features:

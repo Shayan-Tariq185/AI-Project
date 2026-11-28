@@ -13,7 +13,7 @@ The APEX interface uses a racing-inspired dark theme, locally bundled Barlow Con
 
 ## Prototype status
 
-**No live race feed or approved production model is connected.** The synthetic forecast and fictional archive entry are still available. A separate **Experimental podium replay** runs the real saved development RandomForestClassifier on historical qualifying-rank inputs. It is clearly marked retrospective and unverified for production. The selector uses a small static calendar snapshot checked on **13 November 2026**: Las Vegas, Qatar and Abu Dhabi. Dates/start times come from the [official calendar](https://www.formula1.com/en/racing/2026) and [official local start times](https://www.formula1.com/en/latest/article/official-grand-prix-start-times-for-2026-f1-season-confirmed.2UgPfArqH76tzlOYh21jSG). Race dates are venue-local; timestamps are UTC. Refresh this fixture before a later demo. It is not a full/live calendar.
+**Public provider capture is request-driven and production inference remains unapproved.** The synthetic forecast and fictional archive entry are still available. A separate **Experimental podium replay** runs the real saved development RandomForestClassifier on historical qualifying-rank inputs. It is clearly marked retrospective and unverified for production. The selector uses a small static calendar snapshot checked on **13 November 2026**: Las Vegas, Qatar and Abu Dhabi. Dates/start times come from the [official calendar](https://www.formula1.com/en/racing/2026) and [official local start times](https://www.formula1.com/en/latest/article/official-grand-prix-start-times-for-2026-f1-season-confirmed.2UgPfArqH76tzlOYh21jSG). Race dates are venue-local; timestamps are UTC. Refresh this fixture before a later demo. It is not a full/live calendar.
 
 The forecast page starts at **Awaiting qualifying data.** Change **Demo readiness scenario** to demonstrate qualifying-ready, official-grid-ready or missing-weather states. These scenarios do not report actual readiness. Practice is optional. An illustrative heuristic selects three drivers; no calibrated probabilities or predicted finishing positions are produced. Equal-sized cards display names alphabetically, never P1/P2/P3.
 
@@ -29,6 +29,20 @@ M3's modelling code and `integration_adapter.py` are included under `modelling/`
 4. Save before race start. The local snapshot records the full packet, picks, scores, creation time, stage and SHA-256 model identity. Later, in **Forecast archive**, paste the separate FIA or Formula 1 classification packet using the same race ID, start time and driver numbers. A comparison leaves the snapshot intact.
 
 See the [event packet contract](docs/INTEGRATION.md#academic-event-packets) and [OpenF1 access documentation](https://openf1.org/docs/). Automatic live feeds, independently authenticated provenance and a real prospective event demonstration are pending.
+
+## Public-provider evidence and result reconciliation
+
+Choose **Podium forecast → Public event ingestion** to check Qatar or Abu Dhabi and request a stage explicitly. The adapter compares official Formula 1 schedule metadata with OpenF1 meeting/session IDs and Jolpica round/circuit/start data. It fetches FIA final document revisions and official classified tables for qualifying, grid and results. Series that lack a publisher timestamp remain marked capture-only. If authentication is required or evidence disagrees, the route explains the blocker.
+
+```cmd
+.venv\Scripts\python.exe -m f1_dashboard.event_cli status --event qatar
+.venv\Scripts\python.exe -m f1_dashboard.event_cli forecast --event qatar --stage post_qualifying
+.venv\Scripts\python.exe -m f1_dashboard.event_cli forecast --event qatar --stage post_grid
+.venv\Scripts\python.exe -m f1_dashboard.event_cli reconcile --event qatar
+.venv\Scripts\python.exe -m f1_dashboard.event_cli performance
+```
+
+Both call paths save only during the actual pre-race window and use the existing frozen estimator. Hash-linked local captures, forecasts and official result editions go under ignored `data/event_evidence/`. The Forecast archive shows the first eligible prediction per event/stage against the latest independently verified result edition. Manual and synthetic forecasts stay separate. The offline exercise `.venv\Scripts\python.exe -m delivery.retrospective_replay` is a static historical replay. [Evidence, access rules and runbook](docs/PUBLIC_EVENT_RELEASE.md).
 
 ## Historical academic results
 
@@ -120,4 +134,10 @@ Each member uses their own branch. Shayan runs all Git/GitHub commands. Review s
 
 ## Deployment handoff
 
-This deliverable runs locally. A hosted demo would use the `app.py` entry point and `requirements.txt`. The experimental workspaces additionally need `requirements-models.txt` and the local academic artifact build. Durable archive storage and a live provider would be separate deployment work.
+This deliverable runs locally. A hosted demo would use the `app.py` entry point and `requirements.txt`. The experimental workspaces additionally need `requirements-models.txt` and the local academic artifact build. A hosted deployment would need persistent storage for the local evidence archive.
+
+## Source-only submission
+
+`delivery\setup_models.cmd` installs the pinned environment, rebuilds the three offline academic packages and checks prediction parity. Start the app from CMD with `.venv\Scripts\python.exe -m streamlit run app.py --server.address 127.0.0.1`, then open `http://127.0.0.1:8501`.
+
+From the repository, `.venv\Scripts\python.exe delivery\prepare_submission.py delivery\submission-staging` creates a fresh source-only staging tree. Run the same command with `--verify` to check its file inventory. The [release manifest](delivery/SUBMISSION_MANIFEST.json) records the original package hashes. Course instructions and IDs still need confirmation before upload. [Final release status](delivery/FINAL_RELEASE_STATUS.md).

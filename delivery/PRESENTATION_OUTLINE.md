@@ -39,9 +39,13 @@
 
 ![Austin · HARD · age 1 · 37.90 °C · APEX capture using the fitted LR](screenshots/lap.png)
 
-## Upcoming event packets and release limits
+## Demo · public evidence readiness
 
-- A future, complete operator-checked packet can run either saved RF and archive immutable picks before race start.
-- The archive can compare a separately supplied official classification. Live data access, independent provenance review and Contract v2 approval remain open.
-- Sources [F1Archive API](https://f1archive.org/api/docs), [Formula 1 historical grids](https://www.formula1.com/en/results/2024/races), [OpenF1 data definitions](https://openf1.org/docs/).
-- Rebuild from the pinned environment and tracked 2023–2024 snapshot. See README and supplemental evaluation JSON.
+![Qatar provider and schedule check · 28 November 2026 · APEX browser capture](screenshots/public_event.png)
+
+## Prospective evidence and production status
+
+- Formula 1, OpenF1 and Jolpica initially agreed on schedules. Qatar's FIA entry list confirms 22 race entrants. Access restrictions block incomplete stages.
+- Qatar qualifying 28 Nov 18:00–19:00 UTC and race 29 Nov 16:00 UTC. Abu Dhabi qualifying 5 Dec 14:00–15:00 UTC and race 6 Dec 13:00 UTC.
+- The RF can save hash-linked pre-race picks and append a later verified result edition. At the recorded check, no genuine 2026 forecast or result was eligible.
+- Contract v2 stays unapproved pending an independent reviewed handoff. [FIA documents](https://www.fia.com/documents/championships/fia-formula-one-world-championship-14/) · [OpenF1](https://openf1.org/docs/) · [Formula 1 calendar](https://www.formula1.com/en/racing/2026).
