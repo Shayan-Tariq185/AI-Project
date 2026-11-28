@@ -1,0 +1,902 @@
+{
+  "status": "DEVELOPMENT ONLY - VALIDATION SENSITIVITY - NO MODEL SELECTED",
+  "draft_handoff_sha256": "462dcde440f746d395597f64fd82aecce8738e2dc9fb4abd0993c6f72dadcf84",
+  "train_weekends": [
+    "2024_bahrain_gp",
+    "2024_saudi_arabia_gp",
+    "2024_australia_gp",
+    "2024_japan_gp",
+    "2024_china_gp",
+    "2024_monaco_gp",
+    "2024_canada_gp"
+  ],
+  "validation_weekends": [
+    "2024_spain_gp",
+    "2024_austria_gp"
+  ],
+  "variants": {
+    "fixed": {
+      "settings": {
+        "n_estimators": 200,
+        "max_depth": 4,
+        "min_samples_leaf": 3,
+        "random_state": 42,
+        "n_jobs": 1
+      },
+      "features": [
+        "qualifying_position",
+        "unclassified"
+      ],
+      "training_resubstitution": {
+        "weekends": 7,
+        "rows": 139,
+        "rf_mean_hits": 2.2857142857142856,
+        "baseline_mean_hits": 2.142857142857143,
+        "rf_exact_sets": 2,
+        "baseline_exact_sets": 3,
+        "rf_average_precision": 0.7844909893782074,
+        "rf_brier": 0.060435785824923385,
+        "constant_training_prior": 0.1510791366906475,
+        "constant_prior_brier": 0.12825423114745615,
+        "per_race": [
+          {
+            "race_id": "2024_bahrain_gp",
+            "actual": [
+              1,
+              11,
+              55
+            ],
+            "rf_picks": [
+              16,
+              1,
+              55
+            ],
+            "baseline_picks": [
+              1,
+              16,
+              63
+            ],
+            "rf_hits": 2,
+            "baseline_hits": 1
+          },
+          {
+            "race_id": "2024_saudi_arabia_gp",
+            "actual": [
+              1,
+              11,
+              16
+            ],
+            "rf_picks": [
+              16,
+              1,
+              14
+            ],
+            "baseline_picks": [
+              1,
+              16,
+              11
+            ],
+            "rf_hits": 2,
+            "baseline_hits": 3
+          },
+          {
+            "race_id": "2024_australia_gp",
+            "actual": [
+              4,
+              16,
+              55
+            ],
+            "rf_picks": [
+              55,
+              1,
+              4
+            ],
+            "baseline_picks": [
+              1,
+              55,
+              11
+            ],
+            "rf_hits": 2,
+            "baseline_hits": 1
+          },
+          {
+            "race_id": "2024_japan_gp",
+            "actual": [
+              1,
+              11,
+              55
+            ],
+            "rf_picks": [
+              11,
+              1,
+              55
+            ],
+            "baseline_picks": [
+              1,
+              11,
+              4
+            ],
+            "rf_hits": 3,
+            "baseline_hits": 2
+          },
+          {
+            "race_id": "2024_china_gp",
+            "actual": [
+              1,
+              4,
+              11
+            ],
+            "rf_picks": [
+              11,
+              1,
+              4
+            ],
+            "baseline_picks": [
+              1,
+              11,
+              14
+            ],
+            "rf_hits": 3,
+            "baseline_hits": 2
+          },
+          {
+            "race_id": "2024_monaco_gp",
+            "actual": [
+              16,
+              55,
+              81
+            ],
+            "rf_picks": [
+              81,
+              16,
+              4
+            ],
+            "baseline_picks": [
+              16,
+              81,
+              55
+            ],
+            "rf_hits": 2,
+            "baseline_hits": 3
+          },
+          {
+            "race_id": "2024_canada_gp",
+            "actual": [
+              1,
+              4,
+              63
+            ],
+            "rf_picks": [
+              1,
+              63,
+              81
+            ],
+            "baseline_picks": [
+              63,
+              1,
+              4
+            ],
+            "rf_hits": 2,
+            "baseline_hits": 3
+          }
+        ]
+      },
+      "validation": {
+        "weekends": 2,
+        "rows": 40,
+        "rf_mean_hits": 1.5,
+        "baseline_mean_hits": 2.0,
+        "rf_exact_sets": 0,
+        "baseline_exact_sets": 1,
+        "rf_average_precision": 0.48333333333333334,
+        "rf_brier": 0.08510446837872472,
+        "constant_training_prior": 0.1510791366906475,
+        "constant_prior_brier": 0.12750116453599708,
+        "per_race": [
+          {
+            "race_id": "2024_spain_gp",
+            "actual": [
+              1,
+              4,
+              44
+            ],
+            "rf_picks": [
+              1,
+              4,
+              63
+            ],
+            "baseline_picks": [
+              4,
+              1,
+              44
+            ],
+            "rf_hits": 2,
+            "baseline_hits": 3
+          },
+          {
+            "race_id": "2024_austria_gp",
+            "actual": [
+              55,
+              63,
+              81
+            ],
+            "rf_picks": [
+              4,
+              1,
+              55
+            ],
+            "baseline_picks": [
+              1,
+              4,
+              63
+            ],
+            "rf_hits": 1,
+            "baseline_hits": 1
+          }
+        ]
+      }
+    },
+    "shallower": {
+      "settings": {
+        "n_estimators": 200,
+        "max_depth": 2,
+        "min_samples_leaf": 3,
+        "random_state": 42,
+        "n_jobs": 1
+      },
+      "features": [
+        "qualifying_position",
+        "unclassified"
+      ],
+      "training_resubstitution": {
+        "weekends": 7,
+        "rows": 139,
+        "rf_mean_hits": 2.142857142857143,
+        "baseline_mean_hits": 2.142857142857143,
+        "rf_exact_sets": 3,
+        "baseline_exact_sets": 3,
+        "rf_average_precision": 0.773720014321518,
+        "rf_brier": 0.06388720213363745,
+        "constant_training_prior": 0.1510791366906475,
+        "constant_prior_brier": 0.12825423114745615,
+        "per_race": [
+          {
+            "race_id": "2024_bahrain_gp",
+            "actual": [
+              1,
+              11,
+              55
+            ],
+            "rf_picks": [
+              16,
+              1,
+              63
+            ],
+            "baseline_picks": [
+              1,
+              16,
+              63
+            ],
+            "rf_hits": 1,
+            "baseline_hits": 1
+          },
+          {
+            "race_id": "2024_saudi_arabia_gp",
+            "actual": [
+              1,
+              11,
+              16
+            ],
+            "rf_picks": [
+              16,
+              1,
+              11
+            ],
+            "baseline_picks": [
+              1,
+              16,
+              11
+            ],
+            "rf_hits": 3,
+            "baseline_hits": 3
+          },
+          {
+            "race_id": "2024_australia_gp",
+            "actual": [
+              4,
+              16,
+              55
+            ],
+            "rf_picks": [
+              55,
+              1,
+              11
+            ],
+            "baseline_picks": [
+              1,
+              55,
+              11
+            ],
+            "rf_hits": 1,
+            "baseline_hits": 1
+          },
+          {
+            "race_id": "2024_japan_gp",
+            "actual": [
+              1,
+              11,
+              55
+            ],
+            "rf_picks": [
+              11,
+              1,
+              4
+            ],
+            "baseline_picks": [
+              1,
+              11,
+              4
+            ],
+            "rf_hits": 2,
+            "baseline_hits": 2
+          },
+          {
+            "race_id": "2024_china_gp",
+            "actual": [
+              1,
+              4,
+              11
+            ],
+            "rf_picks": [
+              11,
+              1,
+              14
+            ],
+            "baseline_picks": [
+              1,
+              11,
+              14
+            ],
+            "rf_hits": 2,
+            "baseline_hits": 2
+          },
+          {
+            "race_id": "2024_monaco_gp",
+            "actual": [
+              16,
+              55,
+              81
+            ],
+            "rf_picks": [
+              81,
+              16,
+              55
+            ],
+            "baseline_picks": [
+              16,
+              81,
+              55
+            ],
+            "rf_hits": 3,
+            "baseline_hits": 3
+          },
+          {
+            "race_id": "2024_canada_gp",
+            "actual": [
+              1,
+              4,
+              63
+            ],
+            "rf_picks": [
+              1,
+              63,
+              4
+            ],
+            "baseline_picks": [
+              63,
+              1,
+              4
+            ],
+            "rf_hits": 3,
+            "baseline_hits": 3
+          }
+        ]
+      },
+      "validation": {
+        "weekends": 2,
+        "rows": 40,
+        "rf_mean_hits": 2.0,
+        "baseline_mean_hits": 2.0,
+        "rf_exact_sets": 1,
+        "baseline_exact_sets": 1,
+        "rf_average_precision": 0.5180555555555556,
+        "rf_brier": 0.08060713785575263,
+        "constant_training_prior": 0.1510791366906475,
+        "constant_prior_brier": 0.12750116453599708,
+        "per_race": [
+          {
+            "race_id": "2024_spain_gp",
+            "actual": [
+              1,
+              4,
+              44
+            ],
+            "rf_picks": [
+              1,
+              4,
+              44
+            ],
+            "baseline_picks": [
+              4,
+              1,
+              44
+            ],
+            "rf_hits": 3,
+            "baseline_hits": 3
+          },
+          {
+            "race_id": "2024_austria_gp",
+            "actual": [
+              55,
+              63,
+              81
+            ],
+            "rf_picks": [
+              4,
+              1,
+              63
+            ],
+            "baseline_picks": [
+              1,
+              4,
+              63
+            ],
+            "rf_hits": 1,
+            "baseline_hits": 1
+          }
+        ]
+      }
+    },
+    "larger_leaves": {
+      "settings": {
+        "n_estimators": 200,
+        "max_depth": 4,
+        "min_samples_leaf": 6,
+        "random_state": 42,
+        "n_jobs": 1
+      },
+      "features": [
+        "qualifying_position",
+        "unclassified"
+      ],
+      "training_resubstitution": {
+        "weekends": 7,
+        "rows": 139,
+        "rf_mean_hits": 1.8571428571428572,
+        "baseline_mean_hits": 2.142857142857143,
+        "rf_exact_sets": 1,
+        "baseline_exact_sets": 3,
+        "rf_average_precision": 0.705239396267845,
+        "rf_brier": 0.07651238693366536,
+        "constant_training_prior": 0.1510791366906475,
+        "constant_prior_brier": 0.12825423114745615,
+        "per_race": [
+          {
+            "race_id": "2024_bahrain_gp",
+            "actual": [
+              1,
+              11,
+              55
+            ],
+            "rf_picks": [
+              16,
+              1,
+              63
+            ],
+            "baseline_picks": [
+              1,
+              16,
+              63
+            ],
+            "rf_hits": 1,
+            "baseline_hits": 1
+          },
+          {
+            "race_id": "2024_saudi_arabia_gp",
+            "actual": [
+              1,
+              11,
+              16
+            ],
+            "rf_picks": [
+              16,
+              1,
+              24
+            ],
+            "baseline_picks": [
+              1,
+              16,
+              11
+            ],
+            "rf_hits": 2,
+            "baseline_hits": 3
+          },
+          {
+            "race_id": "2024_australia_gp",
+            "actual": [
+              4,
+              16,
+              55
+            ],
+            "rf_picks": [
+              55,
+              1,
+              11
+            ],
+            "baseline_picks": [
+              1,
+              55,
+              11
+            ],
+            "rf_hits": 1,
+            "baseline_hits": 1
+          },
+          {
+            "race_id": "2024_japan_gp",
+            "actual": [
+              1,
+              11,
+              55
+            ],
+            "rf_picks": [
+              11,
+              1,
+              4
+            ],
+            "baseline_picks": [
+              1,
+              11,
+              4
+            ],
+            "rf_hits": 2,
+            "baseline_hits": 2
+          },
+          {
+            "race_id": "2024_china_gp",
+            "actual": [
+              1,
+              4,
+              11
+            ],
+            "rf_picks": [
+              11,
+              1,
+              14
+            ],
+            "baseline_picks": [
+              1,
+              11,
+              14
+            ],
+            "rf_hits": 2,
+            "baseline_hits": 2
+          },
+          {
+            "race_id": "2024_monaco_gp",
+            "actual": [
+              16,
+              55,
+              81
+            ],
+            "rf_picks": [
+              81,
+              16,
+              20
+            ],
+            "baseline_picks": [
+              16,
+              81,
+              55
+            ],
+            "rf_hits": 2,
+            "baseline_hits": 3
+          },
+          {
+            "race_id": "2024_canada_gp",
+            "actual": [
+              1,
+              4,
+              63
+            ],
+            "rf_picks": [
+              1,
+              63,
+              4
+            ],
+            "baseline_picks": [
+              63,
+              1,
+              4
+            ],
+            "rf_hits": 3,
+            "baseline_hits": 3
+          }
+        ]
+      },
+      "validation": {
+        "weekends": 2,
+        "rows": 40,
+        "rf_mean_hits": 2.0,
+        "baseline_mean_hits": 2.0,
+        "rf_exact_sets": 1,
+        "baseline_exact_sets": 1,
+        "rf_average_precision": 0.564484126984127,
+        "rf_brier": 0.08703193010491586,
+        "constant_training_prior": 0.1510791366906475,
+        "constant_prior_brier": 0.12750116453599708,
+        "per_race": [
+          {
+            "race_id": "2024_spain_gp",
+            "actual": [
+              1,
+              4,
+              44
+            ],
+            "rf_picks": [
+              1,
+              4,
+              44
+            ],
+            "baseline_picks": [
+              4,
+              1,
+              44
+            ],
+            "rf_hits": 3,
+            "baseline_hits": 3
+          },
+          {
+            "race_id": "2024_austria_gp",
+            "actual": [
+              55,
+              63,
+              81
+            ],
+            "rf_picks": [
+              4,
+              1,
+              63
+            ],
+            "baseline_picks": [
+              1,
+              4,
+              63
+            ],
+            "rf_hits": 1,
+            "baseline_hits": 1
+          }
+        ]
+      }
+    },
+    "rank_only_ablation": {
+      "settings": {
+        "n_estimators": 200,
+        "max_depth": 4,
+        "min_samples_leaf": 3,
+        "random_state": 42,
+        "n_jobs": 1
+      },
+      "features": [
+        "qualifying_position"
+      ],
+      "training_resubstitution": {
+        "weekends": 7,
+        "rows": 139,
+        "rf_mean_hits": 2.2857142857142856,
+        "baseline_mean_hits": 2.142857142857143,
+        "rf_exact_sets": 2,
+        "baseline_exact_sets": 3,
+        "rf_average_precision": 0.7751098175546391,
+        "rf_brier": 0.05288021939565346,
+        "constant_training_prior": 0.1510791366906475,
+        "constant_prior_brier": 0.12825423114745615,
+        "per_race": [
+          {
+            "race_id": "2024_bahrain_gp",
+            "actual": [
+              1,
+              11,
+              55
+            ],
+            "rf_picks": [
+              16,
+              1,
+              55
+            ],
+            "baseline_picks": [
+              1,
+              16,
+              63
+            ],
+            "rf_hits": 2,
+            "baseline_hits": 1
+          },
+          {
+            "race_id": "2024_saudi_arabia_gp",
+            "actual": [
+              1,
+              11,
+              16
+            ],
+            "rf_picks": [
+              16,
+              1,
+              14
+            ],
+            "baseline_picks": [
+              1,
+              16,
+              11
+            ],
+            "rf_hits": 2,
+            "baseline_hits": 3
+          },
+          {
+            "race_id": "2024_australia_gp",
+            "actual": [
+              4,
+              16,
+              55
+            ],
+            "rf_picks": [
+              55,
+              1,
+              4
+            ],
+            "baseline_picks": [
+              1,
+              55,
+              11
+            ],
+            "rf_hits": 2,
+            "baseline_hits": 1
+          },
+          {
+            "race_id": "2024_japan_gp",
+            "actual": [
+              1,
+              11,
+              55
+            ],
+            "rf_picks": [
+              11,
+              1,
+              55
+            ],
+            "baseline_picks": [
+              1,
+              11,
+              4
+            ],
+            "rf_hits": 3,
+            "baseline_hits": 2
+          },
+          {
+            "race_id": "2024_china_gp",
+            "actual": [
+              1,
+              4,
+              11
+            ],
+            "rf_picks": [
+              11,
+              1,
+              4
+            ],
+            "baseline_picks": [
+              1,
+              11,
+              14
+            ],
+            "rf_hits": 3,
+            "baseline_hits": 2
+          },
+          {
+            "race_id": "2024_monaco_gp",
+            "actual": [
+              16,
+              55,
+              81
+            ],
+            "rf_picks": [
+              81,
+              16,
+              4
+            ],
+            "baseline_picks": [
+              16,
+              81,
+              55
+            ],
+            "rf_hits": 2,
+            "baseline_hits": 3
+          },
+          {
+            "race_id": "2024_canada_gp",
+            "actual": [
+              1,
+              4,
+              63
+            ],
+            "rf_picks": [
+              1,
+              63,
+              81
+            ],
+            "baseline_picks": [
+              63,
+              1,
+              4
+            ],
+            "rf_hits": 2,
+            "baseline_hits": 3
+          }
+        ]
+      },
+      "validation": {
+        "weekends": 2,
+        "rows": 40,
+        "rf_mean_hits": 1.5,
+        "baseline_mean_hits": 2.0,
+        "rf_exact_sets": 0,
+        "baseline_exact_sets": 1,
+        "rf_average_precision": 0.48333333333333334,
+        "rf_brier": 0.08994053086457585,
+        "constant_training_prior": 0.1510791366906475,
+        "constant_prior_brier": 0.12750116453599708,
+        "per_race": [
+          {
+            "race_id": "2024_spain_gp",
+            "actual": [
+              1,
+              4,
+              44
+            ],
+            "rf_picks": [
+              1,
+              4,
+              63
+            ],
+            "baseline_picks": [
+              4,
+              1,
+              44
+            ],
+            "rf_hits": 2,
+            "baseline_hits": 3
+          },
+          {
+            "race_id": "2024_austria_gp",
+            "actual": [
+              55,
+              63,
+              81
+            ],
+            "rf_picks": [
+              4,
+              1,
+              55
+            ],
+            "baseline_picks": [
+              1,
+              4,
+              63
+            ],
+            "rf_hits": 1,
+            "baseline_hits": 1
+          }
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "race_id": "2024_australia_gp",
+  "source": "data/2024_australia/raw/session_result_session_key-9488.json",
+  "verification_status": "cross_source_match_requires_official_penalty_review",
+  "record_timestamp_utc": null,
+  "cache_file_mtime_utc": "2026-11-21T05:35:02.230531454+00:00"
+}

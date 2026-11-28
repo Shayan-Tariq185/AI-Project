@@ -1,0 +1,17 @@
+{
+  "race_id": "2024_emilia_romagna_gp",
+  "collection_status": "failed_requires_M2",
+  "requires_M2_verification": true,
+  "blocking": [
+    "Normal Grand Prix sessions were not returned by the cache/API"
+  ],
+  "requests": [
+    {
+      "url": "https://api.openf1.org/v1/sessions?year=2024&country_name=Emilia+Romagna",
+      "error": "HTTP Error 404: Not Found",
+      "http_status": 404
+    }
+  ],
+  "offline": false,
+  "M2_approved": false
+}

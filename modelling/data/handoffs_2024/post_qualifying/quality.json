@@ -1,0 +1,25 @@
+{
+  "unresolved_issues": [
+    "Reviewed publication cutoffs and per-field availability missing",
+    "Independent roster, identity, pace and final label attestations pending"
+  ],
+  "missing_values": {
+    "race_id": 0,
+    "driver_number": 0,
+    "driver_name": 0,
+    "qualifying_position": 3,
+    "qualifying_gap_seconds": 3,
+    "practice_gap_seconds": 4,
+    "qualifying_air_temp_c": 0,
+    "qualifying_track_temp_c": 0,
+    "qualifying_rainfall": 0
+  },
+  "full_numeric_grid_candidates": [
+    "2024_bahrain_gp",
+    "2024_saudi_arabia_gp",
+    "2024_japan_gp",
+    "2024_monaco_gp",
+    "2024_belgium_gp",
+    "2024_singapore_gp"
+  ]
+}

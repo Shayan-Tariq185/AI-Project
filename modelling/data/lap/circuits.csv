@@ -1,0 +1,9 @@
+race_id,circuit_id,openf1_circuit_key,jolpica_circuit_id,layout_version,review_status
+2024_australia_gp,openf1_circuit_10,10,,openf1_unreviewed,unresolved
+2024_bahrain_gp,openf1_circuit_63,63,,openf1_unreviewed,unresolved
+2024_canada_gp,openf1_circuit_23,23,,openf1_unreviewed,unresolved
+2024_china_gp,openf1_circuit_49,49,,openf1_unreviewed,unresolved
+2024_japan_gp,openf1_circuit_46,46,,openf1_unreviewed,unresolved
+2024_monaco_gp,openf1_circuit_22,22,,openf1_unreviewed,unresolved
+2024_saudi_arabia_gp,openf1_circuit_149,149,,openf1_unreviewed,unresolved
+2024_spain_gp,openf1_circuit_15,15,,openf1_unreviewed,unresolved

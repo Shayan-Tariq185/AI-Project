@@ -4,7 +4,9 @@ from dataclasses import replace
 from pathlib import Path
 from unittest.mock import patch
 from streamlit.testing.v1 import AppTest
-from f1_dashboard import archive, demo
+import pandas as pd
+from sklearn.ensemble import RandomForestClassifier
+from f1_dashboard import archive, demo, development_inference
 
 ROOT = Path(__file__).resolve().parents[1]
 
@@ -97,6 +99,40 @@ class AppFlowTests(unittest.TestCase):
             app = self.app()
             self.assert_clean(app)
             self.assertTrue(any("No upcoming races" in v.value for v in app.warning))
+
+    def test_experimental_workspace_fails_clearly_without_artifact(self):
+        with tempfile.TemporaryDirectory() as temp, \
+             patch.object(development_inference, "ARTIFACT_DIR", Path(temp) / "absent"):
+            app = self.app()
+            app.radio(key="page").set_value("Experimental historical replay").run()
+            self.assert_clean(app)
+            self.assertTrue(any("not production-verified" in v.value for v in app.warning))
+            self.assertTrue(any("Experimental historical model is unavailable" in v.value for v in app.error))
+
+    def test_experimental_custom_order_reaches_sklearn_inference(self):
+        model = RandomForestClassifier(n_estimators=20, max_depth=3, random_state=42, n_jobs=1)
+        x = pd.DataFrame({"qualifying_position": [1, 2, 3, 4, 5, 6],
+                          "unclassified": [0, 0, 0, 0, 0, 0]})
+        model.fit(x, [1, 1, 1, 0, 0, 0])
+        experiment = {
+            "model": model,
+            "metadata": {"model_version": "SYNTHETIC TEST ONLY", "features": ["qualifying_position", "unclassified"],
+                         "train_races": ["r1", "r2", "r3", "r4", "r5", "r6", "r7"],
+                         "validation_races": ["r8", "r9"], "test_races": ["r10"]},
+            "evaluation": {"test": {"rf_mean_hits": 1.0, "baseline_mean_hits": 1.0,
+                                    "rf_average_precision": 0.5, "rf_brier": 0.1}},
+        }
+        with patch.object(development_inference, "load_experiment", return_value=experiment):
+            app = self.app()
+            app.radio(key="page").set_value("Experimental historical replay").run()
+            app.radio(key="experimental_input_mode").set_value("Enter qualifying order").run()
+            app.text_area(key="experimental_ranks_csv").set_value(
+                "driver_number,driver_name,qualifying_position\n"
+                "1,Driver One,1\n4,Driver Four,2\n16,Driver Sixteen,3\n55,Driver Fifty Five,4\n")
+            app.button(key="run_experimental_custom").click().run()
+            self.assert_clean(app)
+            self.assertEqual(len(app.dataframe[-1].value), 4)
+            self.assertEqual(int(app.dataframe[-1].value.is_podium_pick.sum()), 3)
 
 
 if __name__ == "__main__":

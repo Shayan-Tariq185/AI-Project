@@ -1,0 +1,485 @@
+{
+  "handoff_id": "M2-PODIUM-2024-DRAFT-post_grid",
+  "contract_version": "2.0",
+  "task": "podium",
+  "stage_or_mode": "post_grid",
+  "files": [
+    {
+      "role": "features",
+      "relative_path": "features.csv",
+      "sha256": "1e4c9445856407fddf59551a3e8529fbd130e7b41d1d0eb2c9565a047ea703c4",
+      "row_count": 239,
+      "ordered_columns": [
+        "race_id",
+        "driver_number",
+        "driver_name",
+        "qualifying_position",
+        "qualifying_gap_seconds",
+        "practice_gap_seconds",
+        "qualifying_air_temp_c",
+        "qualifying_track_temp_c",
+        "qualifying_rainfall",
+        "grid_position"
+      ]
+    },
+    {
+      "role": "labels",
+      "relative_path": "labels.csv",
+      "sha256": "162fe031cb436d85d194578273f4b341591d62829cac915c247ee20a0d894f1f",
+      "row_count": 239,
+      "ordered_columns": [
+        "race_id",
+        "driver_number",
+        "is_podium_actual"
+      ]
+    },
+    {
+      "role": "crosswalk",
+      "relative_path": "crosswalk.csv",
+      "sha256": "71764515eb049d99ccb509368a94dacbbebf065cd0e92d742d277185c54907d6",
+      "row_count": 239,
+      "ordered_columns": [
+        "race_id",
+        "driver_number",
+        "driver_id",
+        "review_status"
+      ]
+    },
+    {
+      "role": "lineage",
+      "relative_path": "lineage.csv",
+      "sha256": "7164c31417cc41e84f6841de62f5de5440c7c56c80b4753d73040ed4c10b0930",
+      "row_count": 2629,
+      "ordered_columns": [
+        "task",
+        "row_key",
+        "field_name",
+        "selected_source",
+        "source_record_refs",
+        "derived_from",
+        "observed_at_utc",
+        "available_at_utc",
+        "retrieved_at_utc",
+        "review_status",
+        "reviewer",
+        "reviewed_at_utc",
+        "resolution_notes"
+      ]
+    },
+    {
+      "role": "metadata",
+      "relative_path": "sources.json",
+      "sha256": "3d818678a469bfa15d99e11cbf4d882c1d00e18c149ba555f710776c57a1f62a",
+      "row_count": 1,
+      "ordered_columns": [
+        "races"
+      ]
+    },
+    {
+      "role": "metadata",
+      "relative_path": "quality.json",
+      "sha256": "6e7a9a4fddc558ea7daaa6da26a8c1652a5b42f2be9d57aa28774d2f3ea069f6",
+      "row_count": 1,
+      "ordered_columns": [
+        "unresolved_issues",
+        "missing_values",
+        "full_numeric_grid_candidates"
+      ]
+    }
+  ],
+  "races": [
+    {
+      "race_id": "2024_bahrain_gp",
+      "race_start_utc": "2024-03-02T15:00:00+00:00",
+      "source_session_keys": {
+        "qualifying": 9468,
+        "race": 9472,
+        "practice": 9467
+      },
+      "eligible_driver_ids": [
+        "jolpica:max_verstappen",
+        "jolpica:sargeant",
+        "jolpica:ricciardo",
+        "jolpica:norris",
+        "jolpica:gasly",
+        "jolpica:perez",
+        "jolpica:alonso",
+        "jolpica:leclerc",
+        "jolpica:stroll",
+        "jolpica:kevin_magnussen",
+        "jolpica:tsunoda",
+        "jolpica:albon",
+        "jolpica:zhou",
+        "jolpica:hulkenberg",
+        "jolpica:ocon",
+        "jolpica:hamilton",
+        "jolpica:sainz",
+        "jolpica:russell",
+        "jolpica:bottas",
+        "jolpica:piastri"
+      ],
+      "prediction_cutoffs_utc": {}
+    },
+    {
+      "race_id": "2024_saudi_arabia_gp",
+      "race_start_utc": "2024-03-09T17:00:00+00:00",
+      "source_session_keys": {
+        "qualifying": 9476,
+        "race": 9480,
+        "practice": 9475
+      },
+      "eligible_driver_ids": [
+        "jolpica:max_verstappen",
+        "jolpica:sargeant",
+        "jolpica:ricciardo",
+        "jolpica:norris",
+        "jolpica:gasly",
+        "jolpica:perez",
+        "jolpica:alonso",
+        "jolpica:leclerc",
+        "jolpica:stroll",
+        "jolpica:kevin_magnussen",
+        "jolpica:tsunoda",
+        "jolpica:albon",
+        "jolpica:zhou",
+        "jolpica:hulkenberg",
+        "jolpica:ocon",
+        "jolpica:bearman",
+        "jolpica:hamilton",
+        "jolpica:russell",
+        "jolpica:bottas",
+        "jolpica:piastri"
+      ],
+      "prediction_cutoffs_utc": {}
+    },
+    {
+      "race_id": "2024_australia_gp",
+      "race_start_utc": "2024-03-24T04:00:00+00:00",
+      "source_session_keys": {
+        "qualifying": 9484,
+        "race": 9488,
+        "practice": 9483
+      },
+      "eligible_driver_ids": [
+        "jolpica:max_verstappen",
+        "jolpica:ricciardo",
+        "jolpica:norris",
+        "jolpica:gasly",
+        "jolpica:perez",
+        "jolpica:alonso",
+        "jolpica:leclerc",
+        "jolpica:stroll",
+        "jolpica:kevin_magnussen",
+        "jolpica:tsunoda",
+        "jolpica:albon",
+        "jolpica:zhou",
+        "jolpica:hulkenberg",
+        "jolpica:ocon",
+        "jolpica:hamilton",
+        "jolpica:sainz",
+        "jolpica:russell",
+        "jolpica:bottas",
+        "jolpica:piastri"
+      ],
+      "prediction_cutoffs_utc": {}
+    },
+    {
+      "race_id": "2024_japan_gp",
+      "race_start_utc": "2024-04-07T05:00:00+00:00",
+      "source_session_keys": {
+        "qualifying": 9492,
+        "race": 9496,
+        "practice": 9491
+      },
+      "eligible_driver_ids": [
+        "jolpica:max_verstappen",
+        "jolpica:sargeant",
+        "jolpica:ricciardo",
+        "jolpica:norris",
+        "jolpica:gasly",
+        "jolpica:perez",
+        "jolpica:alonso",
+        "jolpica:leclerc",
+        "jolpica:stroll",
+        "jolpica:kevin_magnussen",
+        "jolpica:tsunoda",
+        "jolpica:albon",
+        "jolpica:zhou",
+        "jolpica:hulkenberg",
+        "jolpica:ocon",
+        "jolpica:hamilton",
+        "jolpica:sainz",
+        "jolpica:russell",
+        "jolpica:bottas",
+        "jolpica:piastri"
+      ],
+      "prediction_cutoffs_utc": {}
+    },
+    {
+      "race_id": "2024_china_gp",
+      "race_start_utc": "2024-04-21T07:00:00+00:00",
+      "source_session_keys": {
+        "qualifying": 9664,
+        "race": 9673,
+        "practice": 9663
+      },
+      "eligible_driver_ids": [
+        "jolpica:max_verstappen",
+        "jolpica:sargeant",
+        "jolpica:ricciardo",
+        "jolpica:norris",
+        "jolpica:gasly",
+        "jolpica:perez",
+        "jolpica:alonso",
+        "jolpica:leclerc",
+        "jolpica:stroll",
+        "jolpica:kevin_magnussen",
+        "jolpica:tsunoda",
+        "jolpica:albon",
+        "jolpica:zhou",
+        "jolpica:hulkenberg",
+        "jolpica:ocon",
+        "jolpica:hamilton",
+        "jolpica:sainz",
+        "jolpica:russell",
+        "jolpica:bottas",
+        "jolpica:piastri"
+      ],
+      "prediction_cutoffs_utc": {}
+    },
+    {
+      "race_id": "2024_monaco_gp",
+      "race_start_utc": "2024-05-26T13:00:00+00:00",
+      "source_session_keys": {
+        "qualifying": 9519,
+        "race": 9523,
+        "practice": 9518
+      },
+      "eligible_driver_ids": [
+        "jolpica:max_verstappen",
+        "jolpica:sargeant",
+        "jolpica:ricciardo",
+        "jolpica:norris",
+        "jolpica:gasly",
+        "jolpica:perez",
+        "jolpica:alonso",
+        "jolpica:leclerc",
+        "jolpica:stroll",
+        "jolpica:kevin_magnussen",
+        "jolpica:tsunoda",
+        "jolpica:albon",
+        "jolpica:zhou",
+        "jolpica:hulkenberg",
+        "jolpica:ocon",
+        "jolpica:hamilton",
+        "jolpica:sainz",
+        "jolpica:russell",
+        "jolpica:bottas",
+        "jolpica:piastri"
+      ],
+      "prediction_cutoffs_utc": {}
+    },
+    {
+      "race_id": "2024_canada_gp",
+      "race_start_utc": "2024-06-09T18:00:00+00:00",
+      "source_session_keys": {
+        "qualifying": 9527,
+        "race": 9531,
+        "practice": 9526
+      },
+      "eligible_driver_ids": [
+        "jolpica:max_verstappen",
+        "jolpica:sargeant",
+        "jolpica:ricciardo",
+        "jolpica:norris",
+        "jolpica:gasly",
+        "jolpica:perez",
+        "jolpica:alonso",
+        "jolpica:leclerc",
+        "jolpica:stroll",
+        "jolpica:kevin_magnussen",
+        "jolpica:tsunoda",
+        "jolpica:albon",
+        "jolpica:zhou",
+        "jolpica:hulkenberg",
+        "jolpica:ocon",
+        "jolpica:hamilton",
+        "jolpica:sainz",
+        "jolpica:russell",
+        "jolpica:bottas",
+        "jolpica:piastri"
+      ],
+      "prediction_cutoffs_utc": {}
+    },
+    {
+      "race_id": "2024_spain_gp",
+      "race_start_utc": "2024-06-23T13:00:00+00:00",
+      "source_session_keys": {
+        "qualifying": 9535,
+        "race": 9539,
+        "practice": 9534
+      },
+      "eligible_driver_ids": [
+        "jolpica:max_verstappen",
+        "jolpica:sargeant",
+        "jolpica:ricciardo",
+        "jolpica:norris",
+        "jolpica:gasly",
+        "jolpica:perez",
+        "jolpica:alonso",
+        "jolpica:leclerc",
+        "jolpica:stroll",
+        "jolpica:kevin_magnussen",
+        "jolpica:tsunoda",
+        "jolpica:albon",
+        "jolpica:zhou",
+        "jolpica:hulkenberg",
+        "jolpica:ocon",
+        "jolpica:hamilton",
+        "jolpica:sainz",
+        "jolpica:russell",
+        "jolpica:bottas",
+        "jolpica:piastri"
+      ],
+      "prediction_cutoffs_utc": {}
+    },
+    {
+      "race_id": "2024_austria_gp",
+      "race_start_utc": "2024-06-30T13:00:00+00:00",
+      "source_session_keys": {
+        "qualifying": 9541,
+        "race": 9550,
+        "practice": 9540
+      },
+      "eligible_driver_ids": [
+        "jolpica:max_verstappen",
+        "jolpica:sargeant",
+        "jolpica:ricciardo",
+        "jolpica:norris",
+        "jolpica:gasly",
+        "jolpica:perez",
+        "jolpica:alonso",
+        "jolpica:leclerc",
+        "jolpica:stroll",
+        "jolpica:kevin_magnussen",
+        "jolpica:tsunoda",
+        "jolpica:albon",
+        "jolpica:zhou",
+        "jolpica:hulkenberg",
+        "jolpica:ocon",
+        "jolpica:hamilton",
+        "jolpica:sainz",
+        "jolpica:russell",
+        "jolpica:bottas",
+        "jolpica:piastri"
+      ],
+      "prediction_cutoffs_utc": {}
+    },
+    {
+      "race_id": "2024_great_britain_gp",
+      "race_start_utc": "2024-07-07T14:00:00+00:00",
+      "source_session_keys": {
+        "qualifying": 9554,
+        "race": 9558,
+        "practice": 9553
+      },
+      "eligible_driver_ids": [
+        "jolpica:max_verstappen",
+        "jolpica:sargeant",
+        "jolpica:ricciardo",
+        "jolpica:norris",
+        "jolpica:gasly",
+        "jolpica:perez",
+        "jolpica:alonso",
+        "jolpica:leclerc",
+        "jolpica:stroll",
+        "jolpica:kevin_magnussen",
+        "jolpica:tsunoda",
+        "jolpica:albon",
+        "jolpica:zhou",
+        "jolpica:hulkenberg",
+        "jolpica:ocon",
+        "jolpica:hamilton",
+        "jolpica:sainz",
+        "jolpica:russell",
+        "jolpica:bottas",
+        "jolpica:piastri"
+      ],
+      "prediction_cutoffs_utc": {}
+    },
+    {
+      "race_id": "2024_belgium_gp",
+      "race_start_utc": "2024-07-28T13:00:00+00:00",
+      "source_session_keys": {
+        "qualifying": 9570,
+        "race": 9574,
+        "practice": 9569
+      },
+      "eligible_driver_ids": [
+        "jolpica:max_verstappen",
+        "jolpica:sargeant",
+        "jolpica:ricciardo",
+        "jolpica:norris",
+        "jolpica:gasly",
+        "jolpica:perez",
+        "jolpica:alonso",
+        "jolpica:leclerc",
+        "jolpica:stroll",
+        "jolpica:kevin_magnussen",
+        "jolpica:tsunoda",
+        "jolpica:albon",
+        "jolpica:zhou",
+        "jolpica:hulkenberg",
+        "jolpica:ocon",
+        "jolpica:hamilton",
+        "jolpica:sainz",
+        "jolpica:russell",
+        "jolpica:bottas",
+        "jolpica:piastri"
+      ],
+      "prediction_cutoffs_utc": {}
+    },
+    {
+      "race_id": "2024_singapore_gp",
+      "race_start_utc": "2024-09-22T12:00:00+00:00",
+      "source_session_keys": {
+        "qualifying": 9602,
+        "race": 9606,
+        "practice": 9601
+      },
+      "eligible_driver_ids": [
+        "jolpica:max_verstappen",
+        "jolpica:ricciardo",
+        "jolpica:norris",
+        "jolpica:gasly",
+        "jolpica:perez",
+        "jolpica:alonso",
+        "jolpica:leclerc",
+        "jolpica:stroll",
+        "jolpica:kevin_magnussen",
+        "jolpica:tsunoda",
+        "jolpica:albon",
+        "jolpica:zhou",
+        "jolpica:hulkenberg",
+        "jolpica:ocon",
+        "jolpica:colapinto",
+        "jolpica:hamilton",
+        "jolpica:sainz",
+        "jolpica:russell",
+        "jolpica:bottas",
+        "jolpica:piastri"
+      ],
+      "prediction_cutoffs_utc": {}
+    }
+  ],
+  "lineage_path": "lineage.csv",
+  "crosswalk_paths": [
+    "crosswalk.csv"
+  ],
+  "quality_report_path": "quality.json",
+  "assumption_decisions": {},
+  "review_status": "unresolved",
+  "reviewer": "",
+  "reviewed_at_utc": null,
+  "approved_for_modeling": false
+}
