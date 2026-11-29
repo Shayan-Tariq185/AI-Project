@@ -23,7 +23,16 @@ if page == "Podium forecast":
     ui.hero("01 / RACE FORECAST", "Read the race.", "Call the podium.",
             "Qualifying pace. Session weather. Starting grid. Explore the three-driver podium set, in any finishing order.")
     mode = st.selectbox("Forecast input mode", ["Synthetic demo", "Source-backed upcoming packet",
-                                               "User-entered RF scenario", "Public event ingestion"], key="forecast_mode")
+                                               "User-entered RF scenario", "Public event ingestion",
+                                               "Qatar 2026 — Experimental scenario"], key="forecast_mode")
+    if mode == "Qatar 2026 — Experimental scenario":
+        try:
+            from f1_dashboard import qatar_scenario
+        except ImportError:
+            st.error("Install requirements-models.txt to validate the saved Qatar scenario.")
+        else:
+            qatar_scenario.render(st)
+        st.stop()
     if mode == "Public event ingestion":
         try:
             from f1_dashboard import event_page
