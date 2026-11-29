@@ -126,14 +126,46 @@ def duration(value):
     return round(int(minutes) * 60 + float(seconds), 3)
 
 
-def pdf_layout(capture, document, *, grid=False):
+def _entry_layout(page, text):
+    """Separate raised numeric footnotes that layout extraction joins to a car number."""
+    fragments = []
+
+    def visit(value, matrix, position, _font, size):
+        if value.strip():
+            x, y = position[4:6]
+            a, b, c, d, e, f = matrix
+            fragments.append((value.strip(), a * x + c * y + e, b * x + d * y + f, size))
+
+    page.extract_text(visitor_text=visit)
+    for base, marker, label in zip(fragments, fragments[1:], fragments[2:]):
+        number, x, y, size = base
+        suffix, sx, sy, small = marker
+        code, cx, cy, label_size = label
+        code = re.match(r"[A-Z]{3}\b", code)
+        if (not code or not re.fullmatch(r"[0-9]{1,3}", number)
+                or not re.fullmatch(r"[0-9]+", suffix) or not x < sx < cx
+                or not 0 < sy - y < size or abs(cy - y) > 0.5 or not small < min(size, label_size)):
+            continue
+        text = re.sub(rf"^([ \t]*){number}{suffix}(?=[ \t]+{code[0]}\b)",
+                      rf"\g<1>{number}", text, flags=re.M)
+    return text
+
+
+def pdf_layout(capture, document, *, grid=False, roster=False):
     if not capture.data.startswith(b"%PDF"):
         raise ValueError("FIA document response is not an actual PDF.")
     try:
         pdf = PdfReader(BytesIO(capture.data))
         if len(pdf.pages) > 12:
             raise ValueError("FIA PDF page budget exceeded.")
-        text = "\n".join(p.extract_text(extraction_mode="plain" if grid else "layout") or "" for p in pdf.pages)
+        pages = []
+        for page in pdf.pages:
+            layout = page.extract_text(extraction_mode="plain" if grid else "layout") or ""
+            if not layout.strip() and not grid:
+                # FIA cover pages can expose their identifying text only in plain mode.
+                layout = page.extract_text() or ""
+            pages.append(_entry_layout(page, layout) if roster and layout else layout)
+        text = "\n".join(pages)
     except PdfReadError as exc:
         raise ValueError("Unreadable FIA PDF.") from exc
     if not re.search(rf"\bDoc(?:ument)?\s+{document['number']}\b", text, re.I):
@@ -194,7 +226,7 @@ def entry_roster(text):
     grid = re.split(r"In addition to the list of cars|The Stewards", text.split("Constructor", 1)[-1],
                     maxsplit=1, flags=re.I)[0]
     entries = {}
-    for match in re.finditer(r"^[ \t]*(\d{1,3})[ \t]+([A-Z]{3})[ \t]+(.+?)[ \t]{2,}[A-Z]{3}\b",
+    for match in re.finditer(r"^[ \t]*([0-9]{1,3})[⁰¹²³⁴⁵⁶⁷⁸⁹]*[ \t]+([A-Z]{3})[ \t]+(.+?)[ \t]{2,}[A-Z]{3}\b",
                              grid, flags=re.M):
         number, code, name = match.groups()
         number = int(number)
@@ -342,7 +374,7 @@ class Weekend:
         index = self.providers.fetch(self.index_url, refresh=True)
         doc = document_for(fia_documents(index), kind, now=now)
         capture = self.providers.fetch(doc["url"], refresh=True)
-        text = pdf_layout(capture, doc, grid=kind == "grid")
+        text = pdf_layout(capture, doc, grid=kind == "grid", roster=kind == "roster")
         if "2026" not in text or self.spec["fia"].upper() not in " ".join(text.upper().split()):
             raise ValueError("Official PDF event identity is unresolved.")
         return index, doc, capture, text
