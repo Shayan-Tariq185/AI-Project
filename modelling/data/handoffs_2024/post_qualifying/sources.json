@@ -1,0 +1,1232 @@
+{
+  "races": [
+    {
+      "race_id": "2024_bahrain_gp",
+      "sources": [
+        {
+          "file": "data/2024_bahrain/draft_entrants.csv",
+          "sha256": "85ab9090c1db9bebe999f140a77c9dbab6dd08362b49f276a662c97988d16606"
+        },
+        {
+          "file": "data/2024_bahrain/offline_quality_report.json",
+          "sha256": "a5f700e2668582ef74a65a24a3798a02a526d46c605191a1b782bb9d68655b4b"
+        },
+        {
+          "file": "data/2024_bahrain/offline_report.json",
+          "sha256": "ab7660bc64efd735065aa8749a58c1ec2bd338769709474b383e8e3475732e1d"
+        },
+        {
+          "file": "data/2024_bahrain/podium_labels.csv",
+          "sha256": "747a1e4f49c4b343dfc62d5c9bd02aa2c3f215385c3576aa5519f8548290d2fa"
+        },
+        {
+          "file": "data/2024_bahrain/post_grid_entrants.csv",
+          "sha256": "572e12fe2c92da04c88541818e5b27716b14d296c0cdfb7bb3ed6369e75367a1"
+        },
+        {
+          "file": "data/2024_bahrain/post_qualifying_entrants.csv",
+          "sha256": "60b6c110934d3e10f00896ec10a71461a057b60d27ec4e4c3b6fb9835841a918"
+        },
+        {
+          "file": "data/2024_bahrain/quality_report.json",
+          "sha256": "a5f700e2668582ef74a65a24a3798a02a526d46c605191a1b782bb9d68655b4b"
+        },
+        {
+          "file": "data/2024_bahrain/raw/drivers_session_key-9467.json",
+          "sha256": "82b06cde2590390a5b2a2010c01c229c6f034bcb0c727903783efb78734afc77"
+        },
+        {
+          "file": "data/2024_bahrain/raw/drivers_session_key-9468.json",
+          "sha256": "d83f635ab9162e212f1ef5c8155c0c63ca4001616cdf7e80554511b9d6f930c2"
+        },
+        {
+          "file": "data/2024_bahrain/raw/drivers_session_key-9472.json",
+          "sha256": "3a13dee83acd93b1ed0f7b1189f6bac3b8aac2d00cd2caa5312e49b0fef7f8db"
+        },
+        {
+          "file": "data/2024_bahrain/raw/jolpica/2024_1_qualifying.json.json",
+          "sha256": "cfe1106791e2039b08a36cc2ca6f150ac11317c05a6430f98b5479d4507250ce"
+        },
+        {
+          "file": "data/2024_bahrain/raw/jolpica/2024_1_results.json.json",
+          "sha256": "a305f10705cfc913691f6491ac6b369c5f1524b4ef792a99ed33f94de0352ba7"
+        },
+        {
+          "file": "data/2024_bahrain/raw/laps_session_key-9467.json",
+          "sha256": "da9bc30f2bc41a463c15cabe0afe403309007f9e5969729fa11da18ca5e0d5de"
+        },
+        {
+          "file": "data/2024_bahrain/raw/laps_session_key-9468.json",
+          "sha256": "c424bf8ed5136ae9545a3d6d830391ecb5fa1498a92e9ed619f452bec2c9415d"
+        },
+        {
+          "file": "data/2024_bahrain/raw/race_control_session_key-9467.json",
+          "sha256": "40df2e04bb25df8c1b54e8bf9fd0c8dbfe6bc26ab581db42969e3ed1f5f7652c"
+        },
+        {
+          "file": "data/2024_bahrain/raw/race_control_session_key-9468.json",
+          "sha256": "89ed978565a8f3fdc18b084fe454de63aee02f8bb2d0064915c6351391915f37"
+        },
+        {
+          "file": "data/2024_bahrain/raw/session_result_session_key-9468.json",
+          "sha256": "f1b19e75f3d74a2fb181f0140629b4a6fbbc1610b16caea712997fca868c36ce"
+        },
+        {
+          "file": "data/2024_bahrain/raw/session_result_session_key-9472.json",
+          "sha256": "5def2787df4fb00b33bb4764bb239dfd09e00695d6566b5fb6fe88badc1ec873"
+        },
+        {
+          "file": "data/2024_bahrain/raw/sessions_year-2024_country_name-Bahrain.json",
+          "sha256": "4e60535c3dcf7452f1632298170bfc205b9b5b20915023a62fda07325deb71b7"
+        },
+        {
+          "file": "data/2024_bahrain/raw/starting_grid_session_key-9468.json",
+          "sha256": "a165ed7e4a940c50f9b817848565bb0add9a6b5dbc5bb4b20b35f52c89b99428"
+        },
+        {
+          "file": "data/2024_bahrain/raw/stints_session_key-9467.json",
+          "sha256": "c530e67c13f5d3dd6db4eea75cd30923e26d3cadd210456e1bf3553c5f1c02d1"
+        },
+        {
+          "file": "data/2024_bahrain/raw/stints_session_key-9472.json",
+          "sha256": "0b9afce5cdcf9249b77fbb62ed025ba4643986766c46a1045567248188aea6cc"
+        },
+        {
+          "file": "data/2024_bahrain/raw/weather_session_key-9467.json",
+          "sha256": "3689a5be671b2900ae0b08217e1e0b53e288771fdb4e6d74cda32f5f2ada23ec"
+        },
+        {
+          "file": "data/2024_bahrain/raw/weather_session_key-9468.json",
+          "sha256": "93df7ba2d5153a5d78872ec140d05368fe53ea7f17092bb3bd6dd13afe8b63f7"
+        },
+        {
+          "file": "data/2024_bahrain/report.json",
+          "sha256": "140376e22dab1cda5682844acb7ec8d759263f291ab74ced8c85ca0cccddab05"
+        },
+        {
+          "file": "data/2024_bahrain/smoke.json",
+          "sha256": "95a09fa5855073abacdd219cb5b096dd815f0abab88122aca910392b7ac1d017"
+        }
+      ],
+      "conflicts": [],
+      "fia_document_index": "https://www.fia.com/documents/championships/fia-formula-one-world-championship-14/season/season-2024-2043/event/Bahrain%20Grand%20Prix"
+    },
+    {
+      "race_id": "2024_saudi_arabia_gp",
+      "sources": [
+        {
+          "file": "data/2024_saudi_arabia/draft_entrants.csv",
+          "sha256": "19edb98bad961bd79b53f2b56578aaddaa75dca1e824be66c71b80c9124a63ae"
+        },
+        {
+          "file": "data/2024_saudi_arabia/offline_quality_report.json",
+          "sha256": "4fa7186d951dfb6535b6c7335f71153b3f8446051c36ab5799b3ade7f8a04410"
+        },
+        {
+          "file": "data/2024_saudi_arabia/podium_labels.csv",
+          "sha256": "9946459921e87cdac071be24ba93e391e11de01e85d3cfbc3258c2173c8cd1a5"
+        },
+        {
+          "file": "data/2024_saudi_arabia/post_grid_entrants.csv",
+          "sha256": "02be304a80a63011cc9f17ef6eceb2d249d763f64a61ba4e77f921cd16ba0257"
+        },
+        {
+          "file": "data/2024_saudi_arabia/post_qualifying_entrants.csv",
+          "sha256": "329dd2f659eb6cca0a7c9b9ed617e629bf5b9d74dea9e6efcef89aba42fd1d9e"
+        },
+        {
+          "file": "data/2024_saudi_arabia/quality_report.json",
+          "sha256": "4fa7186d951dfb6535b6c7335f71153b3f8446051c36ab5799b3ade7f8a04410"
+        },
+        {
+          "file": "data/2024_saudi_arabia/raw/drivers_session_key-9475.json",
+          "sha256": "ea2b6136390828e7fd2a6e0fea24acfa5564d0314f56e5c53569be07e9d4f3f9"
+        },
+        {
+          "file": "data/2024_saudi_arabia/raw/drivers_session_key-9476.json",
+          "sha256": "e958c55022f93599de0bf2700831921e94c01caae6188cb7698a50f81a862dca"
+        },
+        {
+          "file": "data/2024_saudi_arabia/raw/jolpica/2024_2_qualifying.json.json",
+          "sha256": "daa4429c0422eaf65126a29a5df56b276b399b5fd945e8fde560cbda71d4462a"
+        },
+        {
+          "file": "data/2024_saudi_arabia/raw/jolpica/2024_2_results.json.json",
+          "sha256": "5312d6c6563f10b6b7349e84870cffedd3b1347dc22fcb5b4eecc53da621ec2b"
+        },
+        {
+          "file": "data/2024_saudi_arabia/raw/laps_session_key-9475.json",
+          "sha256": "95d938fbf76df1c7fec4b6b38dc4f5f8668d7091feff30c6b5c16621f6f04033"
+        },
+        {
+          "file": "data/2024_saudi_arabia/raw/laps_session_key-9476.json",
+          "sha256": "11a7413bb9e30097be450a411232237ab0726eb0e536a7323a708b9c9a85a55d"
+        },
+        {
+          "file": "data/2024_saudi_arabia/raw/race_control_session_key-9475.json",
+          "sha256": "5e5f4456caaa45d1e7a1272596da7434f45f78fedd5ae7e1affa6af790b27848"
+        },
+        {
+          "file": "data/2024_saudi_arabia/raw/race_control_session_key-9476.json",
+          "sha256": "0a7e6657ce8909c361191c27c558fe6fb3d566728e2ecd8e8e03a058c6a31fb0"
+        },
+        {
+          "file": "data/2024_saudi_arabia/raw/session_result_session_key-9476.json",
+          "sha256": "533693898117164c61655c8bcd0009810089b2884a56cc78bb659c8ef2511343"
+        },
+        {
+          "file": "data/2024_saudi_arabia/raw/session_result_session_key-9480.json",
+          "sha256": "46db7c0f34485cf7a6c4e9a2c37a0827dee8b1ecdc1aaa06153e9f3bac76ff0d"
+        },
+        {
+          "file": "data/2024_saudi_arabia/raw/sessions_year-2024_country_name-Saudi Arabia.json",
+          "sha256": "c081b65f5b0482a2b53b077a7dd49a0b0bf42384fca9502d3227ec83e2f69c46"
+        },
+        {
+          "file": "data/2024_saudi_arabia/raw/starting_grid_session_key-9476.json",
+          "sha256": "246735090ab40c0cb1cf0d816d397df332454cf5f75831d97afa2624117ac7a7"
+        },
+        {
+          "file": "data/2024_saudi_arabia/raw/stints_session_key-9475.json",
+          "sha256": "230e58f2bb78d8653c902e47c3f3c6fe291092e8b4aa5c5921402ab8ce07fc63"
+        },
+        {
+          "file": "data/2024_saudi_arabia/raw/stints_session_key-9480.json",
+          "sha256": "822e8abb495a94c5c53e791d95f3d1ba2f3964c31196f955333ce7994733d520"
+        },
+        {
+          "file": "data/2024_saudi_arabia/raw/weather_session_key-9475.json",
+          "sha256": "913fd24f3cc01c0aac587922215903157f2fcced9750af8db30e83b879e7ab95"
+        },
+        {
+          "file": "data/2024_saudi_arabia/raw/weather_session_key-9476.json",
+          "sha256": "e6d617ea67ac50f442fe1f9577297decdd2b9f78bd285876c33ab99d8f6202d5"
+        },
+        {
+          "file": "data/2024_saudi_arabia/report.json",
+          "sha256": "a817c252338d0a79dfa7c67b1b632e434afd8cbf515919474b1abd6be57bf8b1"
+        }
+      ],
+      "conflicts": [],
+      "fia_document_index": "https://www.fia.com/documents/championships/fia-formula-one-world-championship-14/season/season-2024-2043/event/Saudi%20Arabian%20Grand%20Prix"
+    },
+    {
+      "race_id": "2024_australia_gp",
+      "sources": [
+        {
+          "file": "data/2024_australia/draft_entrants.csv",
+          "sha256": "059ac3fc58a8b4cb25c3a4c720877e29db5a65cc412f3b0dd2f9426c47012dd7"
+        },
+        {
+          "file": "data/2024_australia/offline_quality_report.json",
+          "sha256": "6334cf18cb67cf7b591550f5dbff49bcc1fbe3d344a9ea560b8536b2ba37b4bd"
+        },
+        {
+          "file": "data/2024_australia/podium_labels.csv",
+          "sha256": "ccbcf0f6ced1859c4c6ba66cc880a58016f2fe5f227262afd92f685afbf93489"
+        },
+        {
+          "file": "data/2024_australia/post_grid_entrants.csv",
+          "sha256": "5d2be941aab0aa2163194b690f9a021ce60d76fcf6afb23c672c33b0d3c11438"
+        },
+        {
+          "file": "data/2024_australia/post_qualifying_entrants.csv",
+          "sha256": "6b16518fa3812e4a2cb94f466fa6b29892e632ab105aa185c7ad5b50b52f33cd"
+        },
+        {
+          "file": "data/2024_australia/quality_report.json",
+          "sha256": "6334cf18cb67cf7b591550f5dbff49bcc1fbe3d344a9ea560b8536b2ba37b4bd"
+        },
+        {
+          "file": "data/2024_australia/raw/drivers_session_key-9483.json",
+          "sha256": "9facb8e96d6bfbd98299edb65265101cbce60ebea4e792a6d965de06c40408f8"
+        },
+        {
+          "file": "data/2024_australia/raw/drivers_session_key-9484.json",
+          "sha256": "6c2e27eb648764b72ca21f3d316b83952b676c625fc9dc56ea0f07b57d5d43ce"
+        },
+        {
+          "file": "data/2024_australia/raw/jolpica/2024_3_qualifying.json.json",
+          "sha256": "e071fe6162da24b341a9724013c5df073f841f07c3b3f02ea4386b12de94e6f7"
+        },
+        {
+          "file": "data/2024_australia/raw/jolpica/2024_3_results.json.json",
+          "sha256": "2838285df3325cb05f0df362b2a6b8abafe1664c5264cda29e2891b1600ec4c9"
+        },
+        {
+          "file": "data/2024_australia/raw/laps_session_key-9483.json",
+          "sha256": "a192e3203136ef47fd2d606b6dc3b3e607b1ce3e1aff49b0f781f66bb9728959"
+        },
+        {
+          "file": "data/2024_australia/raw/laps_session_key-9484.json",
+          "sha256": "4c35e7821a134b570b51046fbd6ca14233ca15bcecdf4f0f100d7e88c5f82bee"
+        },
+        {
+          "file": "data/2024_australia/raw/race_control_session_key-9483.json",
+          "sha256": "c66cc31ea48b78f11a572e5c30240d6c56c32b3dd1686d2a40c3a393aca30bf5"
+        },
+        {
+          "file": "data/2024_australia/raw/race_control_session_key-9484.json",
+          "sha256": "9b96fae29a30bb741fdc6728eb544dcb7ea5f7d4c6133346e730cdb99a265996"
+        },
+        {
+          "file": "data/2024_australia/raw/session_result_session_key-9484.json",
+          "sha256": "2e25ff5363c15e0a4bb4069e9a3f12139eb898396bad209bd43214d029e072b2"
+        },
+        {
+          "file": "data/2024_australia/raw/session_result_session_key-9488.json",
+          "sha256": "de971efc270f9e5a2f8a3bfff2eb2b42dfc1d0eb256ead82c60012b7931e056a"
+        },
+        {
+          "file": "data/2024_australia/raw/sessions_year-2024_country_name-Australia.json",
+          "sha256": "19442c311c22bb19f0e84dc0e15d102fac97bec78c63cca77b5cf3c4a705c0cd"
+        },
+        {
+          "file": "data/2024_australia/raw/starting_grid_session_key-9484.json",
+          "sha256": "0e9afb16d15219a9129524dfffa295849729b5341f6ccc03c15262a1651225b0"
+        },
+        {
+          "file": "data/2024_australia/raw/stints_session_key-9483.json",
+          "sha256": "f6a39507033b9dcf928a24601d68fd1441b23e2915c7713fac721b816f3adaa9"
+        },
+        {
+          "file": "data/2024_australia/raw/stints_session_key-9488.json",
+          "sha256": "c22d45a681e5f2c2650a80815a1dd60d0dc03d6ae8ecb82ae2d1551c63b5429e"
+        },
+        {
+          "file": "data/2024_australia/raw/weather_session_key-9483.json",
+          "sha256": "b8156941c6e1f54466c3d28ca248bbec65f175413161be0499b6592c643aed44"
+        },
+        {
+          "file": "data/2024_australia/raw/weather_session_key-9484.json",
+          "sha256": "a555c9a8c1da8cae129da5c44962397aa974414ddfc6c41409ddcc067d3f4935"
+        },
+        {
+          "file": "data/2024_australia/report.json",
+          "sha256": "99cc3862ff2b4968cc29a1165dd3ac5e40060e3f4ba74616ee6e9f50d5e50255"
+        },
+        {
+          "url": "https://www.fia.com/sites/default/files/decision-document/2024%20Australian%20Grand%20Prix%20-%20Final%20Starting%20Grid.pdf",
+          "file": null
+        }
+      ],
+      "conflicts": [
+        "Car 24: FIA final grid pit-lane start"
+      ],
+      "fia_document_index": "https://www.fia.com/documents/championships/fia-formula-one-world-championship-14/season/season-2024-2043/event/Australian%20Grand%20Prix"
+    },
+    {
+      "race_id": "2024_japan_gp",
+      "sources": [
+        {
+          "file": "data/2024_japan/draft_entrants.csv",
+          "sha256": "ec4631ddae97659b47cd79137be5caae866529aca721c35ba4082d19b7db7da8"
+        },
+        {
+          "file": "data/2024_japan/offline_quality_report.json",
+          "sha256": "8d6dfac2c4f8be59c6fdbdb64c53cb0eedfcd342e873f32050a82885a4acd5d4"
+        },
+        {
+          "file": "data/2024_japan/podium_labels.csv",
+          "sha256": "a8479fcd7882475e08cc04b7f5223919919db6ca848a90a78ec7f128a6ee93a0"
+        },
+        {
+          "file": "data/2024_japan/post_grid_entrants.csv",
+          "sha256": "a67228eae05bb4555412a235ff10d8a46dc53c4c9a153806e6183e2af2dd0a1b"
+        },
+        {
+          "file": "data/2024_japan/post_qualifying_entrants.csv",
+          "sha256": "ac6bffa66afd17d3cd75b2244967aaed3ee5178cd93ee2e0326440aa714e6040"
+        },
+        {
+          "file": "data/2024_japan/quality_report.json",
+          "sha256": "8d6dfac2c4f8be59c6fdbdb64c53cb0eedfcd342e873f32050a82885a4acd5d4"
+        },
+        {
+          "file": "data/2024_japan/raw/drivers_session_key-9491.json",
+          "sha256": "8945e91ba5876adeca754ae9991d6b46ad1463f208ab4bd9b3b5987b76696005"
+        },
+        {
+          "file": "data/2024_japan/raw/drivers_session_key-9492.json",
+          "sha256": "e23fd38b88123d65ae6ce4da11bc9cd48b750009d43f8d845266d4b2111d29a0"
+        },
+        {
+          "file": "data/2024_japan/raw/jolpica/2024_4_qualifying.json.json",
+          "sha256": "b54e0c11c339b57a1439ae4ddff70cf0488e4c858d89617beced8c535bd5c4ec"
+        },
+        {
+          "file": "data/2024_japan/raw/jolpica/2024_4_results.json.json",
+          "sha256": "e2ba7bee382d0c7b2be90db2cd197bf9ecdf58fb4631803cf008f5f89dfa3808"
+        },
+        {
+          "file": "data/2024_japan/raw/laps_session_key-9491.json",
+          "sha256": "63cfd6adbd7aec71a8ba1715718b9aef4c46b13d567188be705bc3627e9ace97"
+        },
+        {
+          "file": "data/2024_japan/raw/laps_session_key-9492.json",
+          "sha256": "6c592292d3758b1e2fc10cfbd6b8355f7238b0295e01efb2297cb32df3253ff7"
+        },
+        {
+          "file": "data/2024_japan/raw/race_control_session_key-9491.json",
+          "sha256": "46aff927898911d473e049bfd246564a8fe7c54dd42222a3f635e588e6f370c5"
+        },
+        {
+          "file": "data/2024_japan/raw/race_control_session_key-9492.json",
+          "sha256": "d59eda5c856867fc9f7cb18e91c1b0d4644c6064fef60aef689af181622721aa"
+        },
+        {
+          "file": "data/2024_japan/raw/session_result_session_key-9492.json",
+          "sha256": "733372dd3cf7b33e6172c155773004bbf889234a7fb62044093ecd5be2011675"
+        },
+        {
+          "file": "data/2024_japan/raw/session_result_session_key-9496.json",
+          "sha256": "c02af966da0689ed0e75ce24c35057a65ce7ecabd73984b457689dfd475fa529"
+        },
+        {
+          "file": "data/2024_japan/raw/sessions_year-2024_country_name-Japan.json",
+          "sha256": "c8e9e7faa380be2640c2688bfab10a01a6cf98a809b169299deb8ed0f75cabf4"
+        },
+        {
+          "file": "data/2024_japan/raw/starting_grid_session_key-9492.json",
+          "sha256": "0b0792fb475e6868fc858df990c64d87c7b91f9f573d399c07cc8434ac2d59e6"
+        },
+        {
+          "file": "data/2024_japan/raw/stints_session_key-9491.json",
+          "sha256": "98e06b487ce5cc37ebd7bf4dc52ea72baa991262bce6389f9ab068659cbffa01"
+        },
+        {
+          "file": "data/2024_japan/raw/stints_session_key-9496.json",
+          "sha256": "2a0056866fdb58c2c01d3ea33f297929c23a0d684fa59e72dec0ad8ef6f9113a"
+        },
+        {
+          "file": "data/2024_japan/raw/weather_session_key-9491.json",
+          "sha256": "269dea64e40c9473ac1dde781449d69e57b909a4a4b965e9a91e38d6310d76a8"
+        },
+        {
+          "file": "data/2024_japan/raw/weather_session_key-9492.json",
+          "sha256": "e48d022f48a73824b8a2239a013b7b550dee40995c7e10309cfa8217358e0944"
+        },
+        {
+          "file": "data/2024_japan/report.json",
+          "sha256": "a0316b4cd6da4363a8d7983b632215ed81b0fe0c5c1e448a4ec04a09344405c2"
+        }
+      ],
+      "conflicts": [],
+      "fia_document_index": "https://www.fia.com/documents/championships/fia-formula-one-world-championship-14/season/season-2024-2043/event/Japanese%20Grand%20Prix"
+    },
+    {
+      "race_id": "2024_china_gp",
+      "sources": [
+        {
+          "file": "data/2024_china/draft_entrants.csv",
+          "sha256": "082a4b193322e6d615fe8044ed73021a5e0f021f12e9d835674bc19adaa510d9"
+        },
+        {
+          "file": "data/2024_china/offline_quality_report.json",
+          "sha256": "e0f35fe1c5fb3fd374122c0cabb378fb6d316dae31e1048d4ebd628bf78cfd62"
+        },
+        {
+          "file": "data/2024_china/podium_labels.csv",
+          "sha256": "225eaa2c936a376eda102089a0d8e6f962dbb6a244c077cbf42b3e4fb830d310"
+        },
+        {
+          "file": "data/2024_china/post_grid_entrants.csv",
+          "sha256": "eecc167ad86f73208982e896b54932270569214d4d1ed721c317d9304ee75082"
+        },
+        {
+          "file": "data/2024_china/post_qualifying_entrants.csv",
+          "sha256": "8ad591ec8bef2850838d55b5a6f4eee894ce827d2f463bc52ad2f55fd5d662e7"
+        },
+        {
+          "file": "data/2024_china/quality_report.json",
+          "sha256": "e0f35fe1c5fb3fd374122c0cabb378fb6d316dae31e1048d4ebd628bf78cfd62"
+        },
+        {
+          "file": "data/2024_china/raw/drivers_session_key-9663.json",
+          "sha256": "5abceecee68acd8b57097b86451bbe43320ee2593d1848922d18dbe386521001"
+        },
+        {
+          "file": "data/2024_china/raw/drivers_session_key-9664.json",
+          "sha256": "b0767331d6389452c2a14594f0cde9d9ac7751ac7a996908cc71178997728fc6"
+        },
+        {
+          "file": "data/2024_china/raw/jolpica/2024_5_qualifying.json.json",
+          "sha256": "45faf35e21667917d1575f00575a3c491e884acd1c5a70d1702e43938c98e5b7"
+        },
+        {
+          "file": "data/2024_china/raw/jolpica/2024_5_results.json.json",
+          "sha256": "6898111702206eca270ea4409577536b71afec3a3571e155f74ff92e88aea57b"
+        },
+        {
+          "file": "data/2024_china/raw/laps_session_key-9663.json",
+          "sha256": "638d86570e5cb51050a919ca44ea44e029e95370f0d6650f2dca401ab5a6994c"
+        },
+        {
+          "file": "data/2024_china/raw/laps_session_key-9664.json",
+          "sha256": "46d33f9c1e88847f8498ef6332df01b5abec714369099f64eb4f1a932913a5a6"
+        },
+        {
+          "file": "data/2024_china/raw/race_control_session_key-9663.json",
+          "sha256": "5c9451a578a5777ded49e31beeabf7474684a5f3f8f84f6a74971c4fd6dbf1fd"
+        },
+        {
+          "file": "data/2024_china/raw/race_control_session_key-9664.json",
+          "sha256": "a62af49a03a29b37617516fafd3f366bea77bcc930bb5aee9497b6ebeb6dcbb8"
+        },
+        {
+          "file": "data/2024_china/raw/session_result_session_key-9664.json",
+          "sha256": "469ae30b295dbe93039327e00529a18f3bc0183db9650f73a296bb5ccf682c07"
+        },
+        {
+          "file": "data/2024_china/raw/session_result_session_key-9673.json",
+          "sha256": "d9467b64f74f111f5f0ded9a6b2668d157f75bc802521efb699f23247ce18dfc"
+        },
+        {
+          "file": "data/2024_china/raw/sessions_year-2024_country_name-China.json",
+          "sha256": "deb289ed7acfced80d59b63815c2b3b14ef414a144fa3877321087acfa82f6f9"
+        },
+        {
+          "file": "data/2024_china/raw/starting_grid_session_key-9664.json",
+          "sha256": "d761218aeb3399b7e31411adebdd277292851bc21c6013f7c714306aa4b9e68b"
+        },
+        {
+          "file": "data/2024_china/raw/stints_session_key-9663.json",
+          "sha256": "fbc000cccfe85bc2dcbf0b8fbf5a7f6319c2b5d60c052b5d02bb351d84287af9"
+        },
+        {
+          "file": "data/2024_china/raw/stints_session_key-9673.json",
+          "sha256": "80ea083a981ce850d2464681a4b256282c0e27e7a151cd1f973a3ce893afb7d7"
+        },
+        {
+          "file": "data/2024_china/raw/weather_session_key-9663.json",
+          "sha256": "b2dc8d4593f59dfe8fee3bb1dc4048cdfb4fd4656979f1152eff9734df3be5fc"
+        },
+        {
+          "file": "data/2024_china/raw/weather_session_key-9664.json",
+          "sha256": "ea95595a0f71ff13a159983fd1e3e9f8a34ab07af2c85482ba427272d2e0d7ef"
+        },
+        {
+          "file": "data/2024_china/report.json",
+          "sha256": "f7b4b8f996c098746e0a8a57489c441a185fca364a2014b14a0e1435e662836c"
+        },
+        {
+          "url": "https://www.fia.com/sites/default/files/decision-document/2024%20Chinese%20Grand%20Prix%20-%20Final%20Starting%20Grid.pdf",
+          "file": null
+        }
+      ],
+      "conflicts": [
+        "Car 2: FIA final grid pit-lane start"
+      ],
+      "fia_document_index": "https://www.fia.com/documents/championships/fia-formula-one-world-championship-14/season/season-2024-2043/event/Chinese%20Grand%20Prix"
+    },
+    {
+      "race_id": "2024_monaco_gp",
+      "sources": [
+        {
+          "file": "data/2024_monaco/draft_entrants.csv",
+          "sha256": "b9841de973ddededb61a7b7c8acb70ff583590940c3384a3bf2070dfb00c66c1"
+        },
+        {
+          "file": "data/2024_monaco/podium_labels.csv",
+          "sha256": "1c5f68ea0e445fbd073eca2137163590d0c70070b72023084048a9d4e75ce062"
+        },
+        {
+          "file": "data/2024_monaco/post_grid_entrants.csv",
+          "sha256": "11f85749a1aa30168b1399eb28ff5dce436e6e1f8d0e100c19c94dd0f64abe82"
+        },
+        {
+          "file": "data/2024_monaco/post_qualifying_entrants.csv",
+          "sha256": "c00dcd735277fcf63564bb25b1aede13f6bd134ca9441216b6104b905a5d420f"
+        },
+        {
+          "file": "data/2024_monaco/raw/drivers_session_key-9518.json",
+          "sha256": "c31cd8c09b07f11623d4848fc6c98660d2a47157f6516a5802f9e6f489e364cd"
+        },
+        {
+          "file": "data/2024_monaco/raw/drivers_session_key-9519.json",
+          "sha256": "d36ec18bf6f8f2ef5ce734b7aff30a4a15c4157f101e7d690335ba199e7dd63c"
+        },
+        {
+          "file": "data/2024_monaco/raw/jolpica/2024_8_qualifying.json.json",
+          "sha256": "17ba7375b489841ed9998765a773c471277fba6863ba97e21e78d4ab281c62c5"
+        },
+        {
+          "file": "data/2024_monaco/raw/jolpica/2024_8_results.json.json",
+          "sha256": "7f9c9c7d5068121ac78c123765150fba4b9e015c0f18f6ea92dd54e50a97f12c"
+        },
+        {
+          "file": "data/2024_monaco/raw/laps_session_key-9518.json",
+          "sha256": "8d360f993d196725b4b33fb9a3401db395bef43c7ecbc77db9ed1f8179723174"
+        },
+        {
+          "file": "data/2024_monaco/raw/laps_session_key-9519.json",
+          "sha256": "af1e4b6692da782355e090a459a9e635d352a5671f5a8033db82080636062ac8"
+        },
+        {
+          "file": "data/2024_monaco/raw/race_control_session_key-9518.json",
+          "sha256": "c8f45956da230062f4d26ebcc36b13d070fbf9ce3852b82ea41b692ec0782e3c"
+        },
+        {
+          "file": "data/2024_monaco/raw/race_control_session_key-9519.json",
+          "sha256": "2840652fc0796128db73cee84e68ea79825c04fad7b87fbbc12b5fc2e7c01030"
+        },
+        {
+          "file": "data/2024_monaco/raw/session_result_session_key-9519.json",
+          "sha256": "18d187d59ad5a05aa7541d62efd6f371adee1c0bc8909503d335d2400794e89a"
+        },
+        {
+          "file": "data/2024_monaco/raw/session_result_session_key-9523.json",
+          "sha256": "f79e717275a4ea02a69f3e90ab424724b786b2e37b6e232618fc7080f1d616f1"
+        },
+        {
+          "file": "data/2024_monaco/raw/sessions_year-2024_country_name-Monaco.json",
+          "sha256": "12cf8b2ce9bb1f65a260488cf38fd136cd205e90770d8d9077cc1c36ba543d53"
+        },
+        {
+          "file": "data/2024_monaco/raw/starting_grid_session_key-9519.json",
+          "sha256": "d261549e001ba07662ebc880c087a690a1bcab142e90aa5ea70f5c88bb450d40"
+        },
+        {
+          "file": "data/2024_monaco/raw/stints_session_key-9518.json",
+          "sha256": "4171f8f2c73c27df8cc9b16813c8951e2a5b0af117aec78eedb7e041b3eb656a"
+        },
+        {
+          "file": "data/2024_monaco/raw/stints_session_key-9523.json",
+          "sha256": "7618c1fe0b0d85cff3831b533ce67b745e9a95b90627a987431612c43ace3a10"
+        },
+        {
+          "file": "data/2024_monaco/raw/weather_session_key-9518.json",
+          "sha256": "308b5bdf4d4e3a91d095b259ada331a81fa6af032c02fd435cbd5c381b5cee64"
+        },
+        {
+          "file": "data/2024_monaco/raw/weather_session_key-9519.json",
+          "sha256": "464a60b5604213001769f0f1af934bd2a054c564e150f043174882f671c6758f"
+        },
+        {
+          "file": "data/2024_monaco/report.json",
+          "sha256": "d7b8369401bba9f3c0f9b75699c305e54a625bc94ea9423000034eca72028b1b"
+        },
+        {
+          "url": "https://www.fia.com/sites/default/files/decision-document/2024%20Monaco%20Grand%20Prix%20-%20Infringement%20-%20Car%2020%20-%20Technical%20non-compliance.pdf",
+          "file": null
+        },
+        {
+          "url": "https://www.fia.com/sites/default/files/decision-document/2024%20Monaco%20Grand%20Prix%20-%20Infringement%20-%20Car%2027%20-%20Technical%20non-compliance.pdf",
+          "file": null
+        }
+      ],
+      "conflicts": [],
+      "fia_document_index": "https://www.fia.com/documents/championships/fia-formula-one-world-championship-14/season/season-2024-2043/event/Monaco%20Grand%20Prix"
+    },
+    {
+      "race_id": "2024_canada_gp",
+      "sources": [
+        {
+          "file": "data/2024_canada/draft_entrants.csv",
+          "sha256": "91e06ba7b7edccef9f0d354310fe97c6d7c122c16052209c223cac0dc08ec357"
+        },
+        {
+          "file": "data/2024_canada/podium_labels.csv",
+          "sha256": "dfc4d01ba665045930c5b8256ac120abddd50f3a03f93d2ae7bcf8352b2fb84c"
+        },
+        {
+          "file": "data/2024_canada/post_grid_entrants.csv",
+          "sha256": "6045ff2ffd2f26c1c132f6a0ae47eab15e8dc1d064a20207e10c94aa5f7d8a9c"
+        },
+        {
+          "file": "data/2024_canada/post_qualifying_entrants.csv",
+          "sha256": "e2ae7413ac59fa0ff299a6082352e264ee5810b8f1e43f163a82aa20756ae775"
+        },
+        {
+          "file": "data/2024_canada/raw/drivers_session_key-9526.json",
+          "sha256": "58e4410dca91520e926efd794e063d07e1628a337a160f5666b30d9d72a4047f"
+        },
+        {
+          "file": "data/2024_canada/raw/drivers_session_key-9527.json",
+          "sha256": "101875059c9aad85de7421168d02b6a222985aafe8719590cde152e33ade0df2"
+        },
+        {
+          "file": "data/2024_canada/raw/jolpica/2024_9_qualifying.json.json",
+          "sha256": "7ae995cf5094f23cf1981d1542578d0eff65865cdce2a0efc9d5acde41d57a8a"
+        },
+        {
+          "file": "data/2024_canada/raw/jolpica/2024_9_results.json.json",
+          "sha256": "9b81baafe933affe7eb9abbbe6dc2c2743ae7a2f77adbb3bff60a6fb1bb87425"
+        },
+        {
+          "file": "data/2024_canada/raw/laps_session_key-9526.json",
+          "sha256": "2f5265a271daf0fccb3150e5a4ae3845e4080b0832c089a0df49441b4c21125b"
+        },
+        {
+          "file": "data/2024_canada/raw/laps_session_key-9527.json",
+          "sha256": "d0a8a58812e7a9406ac3c6ed50f4c23ba5ebba0ff017bf086894f23efa44f5ac"
+        },
+        {
+          "file": "data/2024_canada/raw/race_control_session_key-9526.json",
+          "sha256": "20d6baaabce6545b5121204f2e2160431e205dde78489ea2e15ecc0362077939"
+        },
+        {
+          "file": "data/2024_canada/raw/race_control_session_key-9527.json",
+          "sha256": "9fa03afeb7b1b0af715890bd5b9e3ec931da0807e136532efc9a56fa0eaf6738"
+        },
+        {
+          "file": "data/2024_canada/raw/session_result_session_key-9527.json",
+          "sha256": "301641afe1149e8b31a4fc0de740ced3cf62ff7d72ab197e1cdd0db658bf7e28"
+        },
+        {
+          "file": "data/2024_canada/raw/session_result_session_key-9531.json",
+          "sha256": "87e53a22b81137c1964eb1b31245b2cadc18532c4a7284fe8ef219801828dba5"
+        },
+        {
+          "file": "data/2024_canada/raw/sessions_year-2024_country_name-Canada.json",
+          "sha256": "da36172693d562f4b89daa93596a7c3ec131397848226f07fbe5afbf9f8011bc"
+        },
+        {
+          "file": "data/2024_canada/raw/starting_grid_session_key-9527.json",
+          "sha256": "258e16024edb8a05d0c64189d465c0bce5db9d99047ab562bec41a7b4c79cf2b"
+        },
+        {
+          "file": "data/2024_canada/raw/stints_session_key-9526.json",
+          "sha256": "184ad667cb8ab8b2dda9850187cfb9c68f00f23736af6becc3d032f36e017590"
+        },
+        {
+          "file": "data/2024_canada/raw/stints_session_key-9531.json",
+          "sha256": "7a4be8a37aaa66cc265f1de24f9a9bfb22e4bb7cf4a99b82804bbe99221f7e28"
+        },
+        {
+          "file": "data/2024_canada/raw/weather_session_key-9526.json",
+          "sha256": "b9cb869782f17510400a43d773e61b4802405e01ee752e60ed519c8769b5534f"
+        },
+        {
+          "file": "data/2024_canada/raw/weather_session_key-9527.json",
+          "sha256": "7a8b4420f27e27bbe1fc83a6cacbe9e8dcddd9d0f8e7b8a316f0ae691f9f59b7"
+        },
+        {
+          "file": "data/2024_canada/report.json",
+          "sha256": "1d1954fd81f39f9498d3f05b6dc244b3f0650e391ddec09419808c3d9d2c6df4"
+        },
+        {
+          "url": "https://www.fia.com/sites/default/files/decision-document/2024%20Canadian%20Grand%20Prix%20-%20Final%20Starting%20Grid.pdf",
+          "file": null
+        }
+      ],
+      "conflicts": [
+        "Car 24: FIA final grid pit-lane start",
+        "Car 77: FIA final grid pit-lane start"
+      ],
+      "fia_document_index": "https://www.fia.com/documents/championships/fia-formula-one-world-championship-14/season/season-2024-2043/event/Canadian%20Grand%20Prix"
+    },
+    {
+      "race_id": "2024_spain_gp",
+      "sources": [
+        {
+          "file": "data/2024_spain/draft_entrants.csv",
+          "sha256": "bdb1356c3f70b1bd31935fa88683461ef22b83d34aedde5175ad21d6cb5e7427"
+        },
+        {
+          "file": "data/2024_spain/podium_labels.csv",
+          "sha256": "a480d6f7f6fc6269b69b8004efac84e1095248da888ddeff21e394a8731f67ba"
+        },
+        {
+          "file": "data/2024_spain/post_grid_entrants.csv",
+          "sha256": "2267b5b3aeb783efbd294dcb594aeb3e36bdadf33572f8bbf594edffff20f1b7"
+        },
+        {
+          "file": "data/2024_spain/post_qualifying_entrants.csv",
+          "sha256": "41ed6063c344b301c00ea1d939157b04ca31c3ffeef1645a04f3c2d0867ab344"
+        },
+        {
+          "file": "data/2024_spain/raw/drivers_session_key-9534.json",
+          "sha256": "06a48473552bf3a8cc2aa28beec10c78192441e55cdf4fcc407c391319b6009e"
+        },
+        {
+          "file": "data/2024_spain/raw/drivers_session_key-9535.json",
+          "sha256": "be3bb30c392106df38f066f240b61cafe27c7db487306d129cf0845478bcf115"
+        },
+        {
+          "file": "data/2024_spain/raw/jolpica/2024_10_qualifying.json.json",
+          "sha256": "c8aaf5ee07a5283c7fc9a587c1cd467d8a2e0666ee4e8f30a906a99fabf6d8b1"
+        },
+        {
+          "file": "data/2024_spain/raw/jolpica/2024_10_results.json.json",
+          "sha256": "36bdc2db1a9166698d1dd00911c9499f8f0cfaa41646a5f2991257a4c8a60d28"
+        },
+        {
+          "file": "data/2024_spain/raw/laps_session_key-9534.json",
+          "sha256": "d95bdf7ee8e946847b9143ad14c32472d97637dcfd4e7f73b46697bcd3d48ba4"
+        },
+        {
+          "file": "data/2024_spain/raw/laps_session_key-9535.json",
+          "sha256": "0cc38f0393cd512ebf0fa77b793815529c9a944bc573053513118081d21ca5f0"
+        },
+        {
+          "file": "data/2024_spain/raw/race_control_session_key-9534.json",
+          "sha256": "27bf7ea7a8e7ad74bfa67fe01b6fab1322d9c1b235ec1e06eda5489b599909b4"
+        },
+        {
+          "file": "data/2024_spain/raw/race_control_session_key-9535.json",
+          "sha256": "d005bdf7a2e85735fb48a59a2c924b85f6ef3df59d4f02633eeb32348f2c52f0"
+        },
+        {
+          "file": "data/2024_spain/raw/session_result_session_key-9535.json",
+          "sha256": "699e8377f4dc02c72f37742133c7ba49a94c8e18a317e23742a958a6c769b023"
+        },
+        {
+          "file": "data/2024_spain/raw/session_result_session_key-9539.json",
+          "sha256": "a17c5a07df8516676a05a725f6051a2b4367b0fddec7bee4f6e742a29e312aff"
+        },
+        {
+          "file": "data/2024_spain/raw/sessions_year-2024_country_name-Spain.json",
+          "sha256": "b3533c49e7b127f6b239dc7c75b38e2075fd6c1e2f90efb23bab5c9ccad5fa1e"
+        },
+        {
+          "file": "data/2024_spain/raw/starting_grid_session_key-9535.json",
+          "sha256": "c96654c8514cd30897422fded3e3143c1f21dfec7c05f3043c9be26894950ca0"
+        },
+        {
+          "file": "data/2024_spain/raw/stints_session_key-9534.json",
+          "sha256": "f7a981b212fabcc7507d87d7b0c7ca0186f6c50664aef7393a977ac646617cc1"
+        },
+        {
+          "file": "data/2024_spain/raw/stints_session_key-9539.json",
+          "sha256": "d941631196dd14acad5aa525abe9cd3f5ff9fa9bf4e127acc2043e5a758de6f4"
+        },
+        {
+          "file": "data/2024_spain/raw/weather_session_key-9534.json",
+          "sha256": "6f86b296d6d710b52dd02a05a21e600ddfc9c438f109d59ce47a5f720db5196e"
+        },
+        {
+          "file": "data/2024_spain/raw/weather_session_key-9535.json",
+          "sha256": "e9d955f6ac54ab75e9e546f6e377964393bac63f6a1698e68d63b2b31fe02cbf"
+        },
+        {
+          "file": "data/2024_spain/report.json",
+          "sha256": "2c52b6aa29489ee45d6c75f52d87e841818ac100e76b279aba30cae90b14917b"
+        },
+        {
+          "url": "https://www.fia.com/sites/default/files/decision-document/2024%20Spanish%20Grand%20Prix%20-%20Final%20Starting%20Grid.pdf",
+          "file": null
+        }
+      ],
+      "conflicts": [
+        "Car 23: FIA final grid pit-lane start"
+      ],
+      "fia_document_index": "https://www.fia.com/documents/championships/fia-formula-one-world-championship-14/season/season-2024-2043/event/Spanish%20Grand%20Prix"
+    },
+    {
+      "race_id": "2024_austria_gp",
+      "sources": [
+        {
+          "url": "https://api.openf1.org/v1/sessions?year=2024&country_name=Austria",
+          "retrieved_at_utc": "2026-11-28T08:04:31.322101+00:00",
+          "file": "sessions_2024.json",
+          "sha256": "807bcdd9a63c66e03389668f843c5c59688de63e2c7372ce314b35cfc96c7d69"
+        },
+        {
+          "url": "https://api.openf1.org/v1/laps?session_key=9540",
+          "retrieved_at_utc": "2026-11-28T08:04:33.281030+00:00",
+          "file": "laps_9540.json",
+          "sha256": "5fbe786b83864e10272fd52fafe3cc30b7ead22809b5935511004ab8dc374716"
+        },
+        {
+          "url": "https://api.openf1.org/v1/race_control?session_key=9540",
+          "retrieved_at_utc": "2026-11-28T08:04:34.554452+00:00",
+          "file": "race_control_9540.json",
+          "sha256": "8e999f8825332e9386e5d4853e18c917e5e33d0ab9133ed976ee0f1dc3072eab"
+        },
+        {
+          "url": "https://api.openf1.org/v1/drivers?session_key=9541",
+          "retrieved_at_utc": "2026-11-28T08:04:35.790364+00:00",
+          "file": "drivers_9541.json",
+          "sha256": "8d2bae79f0759491f199c73a5c191260cc0cd338230315ad0470c421bd1596fd"
+        },
+        {
+          "url": "https://api.openf1.org/v1/laps?session_key=9541",
+          "retrieved_at_utc": "2026-11-28T08:04:37.528720+00:00",
+          "file": "laps_9541.json",
+          "sha256": "ec265076bfadea43d9b12165561307d9ae363ac79a67117d7b7e727bc95815a7"
+        },
+        {
+          "url": "https://api.openf1.org/v1/weather?session_key=9541",
+          "retrieved_at_utc": "2026-11-28T08:04:38.944128+00:00",
+          "file": "weather_9541.json",
+          "sha256": "cd72623bdd9d3e9b009dee293d1914e92411f193a5cb4e635ac3081ac7f49d63"
+        },
+        {
+          "url": "https://api.openf1.org/v1/session_result?session_key=9541",
+          "retrieved_at_utc": "2026-11-28T08:04:40.202343+00:00",
+          "file": "session_result_9541.json",
+          "sha256": "d23c3e8459ce64b3d2d01395942361538d82b18b171aa28601d25dcb4f6cdcc6"
+        },
+        {
+          "url": "https://api.openf1.org/v1/race_control?session_key=9541",
+          "retrieved_at_utc": "2026-11-28T08:04:41.482757+00:00",
+          "file": "race_control_9541.json",
+          "sha256": "8134c4b5ea6d4dfaa2a57aa3c1c8066d5bd1037f0b54612115763ea810aefbe3"
+        },
+        {
+          "url": "https://api.openf1.org/v1/starting_grid?session_key=9541",
+          "retrieved_at_utc": "2026-11-28T08:04:42.759040+00:00",
+          "file": "starting_grid_9541.json",
+          "sha256": "b1cd5bc827a048005f5b5cd953e596c43e09b4c93f9719317a437a81e1b1fcb6"
+        },
+        {
+          "url": "https://api.openf1.org/v1/session_result?session_key=9550",
+          "retrieved_at_utc": "2026-11-28T08:04:44.028021+00:00",
+          "file": "session_result_9550.json",
+          "sha256": "36e11cd7c55c705b272cd5cc40e23c73044f6cd396edf160839d758c0c120824"
+        },
+        {
+          "url": "https://api.openf1.org/v1/race_control?session_key=9550",
+          "retrieved_at_utc": "2026-11-28T08:04:45.620844+00:00",
+          "file": "race_control_9550.json",
+          "sha256": "90c29dba3336f3fc459ff5713df2001a1a155311f9c94c383fb1b82b5e7d2ac1"
+        },
+        {
+          "url": "https://api.jolpi.ca/ergast/f1/2024/11/results/?limit=100",
+          "retrieved_at_utc": "2026-11-28T08:04:47.533916+00:00",
+          "file": "jolpica_results.json",
+          "sha256": "73a57ae9de043450527aa6dc58f8cc033e46548ac0813e6a0a1d568ce495a31a"
+        },
+        {
+          "url": "https://api.jolpi.ca/ergast/f1/2024/11/qualifying/?limit=100",
+          "retrieved_at_utc": "2026-11-28T08:04:49.427637+00:00",
+          "file": "jolpica_qualifying.json",
+          "sha256": "68b0fd502d3c25e9542f6bd6254b24175c0ac5a1c10cf79adf20a03f51bda479"
+        },
+        {
+          "url": "https://www.fia.com/sites/default/files/decision-document/2024%20Austrian%20Grand%20Prix%20-%20Final%20Starting%20Grid.pdf",
+          "file": null
+        },
+        {
+          "url": "https://www.fia.com/sites/default/files/decision-document/2024%20Austrian%20Grand%20Prix%20-%20Final%20Race%20Classification.pdf",
+          "file": null
+        }
+      ],
+      "conflicts": [
+        "Car 24: FIA final grid pit-lane start"
+      ],
+      "fia_document_index": "https://www.fia.com/documents/championships/fia-formula-one-world-championship-14/season/season-2024-2043/event/Austrian%20Grand%20Prix"
+    },
+    {
+      "race_id": "2024_great_britain_gp",
+      "sources": [
+        {
+          "url": "https://api.openf1.org/v1/sessions?year=2024&country_name=United+Kingdom",
+          "retrieved_at_utc": "2026-11-28T08:05:29.052642+00:00",
+          "file": "sessions_2024.json",
+          "sha256": "6ad5afb1e098e456fd349b4e387fb9ceca6903f92d2bb7445d43a30ea8776232"
+        },
+        {
+          "url": "https://api.openf1.org/v1/laps?session_key=9551",
+          "retrieved_at_utc": "2026-11-28T08:05:31.099618+00:00",
+          "file": "laps_9551.json",
+          "sha256": "06148a05377ac22563968ccf33df6c169accba4f393115de667f270ec8b90c61"
+        },
+        {
+          "url": "https://api.openf1.org/v1/race_control?session_key=9551",
+          "retrieved_at_utc": "2026-11-28T08:05:32.568532+00:00",
+          "file": "race_control_9551.json",
+          "sha256": "ffb6b1ec23cf9416d682325ae98313c94ae06102dfc13ef9fd53d627f2408a43"
+        },
+        {
+          "url": "https://api.openf1.org/v1/laps?session_key=9553",
+          "retrieved_at_utc": "2026-11-28T08:05:34.663134+00:00",
+          "file": "laps_9553.json",
+          "sha256": "b5fab3cc9c93ca5db5dc464aab5da1f24d3bcdc53504dd18944ea260f71cc018"
+        },
+        {
+          "url": "https://api.openf1.org/v1/race_control?session_key=9553",
+          "retrieved_at_utc": "2026-11-28T08:05:36.140585+00:00",
+          "file": "race_control_9553.json",
+          "sha256": "d01a2b2c3d2b62c712f749bcef937b8fd32963b866daab0268331b3cde588869"
+        },
+        {
+          "url": "https://api.openf1.org/v1/drivers?session_key=9554",
+          "retrieved_at_utc": "2026-11-28T08:05:37.627601+00:00",
+          "file": "drivers_9554.json",
+          "sha256": "68076e683ff985535fdeaef63ccb15c5a514a1ec7cfdd030b44d85b6aa39825b"
+        },
+        {
+          "url": "https://api.openf1.org/v1/laps?session_key=9554",
+          "retrieved_at_utc": "2026-11-28T08:05:39.575837+00:00",
+          "file": "laps_9554.json",
+          "sha256": "0b458ce428118bb8640d27da3341054222c3d2a4a0a005ecdcafb35499fd1169"
+        },
+        {
+          "url": "https://api.openf1.org/v1/weather?session_key=9554",
+          "retrieved_at_utc": "2026-11-28T08:05:41.214835+00:00",
+          "file": "weather_9554.json",
+          "sha256": "5d552d4d36c3e5abd420ec4609aacb07baf94a4d3ba27fe659def4e52d5925c3"
+        },
+        {
+          "url": "https://api.openf1.org/v1/session_result?session_key=9554",
+          "retrieved_at_utc": "2026-11-28T08:05:42.681074+00:00",
+          "file": "session_result_9554.json",
+          "sha256": "1ffba5f61c1af7410d0c220c02cfa2fdad9229ec9d9841e857299adcb8df0706"
+        },
+        {
+          "url": "https://api.openf1.org/v1/race_control?session_key=9554",
+          "retrieved_at_utc": "2026-11-28T08:05:44.299846+00:00",
+          "file": "race_control_9554.json",
+          "sha256": "be9d552ca7425f3d4223db2a20c74019a618373f47a4dc6620355ce4b56bcf88"
+        },
+        {
+          "url": "https://api.openf1.org/v1/starting_grid?session_key=9554",
+          "retrieved_at_utc": "2026-11-28T08:05:45.744644+00:00",
+          "file": "starting_grid_9554.json",
+          "sha256": "2756d70fb5fea52c0831f1f9ca02481a69b6c26d793b28ec2f1703c1b8e5f679"
+        },
+        {
+          "url": "https://api.openf1.org/v1/session_result?session_key=9558",
+          "retrieved_at_utc": "2026-11-28T08:05:47.184147+00:00",
+          "file": "session_result_9558.json",
+          "sha256": "2c71ff0680f2653a860439a5f5e21d5dc19b3a95fc36ab48b4833d98509b04fb"
+        },
+        {
+          "url": "https://api.openf1.org/v1/race_control?session_key=9558",
+          "retrieved_at_utc": "2026-11-28T08:05:48.816436+00:00",
+          "file": "race_control_9558.json",
+          "sha256": "faa69eb71effb0310023106130c1dfdedc21b5693bf28113adb3812656fc63d1"
+        },
+        {
+          "url": "https://api.jolpi.ca/ergast/f1/2024/12/results/?limit=100",
+          "retrieved_at_utc": "2026-11-28T08:04:52.291393+00:00",
+          "file": "jolpica_results.json",
+          "sha256": "8d294e0dd06c6eb6c1661df99c158c98afead80bf61877b03cb9c886cfba1c08"
+        },
+        {
+          "url": "https://api.jolpi.ca/ergast/f1/2024/12/qualifying/?limit=100",
+          "retrieved_at_utc": "2026-11-28T08:04:54.238413+00:00",
+          "file": "jolpica_qualifying.json",
+          "sha256": "2906f09d851a2e9d46d61a1867939379edd38ff5ab725a646e4c52e015f7de9b"
+        },
+        {
+          "url": "https://www.fia.com/sites/default/files/decision-document/2024%20British%20Grand%20Prix%20-%20Final%20Starting%20Grid.pdf",
+          "file": null
+        },
+        {
+          "url": "https://www.fia.com/sites/default/files/decision-document/2024%20British%20Grand%20Prix%20-%20Final%20Race%20Classification.pdf",
+          "file": null
+        }
+      ],
+      "conflicts": [
+        "Car 10 grid OpenF1=20, Jolpica=19",
+        "Car 10: FIA final grid slot 19",
+        "Car 11 grid OpenF1=19, Jolpica=20",
+        "Car 11: FIA final grid pit-lane start"
+      ],
+      "fia_document_index": "https://www.fia.com/documents/championships/fia-formula-one-world-championship-14/season/season-2024-2043/event/British%20Grand%20Prix"
+    },
+    {
+      "race_id": "2024_belgium_gp",
+      "sources": [
+        {
+          "url": "https://api.openf1.org/v1/sessions?year=2024&country_name=Belgium",
+          "retrieved_at_utc": "2026-11-28T08:12:21.550510+00:00",
+          "file": "sessions_2024.json",
+          "sha256": "a3a6a52b917b58c1411699a948f2fbddd1e9ee4a03603e4c44a7368843135d92"
+        },
+        {
+          "url": "https://api.openf1.org/v1/laps?session_key=9567",
+          "retrieved_at_utc": "2026-11-28T08:12:23.572707+00:00",
+          "file": "laps_9567.json",
+          "sha256": "7ca8071a2456ac13b7094f76dc49cbbdea14f9807bc283cf726c1e195ccf4bee"
+        },
+        {
+          "url": "https://api.openf1.org/v1/race_control?session_key=9567",
+          "retrieved_at_utc": "2026-11-28T08:12:25.104738+00:00",
+          "file": "race_control_9567.json",
+          "sha256": "488f13393bdeaa0bc1cf040e3334fcd2a51b2ccc135f9ee60ac833d08a5df758"
+        },
+        {
+          "url": "https://api.openf1.org/v1/laps?session_key=9569",
+          "retrieved_at_utc": "2026-11-28T08:12:26.863487+00:00",
+          "file": "laps_9569.json",
+          "sha256": "28a90ce97f91fa2b7c5dde283365411a058bc54c4bb8bf24a7787eeb338a54bf"
+        },
+        {
+          "url": "https://api.openf1.org/v1/race_control?session_key=9569",
+          "retrieved_at_utc": "2026-11-28T08:12:28.290754+00:00",
+          "file": "race_control_9569.json",
+          "sha256": "e2fa88baf3f9d0ed09b0bef634d42f60c0b36d6316cb7f88ab8fcfc1eeeaeccb"
+        },
+        {
+          "url": "https://api.openf1.org/v1/drivers?session_key=9570",
+          "retrieved_at_utc": "2026-11-28T08:12:29.765438+00:00",
+          "file": "drivers_9570.json",
+          "sha256": "a0fe28f8d99e9e2b88cfb693361296a693bad029138d4827ffe853f9f1c13cc5"
+        },
+        {
+          "url": "https://api.openf1.org/v1/laps?session_key=9570",
+          "retrieved_at_utc": "2026-11-28T08:12:31.727742+00:00",
+          "file": "laps_9570.json",
+          "sha256": "e601b349d2dad30cb3f2df0a58a147fbb38443ebdce4efbeb20353f9df15883f"
+        },
+        {
+          "url": "https://api.openf1.org/v1/weather?session_key=9570",
+          "retrieved_at_utc": "2026-11-28T08:12:33.329923+00:00",
+          "file": "weather_9570.json",
+          "sha256": "943993e37f651c6e195be1c295c94fdc6e83e7be6367ee25a1f126f37241ff89"
+        },
+        {
+          "url": "https://api.openf1.org/v1/session_result?session_key=9570",
+          "retrieved_at_utc": "2026-11-28T08:12:34.819478+00:00",
+          "file": "session_result_9570.json",
+          "sha256": "457376fc73af721c7161f01c7dcb2ccfb04aaf391ef76cc9514db56c552e2e1e"
+        },
+        {
+          "url": "https://api.openf1.org/v1/race_control?session_key=9570",
+          "retrieved_at_utc": "2026-11-28T08:12:36.283440+00:00",
+          "file": "race_control_9570.json",
+          "sha256": "3a7388c562ce2296da51b0cdf4549f8d5312348ec84089507c7761bfd64b3490"
+        },
+        {
+          "url": "https://api.openf1.org/v1/starting_grid?session_key=9570",
+          "retrieved_at_utc": "2026-11-28T08:12:37.772110+00:00",
+          "file": "starting_grid_9570.json",
+          "sha256": "a8b38eeedd7d748c5f3162a17c0b9db2cd1225eca35d2606c44e0185096a5b33"
+        },
+        {
+          "url": "https://api.openf1.org/v1/session_result?session_key=9574",
+          "retrieved_at_utc": "2026-11-28T08:12:39.259183+00:00",
+          "file": "session_result_9574.json",
+          "sha256": "c6d1695ecbc6cf3ddef7a83170e74c04f079f357d731c5f7e9035291506b10c1"
+        },
+        {
+          "url": "https://api.openf1.org/v1/race_control?session_key=9574",
+          "retrieved_at_utc": "2026-11-28T08:12:40.708321+00:00",
+          "file": "race_control_9574.json",
+          "sha256": "49d55414bddea147268fdf797d706163c6093448c2358c8001e6c9be8a525589"
+        },
+        {
+          "url": "https://api.jolpi.ca/ergast/f1/2024/14/results/?limit=100",
+          "retrieved_at_utc": "2026-11-28T08:12:42.902421+00:00",
+          "file": "jolpica_results.json",
+          "sha256": "15b22b87339dbd73b75c39e7f56cd1e0f05f4746403f6af3c364bb5ab1a4fa4d"
+        },
+        {
+          "url": "https://api.jolpi.ca/ergast/f1/2024/14/qualifying/?limit=100",
+          "retrieved_at_utc": "2026-11-28T08:12:44.981689+00:00",
+          "file": "jolpica_qualifying.json",
+          "sha256": "4e21633551a39cfbf86817e7dd4c4066df880b226413abfa0126d307c3cc3716"
+        },
+        {
+          "url": "https://www.fia.com/sites/default/files/decision-document/2024%20Belgian%20Grand%20Prix%20-%20Final%20Starting%20Grid.pdf",
+          "file": null
+        },
+        {
+          "url": "https://www.fia.com/sites/default/files/decision-document/2024%20Belgian%20Grand%20Prix%20-%20Final%20Race%20Classification.pdf",
+          "file": null
+        }
+      ],
+      "conflicts": [],
+      "fia_document_index": "https://www.fia.com/documents/championships/fia-formula-one-world-championship-14/season/season-2024-2043/event/Belgian%20Grand%20Prix"
+    },
+    {
+      "race_id": "2024_singapore_gp",
+      "sources": [
+        {
+          "url": "https://api.openf1.org/v1/sessions?year=2024&country_name=Singapore",
+          "retrieved_at_utc": "2026-11-28T08:12:46.457014+00:00",
+          "file": "sessions_2024.json",
+          "sha256": "fdc989e00fdeabe60fef91cff18186225b3eea8600350a1f7a06fedf77b847e8"
+        },
+        {
+          "url": "https://api.openf1.org/v1/laps?session_key=9599",
+          "retrieved_at_utc": "2026-11-28T08:12:48.454813+00:00",
+          "file": "laps_9599.json",
+          "sha256": "a8765bb4bf2399094c1b4b9956f928dee200892c9adb6e31db11506270986121"
+        },
+        {
+          "url": "https://api.openf1.org/v1/race_control?session_key=9599",
+          "retrieved_at_utc": "2026-11-28T08:12:49.977198+00:00",
+          "file": "race_control_9599.json",
+          "sha256": "cbcff47d2f42d09a179f4a78240f9c3b1115762e474f5645bb05fe64fa667d10"
+        },
+        {
+          "url": "https://api.openf1.org/v1/laps?session_key=9601",
+          "retrieved_at_utc": "2026-11-28T08:12:51.920392+00:00",
+          "file": "laps_9601.json",
+          "sha256": "eec8340156f97123aee496d162249ea1b1950c37b8e0af042f31890cd54eecbc"
+        },
+        {
+          "url": "https://api.openf1.org/v1/race_control?session_key=9601",
+          "retrieved_at_utc": "2026-11-28T08:12:53.359420+00:00",
+          "file": "race_control_9601.json",
+          "sha256": "1645846d3ec23aaafa4fb1ab2c6c8afdc2575201a327f595b837455bd64f5ef4"
+        },
+        {
+          "url": "https://api.openf1.org/v1/drivers?session_key=9602",
+          "retrieved_at_utc": "2026-11-28T08:12:54.840094+00:00",
+          "file": "drivers_9602.json",
+          "sha256": "facc099fb6b844d5413d7c98179fba2e5f80562b038743130f009de0eff59f49"
+        },
+        {
+          "url": "https://api.openf1.org/v1/laps?session_key=9602",
+          "retrieved_at_utc": "2026-11-28T08:12:56.830811+00:00",
+          "file": "laps_9602.json",
+          "sha256": "3a4624f77b32e24cba8e682ce04d83439643d68f3c113fe22d61121b01584540"
+        },
+        {
+          "url": "https://api.openf1.org/v1/weather?session_key=9602",
+          "retrieved_at_utc": "2026-11-28T08:12:58.457995+00:00",
+          "file": "weather_9602.json",
+          "sha256": "e7827a8fc5f58ea24b7c68936f775025f1521b726a885f546156680d09d6a9dd"
+        },
+        {
+          "url": "https://api.openf1.org/v1/session_result?session_key=9602",
+          "retrieved_at_utc": "2026-11-28T08:12:59.928640+00:00",
+          "file": "session_result_9602.json",
+          "sha256": "c7008390edef3bf0793fe35a0a62aabd51ec0bfef1693f1b4c764c2b00cfbe85"
+        },
+        {
+          "url": "https://api.openf1.org/v1/race_control?session_key=9602",
+          "retrieved_at_utc": "2026-11-28T08:13:01.368881+00:00",
+          "file": "race_control_9602.json",
+          "sha256": "b5450547a3bbd95d23214a799e1264d098bc5e2832b1b58b15131c3d961573e2"
+        },
+        {
+          "url": "https://api.openf1.org/v1/starting_grid?session_key=9602",
+          "retrieved_at_utc": "2026-11-28T08:13:02.846045+00:00",
+          "file": "starting_grid_9602.json",
+          "sha256": "398a3772b9dc3ded092ff71668e8cb28b17eda4e52938624d5d4d2bbbec6d50f"
+        },
+        {
+          "url": "https://api.openf1.org/v1/session_result?session_key=9606",
+          "retrieved_at_utc": "2026-11-28T08:13:04.297187+00:00",
+          "file": "session_result_9606.json",
+          "sha256": "32e83c2a80be2e7e7a0c2f50c693ebbc2b8cef975cff7572aa04e90458c8c189"
+        },
+        {
+          "url": "https://api.openf1.org/v1/race_control?session_key=9606",
+          "retrieved_at_utc": "2026-11-28T08:13:05.976922+00:00",
+          "file": "race_control_9606.json",
+          "sha256": "acec17be1bdcc69224c9311926f4d83915021ddc1b7a2ff68136ea767880c86e"
+        },
+        {
+          "url": "https://api.jolpi.ca/ergast/f1/2024/18/results/?limit=100",
+          "retrieved_at_utc": "2026-11-28T08:13:08.697209+00:00",
+          "file": "jolpica_results.json",
+          "sha256": "186df02d753a1fd368413aa34d4230c20035533511adf5337aec9af9771657d8"
+        },
+        {
+          "url": "https://api.jolpi.ca/ergast/f1/2024/18/qualifying/?limit=100",
+          "retrieved_at_utc": "2026-11-28T08:13:10.846374+00:00",
+          "file": "jolpica_qualifying.json",
+          "sha256": "e2bbea52fe81472f3b68e7d73e139985afe3c666ef264635b04376d60b3087fb"
+        },
+        {
+          "url": "https://www.fia.com/sites/default/files/decision-document/2024%20Singapore%20Grand%20Prix%20-%20Final%20Starting%20Grid.pdf",
+          "file": null
+        },
+        {
+          "url": "https://www.fia.com/sites/default/files/decision-document/2024%20Singapore%20Grand%20Prix%20-%20Final%20Race%20Classification.pdf",
+          "file": null
+        }
+      ],
+      "conflicts": [],
+      "fia_document_index": "https://www.fia.com/documents/championships/fia-formula-one-world-championship-14/season/season-2024-2043/event/Singapore%20Grand%20Prix"
+    }
+  ]
+}

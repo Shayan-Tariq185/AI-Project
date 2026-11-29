@@ -1,0 +1,127 @@
+{
+  "examples": 2116,
+  "quarantined": 2116,
+  "structural_exceptions": {
+    "lap outside scheduled practice time": 216
+  },
+  "above_107pct": 1217,
+  "above_115pct": 868,
+  "approved_examples": 0,
+  "at_or_after_end_signal": 216,
+  "deletion_record_matched": 0,
+  "excluded_from_candidate_cohort": 216,
+  "sessions": [
+    {
+      "race_id": "2024_australia_gp",
+      "session_key": 9483,
+      "sha256": {
+        "laps": "a192e3203136ef47fd2d606b6dc3b3e607b1ce3e1aff49b0f781f66bb9728959",
+        "stints": "f6a39507033b9dcf928a24601d68fd1441b23e2915c7713fac721b816f3adaa9",
+        "weather": "b8156941c6e1f54466c3d28ca248bbec65f175413161be0499b6592c643aed44",
+        "race_control": "c66cc31ea48b78f11a572e5c30240d6c56c32b3dd1686d2a40c3a393aca30bf5",
+        "drivers": "9facb8e96d6bfbd98299edb65265101cbce60ebea4e792a6d965de06c40408f8"
+      },
+      "finished_control_row": 13,
+      "chequered_control_row": 12,
+      "conservative_session_boundary_utc": "2024-03-23T02:30:00+00:00"
+    },
+    {
+      "race_id": "2024_bahrain_gp",
+      "session_key": 9467,
+      "sha256": {
+        "laps": "da9bc30f2bc41a463c15cabe0afe403309007f9e5969729fa11da18ca5e0d5de",
+        "stints": "c530e67c13f5d3dd6db4eea75cd30923e26d3cadd210456e1bf3553c5f1c02d1",
+        "weather": "3689a5be671b2900ae0b08217e1e0b53e288771fdb4e6d74cda32f5f2ada23ec",
+        "race_control": "40df2e04bb25df8c1b54e8bf9fd0c8dbfe6bc26ab581db42969e3ed1f5f7652c",
+        "drivers": "82b06cde2590390a5b2a2010c01c229c6f034bcb0c727903783efb78734afc77"
+      },
+      "finished_control_row": 4,
+      "chequered_control_row": 5,
+      "conservative_session_boundary_utc": "2024-03-01T13:30:01.102000+00:00"
+    },
+    {
+      "race_id": "2024_canada_gp",
+      "session_key": 9526,
+      "sha256": {
+        "laps": "2f5265a271daf0fccb3150e5a4ae3845e4080b0832c089a0df49441b4c21125b",
+        "stints": "184ad667cb8ab8b2dda9850187cfb9c68f00f23736af6becc3d032f36e017590",
+        "weather": "b9cb869782f17510400a43d773e61b4802405e01ee752e60ed519c8769b5534f",
+        "race_control": "20d6baaabce6545b5121204f2e2160431e205dde78489ea2e15ecc0362077939",
+        "drivers": "58e4410dca91520e926efd794e063d07e1628a337a160f5666b30d9d72a4047f"
+      },
+      "finished_control_row": 32,
+      "chequered_control_row": 31,
+      "conservative_session_boundary_utc": "2024-06-08T17:30:00+00:00"
+    },
+    {
+      "race_id": "2024_china_gp",
+      "session_key": 9663,
+      "sha256": {
+        "laps": "638d86570e5cb51050a919ca44ea44e029e95370f0d6650f2dca401ab5a6994c",
+        "stints": "fbc000cccfe85bc2dcbf0b8fbf5a7f6319c2b5d60c052b5d02bb351d84287af9",
+        "weather": "b2dc8d4593f59dfe8fee3bb1dc4048cdfb4fd4656979f1152eff9734df3be5fc",
+        "race_control": "5c9451a578a5777ded49e31beeabf7474684a5f3f8f84f6a74971c4fd6dbf1fd",
+        "drivers": "5abceecee68acd8b57097b86451bbe43320ee2593d1848922d18dbe386521001"
+      },
+      "finished_control_row": 18,
+      "chequered_control_row": 17,
+      "conservative_session_boundary_utc": "2024-04-19T04:30:00+00:00"
+    },
+    {
+      "race_id": "2024_japan_gp",
+      "session_key": 9491,
+      "sha256": {
+        "laps": "63cfd6adbd7aec71a8ba1715718b9aef4c46b13d567188be705bc3627e9ace97",
+        "stints": "98e06b487ce5cc37ebd7bf4dc52ea72baa991262bce6389f9ab068659cbffa01",
+        "weather": "269dea64e40c9473ac1dde781449d69e57b909a4a4b965e9a91e38d6310d76a8",
+        "race_control": "46aff927898911d473e049bfd246564a8fe7c54dd42222a3f635e588e6f370c5",
+        "drivers": "8945e91ba5876adeca754ae9991d6b46ad1463f208ab4bd9b3b5987b76696005"
+      },
+      "finished_control_row": 10,
+      "chequered_control_row": 9,
+      "conservative_session_boundary_utc": "2024-04-06T03:30:00+00:00"
+    },
+    {
+      "race_id": "2024_monaco_gp",
+      "session_key": 9518,
+      "sha256": {
+        "laps": "8d360f993d196725b4b33fb9a3401db395bef43c7ecbc77db9ed1f8179723174",
+        "stints": "4171f8f2c73c27df8cc9b16813c8951e2a5b0af117aec78eedb7e041b3eb656a",
+        "weather": "308b5bdf4d4e3a91d095b259ada331a81fa6af032c02fd435cbd5c381b5cee64",
+        "race_control": "c8f45956da230062f4d26ebcc36b13d070fbf9ce3852b82ea41b692ec0782e3c",
+        "drivers": "c31cd8c09b07f11623d4848fc6c98660d2a47157f6516a5802f9e6f489e364cd"
+      },
+      "finished_control_row": 31,
+      "chequered_control_row": 30,
+      "conservative_session_boundary_utc": "2024-05-25T11:30:00+00:00"
+    },
+    {
+      "race_id": "2024_saudi_arabia_gp",
+      "session_key": 9475,
+      "sha256": {
+        "laps": "95d938fbf76df1c7fec4b6b38dc4f5f8668d7091feff30c6b5c16621f6f04033",
+        "stints": "230e58f2bb78d8653c902e47c3f3c6fe291092e8b4aa5c5921402ab8ce07fc63",
+        "weather": "913fd24f3cc01c0aac587922215903157f2fcced9750af8db30e83b879e7ab95",
+        "race_control": "5e5f4456caaa45d1e7a1272596da7434f45f78fedd5ae7e1affa6af790b27848",
+        "drivers": "ea2b6136390828e7fd2a6e0fea24acfa5564d0314f56e5c53569be07e9d4f3f9"
+      },
+      "finished_control_row": 19,
+      "chequered_control_row": 18,
+      "conservative_session_boundary_utc": "2024-03-08T14:30:01+00:00"
+    },
+    {
+      "race_id": "2024_spain_gp",
+      "session_key": 9534,
+      "sha256": {
+        "laps": "d95bdf7ee8e946847b9143ad14c32472d97637dcfd4e7f73b46697bcd3d48ba4",
+        "stints": "f7a981b212fabcc7507d87d7b0c7ca0186f6c50664aef7393a977ac646617cc1",
+        "weather": "6f86b296d6d710b52dd02a05a21e600ddfc9c438f109d59ce47a5f720db5196e",
+        "race_control": "27bf7ea7a8e7ad74bfa67fe01b6fab1322d9c1b235ec1e06eda5489b599909b4",
+        "drivers": "06a48473552bf3a8cc2aa28beec10c78192441e55cdf4fcc407c391319b6009e"
+      },
+      "finished_control_row": 11,
+      "chequered_control_row": 10,
+      "conservative_session_boundary_utc": "2024-06-22T11:30:00+00:00"
+    }
+  ]
+}

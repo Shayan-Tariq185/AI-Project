@@ -1,0 +1,132 @@
+{
+  "status": "DRAFT AUDIT ONLY - NO LR FIT",
+  "total_pairs": 2116,
+  "retained": 1900,
+  "approvals": false,
+  "per_race": {
+    "2024_australia_gp": {
+      "rows": 226,
+      "drivers": 19,
+      "circuit": "openf1_circuit_10"
+    },
+    "2024_bahrain_gp": {
+      "rows": 133,
+      "drivers": 20,
+      "circuit": "openf1_circuit_63"
+    },
+    "2024_canada_gp": {
+      "rows": 387,
+      "drivers": 20,
+      "circuit": "openf1_circuit_23"
+    },
+    "2024_china_gp": {
+      "rows": 298,
+      "drivers": 20,
+      "circuit": "openf1_circuit_49"
+    },
+    "2024_japan_gp": {
+      "rows": 254,
+      "drivers": 20,
+      "circuit": "openf1_circuit_46"
+    },
+    "2024_monaco_gp": {
+      "rows": 283,
+      "drivers": 19,
+      "circuit": "openf1_circuit_22"
+    },
+    "2024_saudi_arabia_gp": {
+      "rows": 147,
+      "drivers": 20,
+      "circuit": "openf1_circuit_149"
+    },
+    "2024_spain_gp": {
+      "rows": 172,
+      "drivers": 20,
+      "circuit": "openf1_circuit_15"
+    }
+  },
+  "coverage": {
+    "train": {
+      "races": [
+        "2024_bahrain_gp",
+        "2024_saudi_arabia_gp",
+        "2024_australia_gp",
+        "2024_japan_gp"
+      ],
+      "rows": 760,
+      "drivers": 21,
+      "unseen_circuit_rows": 0,
+      "unseen_driver_rows": 0,
+      "unseen_compound_rows": 0
+    },
+    "validation": {
+      "races": [
+        "2024_china_gp",
+        "2024_monaco_gp"
+      ],
+      "rows": 581,
+      "drivers": 20,
+      "unseen_circuit_rows": 581,
+      "unseen_driver_rows": 0,
+      "unseen_compound_rows": 0
+    },
+    "test": {
+      "races": [
+        "2024_canada_gp",
+        "2024_spain_gp"
+      ],
+      "rows": 559,
+      "drivers": 20,
+      "unseen_circuit_rows": 559,
+      "unseen_driver_rows": 0,
+      "unseen_compound_rows": 0
+    }
+  },
+  "replay": {
+    "conflicting_latest_weather_ties": 0,
+    "replayed": 1900,
+    "weather_observation_older_than_30s": 970,
+    "weather_observation_older_than_60s": 0,
+    "weather_observation_older_than_120s": 0,
+    "weather_observation_older_than_300s": 0,
+    "nonzero_starting_tyre_age": 743
+  },
+  "compounds": {
+    "SOFT": 1159,
+    "MEDIUM": 572,
+    "HARD": 169
+  },
+  "distinct_drivers": 21,
+  "missing_stint_availability": 1900,
+  "missing_target_availability": 1900,
+  "clean_lap_attestations": 0,
+  "weather_rows_missing_availability": 646,
+  "weather_sidecar_rows": 646,
+  "lineage_rows_missing_availability": 27508,
+  "lineage_rows": 27508,
+  "example": {
+    "example_id": "2024_australia_gp-9483-1-3",
+    "session_key": 9483,
+    "lap": 3,
+    "stint_source_row": 8,
+    "stint_start_lap": 1,
+    "stint_end_lap": 8,
+    "stint_initial_age": 0,
+    "compound": "MEDIUM",
+    "tyre_age_laps": 2,
+    "weather_source_row": 22,
+    "weather_age_seconds": 8.836,
+    "track_temperature_c": 26.0,
+    "lap_start_utc": "2024-03-23T01:36:54.596000+00:00",
+    "weather_observed_utc": "2024-03-23T01:36:45.760000+00:00"
+  },
+  "reused_tyre_example": {
+    "example_id": "2024_australia_gp-9483-1-10",
+    "lap": 10,
+    "stint_source_row": 35,
+    "stint_start_lap": 9,
+    "stint_initial_age": 8,
+    "tyre_age_laps": 9,
+    "compound": "MEDIUM"
+  }
+}

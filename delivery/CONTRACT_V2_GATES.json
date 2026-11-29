@@ -1,0 +1,101 @@
+{
+  "schema": "apex-release-gates-v1",
+  "generated_utc": "2026-11-28T17:35:22.592499+00:00",
+  "production_state": "UNAPPROVED",
+  "checks": {
+    "historical_source_integrity": {
+      "state": "PASS",
+      "detail": {
+        "files": 49,
+        "manifest_sha256": "624e9f14caa5b326e979b106e974271589e20253f8f8f4e75882435577f9c9a0"
+      }
+    },
+    "academic_model_post_qualifying": {
+      "state": "PASS",
+      "detail": {
+        "schema": "academic-history-v1",
+        "feature_order": [
+          "qualifying_position",
+          "qualifying_gap_seconds",
+          "practice_gap_seconds",
+          "qualifying_air_temp_c",
+          "qualifying_track_temp_c",
+          "qualifying_rainfall",
+          "practice_air_temp_c",
+          "practice_track_temp_c",
+          "practice_rainfall"
+        ],
+        "model_sha256": "44f15a42181f69075693c3366165bc5c669fc479c6a99f71ff5b4167f2bc0239"
+      }
+    },
+    "academic_model_post_grid": {
+      "state": "PASS",
+      "detail": {
+        "schema": "academic-history-v1",
+        "feature_order": [
+          "qualifying_position",
+          "qualifying_gap_seconds",
+          "practice_gap_seconds",
+          "qualifying_air_temp_c",
+          "qualifying_track_temp_c",
+          "qualifying_rainfall",
+          "practice_air_temp_c",
+          "practice_track_temp_c",
+          "practice_rainfall",
+          "grid_position",
+          "pit_lane"
+        ],
+        "model_sha256": "fee5933261e79c97612299f2ad93d228f4c740056fc01b9decc252643f69d620"
+      }
+    },
+    "academic_model_lap": {
+      "state": "PASS",
+      "detail": {
+        "schema": "academic-history-v1",
+        "feature_order": [
+          "circuit",
+          "compound",
+          "tyre_age_laps",
+          "track_temperature_c"
+        ],
+        "model_sha256": "4563972653f2d08227683294f1c64b7e1df1a5608c7383fa3683ab0d708349d0"
+      }
+    },
+    "academic_packet_schema_and_no_targets": {
+      "state": "UNKNOWN",
+      "detail": "No prospective provider packet available."
+    },
+    "academic_source_bytes_and_lineage": {
+      "state": "UNKNOWN",
+      "detail": "No prospective provider packet available."
+    },
+    "academic_publication_and_capture_cutoff": {
+      "state": "UNKNOWN",
+      "detail": "No prospective provider packet available."
+    },
+    "academic_roster_and_grid": {
+      "state": "UNKNOWN",
+      "detail": "No prospective provider packet available."
+    },
+    "contract_v2_handoff_checks": {
+      "state": "UNKNOWN",
+      "detail": "No reviewed V2 handoff supplied."
+    },
+    "contract_v2_model_post_qualifying": {
+      "state": "FAIL",
+      "detail": "Required production artifact absent: artifacts/v2/podium/post_qualifying.joblib"
+    },
+    "contract_v2_model_post_grid": {
+      "state": "FAIL",
+      "detail": "Required production artifact absent: artifacts/v2/podium/post_grid.joblib"
+    },
+    "contract_v2_model_lap": {
+      "state": "FAIL",
+      "detail": "Required production artifact absent: artifacts/v2/lap_time/linear_regression.joblib"
+    },
+    "independent_authorized_signoff": {
+      "state": "REQUIRES REVIEW",
+      "detail": "M2 must verify raw field lineage, publication revisions, identities, grid disposition, clean-lap rules and carry out authorized signoff. This report supplies no approval."
+    }
+  }
+}
