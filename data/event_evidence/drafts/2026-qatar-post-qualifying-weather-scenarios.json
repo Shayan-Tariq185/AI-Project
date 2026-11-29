@@ -1,0 +1,735 @@
+{
+  "record": {
+    "kind": "OFFLINE NON-CERTIFIED SCENARIO ANALYSIS",
+    "input_kind": "scenario",
+    "weather_status": "disputed",
+    "production_approved": false,
+    "verified_prospective_forecast": false,
+    "created_utc": "2026-11-29T06:05:32.641257+00:00",
+    "started_utc": "2026-11-29T06:05:29.352523+00:00",
+    "base_draft": "data\\event_evidence\\drafts\\2026-qatar-post-qualifying-final-evidence-draft.json",
+    "base_draft_sha256": "985044b525a4490810c99be75de77a8f754b2fe8b12140a6fe2eed8ae450e457",
+    "base_packet_evidence_cutoff_utc": "2026-11-29T06:02:23.681074+00:00",
+    "race": {
+      "race_id": "2026_openf1_1301",
+      "name": "Qatar Grand Prix",
+      "circuit": "Lusail",
+      "local_date": "2026-11-29",
+      "start_utc": "2026-11-29T16:00:00+00:00"
+    },
+    "model_version": "academic-history-v1:post_qualifying:44f15a42181f69075693c3366165bc5c669fc479c6a99f71ff5b4167f2bc0239",
+    "training_source_manifest_sha256": "624e9f14caa5b326e979b106e974271589e20253f8f8f4e75882435577f9c9a0",
+    "driver_names": {
+      "63": "George Russell",
+      "12": "Kimi Antonelli",
+      "1": "Lando Norris",
+      "81": "Oscar Piastri",
+      "6": "Isack Hadjar",
+      "3": "Max Verstappen",
+      "16": "Charles Leclerc",
+      "41": "Arvid Lindblad",
+      "44": "Lewis Hamilton",
+      "30": "Liam Lawson",
+      "87": "Oliver Bearman",
+      "10": "Pierre Gasly",
+      "51": "Rafael Camara",
+      "5": "Gabriel Bortoleto",
+      "43": "Franco Colapinto",
+      "11": "Sergio Perez",
+      "14": "Fernando Alonso",
+      "18": "Lance Stroll",
+      "23": "Alexander Albon",
+      "27": "Nico Hulkenberg",
+      "55": "Carlos Sainz",
+      "77": "Valtteri Bottas"
+    },
+    "base_packet": {
+      "schema": "apex-event-v1",
+      "stage": "post_qualifying",
+      "race": {
+        "race_id": "2026_openf1_1301",
+        "name": "Qatar Grand Prix",
+        "circuit": "Lusail",
+        "local_date": "2026-11-29",
+        "start_utc": "2026-11-29T16:00:00+00:00"
+      },
+      "cutoff_utc": "2026-11-29T06:02:23.681074+00:00",
+      "entrant_numbers": [
+        1,
+        3,
+        5,
+        6,
+        10,
+        11,
+        12,
+        14,
+        16,
+        18,
+        23,
+        27,
+        30,
+        41,
+        43,
+        44,
+        51,
+        55,
+        63,
+        77,
+        81,
+        87
+      ],
+      "weather": {
+        "qualifying_air_temp_c": 22.2,
+        "qualifying_track_temp_c": 26.2,
+        "qualifying_rainfall": 0,
+        "practice_air_temp_c": 25.6,
+        "practice_track_temp_c": 29.3,
+        "practice_rainfall": 0
+      },
+      "drivers": [
+        {
+          "driver_number": 1,
+          "driver_name": "Lando Norris",
+          "qualifying_position": 3,
+          "qualifying_gap_seconds": 0.48,
+          "practice_gap_seconds": null
+        },
+        {
+          "driver_number": 3,
+          "driver_name": "Max Verstappen",
+          "qualifying_position": 6,
+          "qualifying_gap_seconds": 0.637,
+          "practice_gap_seconds": null
+        },
+        {
+          "driver_number": 5,
+          "driver_name": "Gabriel Bortoleto",
+          "qualifying_position": 13,
+          "qualifying_gap_seconds": 1.959,
+          "practice_gap_seconds": null
+        },
+        {
+          "driver_number": 6,
+          "driver_name": "Isack Hadjar",
+          "qualifying_position": 5,
+          "qualifying_gap_seconds": 0.596,
+          "practice_gap_seconds": null
+        },
+        {
+          "driver_number": 10,
+          "driver_name": "Pierre Gasly",
+          "qualifying_position": 12,
+          "qualifying_gap_seconds": 1.873,
+          "practice_gap_seconds": null
+        },
+        {
+          "driver_number": 11,
+          "driver_name": "Sergio Perez",
+          "qualifying_position": 22,
+          "qualifying_gap_seconds": 4.104,
+          "practice_gap_seconds": null
+        },
+        {
+          "driver_number": 12,
+          "driver_name": "Kimi Antonelli",
+          "qualifying_position": 2,
+          "qualifying_gap_seconds": 0.128,
+          "practice_gap_seconds": null
+        },
+        {
+          "driver_number": 14,
+          "driver_name": "Fernando Alonso",
+          "qualifying_position": 19,
+          "qualifying_gap_seconds": 3.015,
+          "practice_gap_seconds": null
+        },
+        {
+          "driver_number": 16,
+          "driver_name": "Charles Leclerc",
+          "qualifying_position": 7,
+          "qualifying_gap_seconds": 1.26,
+          "practice_gap_seconds": null
+        },
+        {
+          "driver_number": 18,
+          "driver_name": "Lance Stroll",
+          "qualifying_position": 20,
+          "qualifying_gap_seconds": 3.555,
+          "practice_gap_seconds": null
+        },
+        {
+          "driver_number": 23,
+          "driver_name": "Alexander Albon",
+          "qualifying_position": 18,
+          "qualifying_gap_seconds": 2.857,
+          "practice_gap_seconds": null
+        },
+        {
+          "driver_number": 27,
+          "driver_name": "Nico Hulkenberg",
+          "qualifying_position": 16,
+          "qualifying_gap_seconds": 2.172,
+          "practice_gap_seconds": null
+        },
+        {
+          "driver_number": 30,
+          "driver_name": "Liam Lawson",
+          "qualifying_position": 10,
+          "qualifying_gap_seconds": 1.432,
+          "practice_gap_seconds": null
+        },
+        {
+          "driver_number": 41,
+          "driver_name": "Arvid Lindblad",
+          "qualifying_position": 8,
+          "qualifying_gap_seconds": 1.337,
+          "practice_gap_seconds": null
+        },
+        {
+          "driver_number": 43,
+          "driver_name": "Franco Colapinto",
+          "qualifying_position": 14,
+          "qualifying_gap_seconds": 1.964,
+          "practice_gap_seconds": null
+        },
+        {
+          "driver_number": 44,
+          "driver_name": "Lewis Hamilton",
+          "qualifying_position": 9,
+          "qualifying_gap_seconds": 1.413,
+          "practice_gap_seconds": null
+        },
+        {
+          "driver_number": 51,
+          "driver_name": "Rafael Camara",
+          "qualifying_position": 15,
+          "qualifying_gap_seconds": 2.168,
+          "practice_gap_seconds": null
+        },
+        {
+          "driver_number": 55,
+          "driver_name": "Carlos Sainz",
+          "qualifying_position": 17,
+          "qualifying_gap_seconds": 2.675,
+          "practice_gap_seconds": null
+        },
+        {
+          "driver_number": 63,
+          "driver_name": "George Russell",
+          "qualifying_position": 1,
+          "qualifying_gap_seconds": 0.0,
+          "practice_gap_seconds": null
+        },
+        {
+          "driver_number": 77,
+          "driver_name": "Valtteri Bottas",
+          "qualifying_position": 21,
+          "qualifying_gap_seconds": 3.668,
+          "practice_gap_seconds": null
+        },
+        {
+          "driver_number": 81,
+          "driver_name": "Oscar Piastri",
+          "qualifying_position": 4,
+          "qualifying_gap_seconds": 0.55,
+          "practice_gap_seconds": null
+        },
+        {
+          "driver_number": 87,
+          "driver_name": "Oliver Bearman",
+          "qualifying_position": 11,
+          "qualifying_gap_seconds": 1.672,
+          "practice_gap_seconds": null
+        }
+      ],
+      "sources": {
+        "schedule": {
+          "url": "https://www.formula1.com/en/racing/2026/qatar",
+          "observed_through_utc": null,
+          "published_utc": null,
+          "capture": {
+            "url": "https://www.formula1.com/en/racing/2026/qatar",
+            "fetched_utc": "2026-11-29T06:01:48.359365+00:00",
+            "sha256": "022e0f994f85909b46d0ba6efaef7a66fc2186c2798a462e859da3a8fec9f55f",
+            "content_type": "text/html; charset=utf-8"
+          },
+          "companions": [
+            {
+              "url": "https://api.openf1.org/v1/sessions?year=2026&country_name=Qatar",
+              "fetched_utc": "2026-11-29T06:01:50.561212+00:00",
+              "sha256": "04d9cdeb259e10d0981759fa2bc66ad9f9b018c526e60582d5111a2953afca17",
+              "content_type": "application/json"
+            },
+            {
+              "url": "https://api.jolpi.ca/ergast/f1/2026/",
+              "fetched_utc": "2026-11-29T06:01:50.978983+00:00",
+              "sha256": "acf3daec8126c8d81e4cc7270eba4c437cf83672107ea1ab93a1767ab2a3f7cb",
+              "content_type": "application/json"
+            }
+          ]
+        },
+        "roster": {
+          "url": "https://www.fia.com/system/files/decision-document/2026_qatar_grand_prix_-_entry_list.pdf",
+          "observed_through_utc": null,
+          "published_utc": "2026-11-27T10:35:00+00:00",
+          "capture": {
+            "url": "https://www.fia.com/system/files/decision-document/2026_qatar_grand_prix_-_entry_list.pdf",
+            "fetched_utc": "2026-11-29T06:02:19.138866+00:00",
+            "sha256": "1d4e6216e81a1a0ff79befabf269f2ecfd581aa3caa3d2b9033fe6e5bb1d5c2b",
+            "content_type": "application/pdf"
+          },
+          "companions": [
+            {
+              "url": "https://www.fia.com/documents/championships/fia-formula-one-world-championship-14/season/season-2026-2072/event/Qatar%20Grand%20Prix",
+              "fetched_utc": "2026-11-29T06:02:17.822938+00:00",
+              "sha256": "a65f12a190c711b2edbd31e40c7f1f90766901806a48c8df087cc3aaba041ee1",
+              "content_type": "text/html; charset=utf-8"
+            },
+            {
+              "url": "https://www.formula1.com/en/results/2026/races/1301/qatar/qualifying",
+              "fetched_utc": "2026-11-29T06:02:17.201712+00:00",
+              "sha256": "a11841e880ec0a5ee8e5441c3afae30fd370e222638ca20fd6042b092f8d9415",
+              "content_type": "text/html; charset=utf-8"
+            }
+          ]
+        },
+        "qualifying": {
+          "url": "https://www.fia.com/system/files/decision-document/2026_qatar_grand_prix_-_final_qualifying_classification.pdf",
+          "observed_through_utc": null,
+          "published_utc": "2026-11-28T20:31:00+00:00",
+          "capture": {
+            "url": "https://www.fia.com/system/files/decision-document/2026_qatar_grand_prix_-_final_qualifying_classification.pdf",
+            "fetched_utc": "2026-11-29T06:02:14.135683+00:00",
+            "sha256": "c58f6f451e31507d677acc014ad576b25e4f5a96346a03b8972712f02dfa6631",
+            "content_type": "application/pdf"
+          },
+          "companions": [
+            {
+              "url": "https://www.fia.com/documents/championships/fia-formula-one-world-championship-14/season/season-2026-2072/event/Qatar%20Grand%20Prix",
+              "fetched_utc": "2026-11-29T06:02:12.402034+00:00",
+              "sha256": "a65f12a190c711b2edbd31e40c7f1f90766901806a48c8df087cc3aaba041ee1",
+              "content_type": "text/html; charset=utf-8"
+            },
+            {
+              "url": "https://www.formula1.com/en/results/2026/races/1301/qatar/qualifying",
+              "fetched_utc": "2026-11-29T06:02:17.201712+00:00",
+              "sha256": "a11841e880ec0a5ee8e5441c3afae30fd370e222638ca20fd6042b092f8d9415",
+              "content_type": "text/html; charset=utf-8"
+            }
+          ]
+        },
+        "qualifying_weather": {
+          "url": "https://api.openf1.org/v1/weather?session_key=11424",
+          "observed_through_utc": "2026-11-28T18:59:32.163000+00:00",
+          "published_utc": null,
+          "capture": {
+            "url": "https://api.openf1.org/v1/weather?session_key=11424",
+            "fetched_utc": "2026-11-29T06:02:21.182804+00:00",
+            "sha256": "5d20c9c6a952825a7419c7f82a973170550b3ea71f9ea1d052c56227f632b81a",
+            "content_type": "application/json"
+          },
+          "companions": []
+        },
+        "practice": {
+          "url": "https://api.openf1.org/v1/weather?session_key=11423",
+          "observed_through_utc": "2026-11-28T15:29:31.140000+00:00",
+          "published_utc": null,
+          "capture": {
+            "url": "https://api.openf1.org/v1/weather?session_key=11423",
+            "fetched_utc": "2026-11-29T06:02:23.240602+00:00",
+            "sha256": "3323ef76d2641c90bc3a724f4d2761a42c53c00a9d52881a42aaf337309e8ae3",
+            "content_type": "application/json"
+          },
+          "companions": []
+        }
+      }
+    },
+    "weather_inputs": {
+      "previous": {
+        "capture": {
+          "url": "https://api.openf1.org/v1/weather?session_key=11424",
+          "fetched_utc": "2026-11-28T20:10:28.516578+00:00",
+          "sha256": "5d20c9c6a952825a7419c7f82a973170550b3ea71f9ea1d052c56227f632b81a",
+          "content_type": "application/json"
+        },
+        "count": 60,
+        "first_utc": "2026-11-28T18:00:31.989000+00:00",
+        "observed_through_utc": "2026-11-28T18:59:32.163000+00:00",
+        "published_utc": null,
+        "features": {
+          "qualifying_air_temp_c": 22.2,
+          "qualifying_track_temp_c": 26.2,
+          "qualifying_rainfall": 0
+        },
+        "min_median_max": {
+          "air_temperature": [
+            22.0,
+            22.2,
+            22.5
+          ],
+          "track_temperature": [
+            25.9,
+            26.2,
+            26.7
+          ],
+          "rainfall": [
+            0,
+            0.0,
+            0
+          ],
+          "humidity": [
+            62.8,
+            64.35,
+            66.5
+          ],
+          "pressure": [
+            1017.7,
+            1017.8,
+            1017.9
+          ]
+        }
+      },
+      "fresh": {
+        "capture": {
+          "url": "https://api.openf1.org/v1/weather?session_key=11424",
+          "fetched_utc": "2026-11-29T06:02:21.182804+00:00",
+          "sha256": "5d20c9c6a952825a7419c7f82a973170550b3ea71f9ea1d052c56227f632b81a",
+          "content_type": "application/json"
+        },
+        "count": 60,
+        "first_utc": "2026-11-28T18:00:31.989000+00:00",
+        "observed_through_utc": "2026-11-28T18:59:32.163000+00:00",
+        "published_utc": null,
+        "features": {
+          "qualifying_air_temp_c": 22.2,
+          "qualifying_track_temp_c": 26.2,
+          "qualifying_rainfall": 0
+        },
+        "min_median_max": {
+          "air_temperature": [
+            22.0,
+            22.2,
+            22.5
+          ],
+          "track_temperature": [
+            25.9,
+            26.2,
+            26.7
+          ],
+          "rainfall": [
+            0,
+            0.0,
+            0
+          ],
+          "humidity": [
+            62.8,
+            64.35,
+            66.5
+          ],
+          "pressure": [
+            1017.7,
+            1017.8,
+            1017.9
+          ]
+        }
+      },
+      "fia_qualifying": {
+        "capture": {
+          "url": "https://www.fia.com/sites/default/files/2026_22_qat_f1_q0_timing_qualifyingsessionweatherreport_v01.pdf",
+          "fetched_utc": "2026-11-29T06:02:11.044351+00:00",
+          "sha256": "0f5f9e4a884d455308ba14b1b7d25710127a8b255f1ca640730d274e5166ec6a",
+          "content_type": "application/pdf"
+        },
+        "air_c_min_max": [
+          23.3,
+          23.8
+        ],
+        "track_c_min_max": [
+          25.9,
+          26.7
+        ],
+        "rainfall": "dry",
+        "chart_local_time": "21:00 to 22:00, UTC+03:00"
+      },
+      "fia_fp3_capture": {
+        "url": "https://www.fia.com/sites/default/files/2026_22_qat_f1_p3_timing_thirdpracticesessionweatherreport_v01.pdf",
+        "fetched_utc": "2026-11-29T06:02:11.831429+00:00",
+        "sha256": "1fed3a4edade86326a097649e23ea3ddd1cf43e188bbd937168221fb123e2303",
+        "content_type": "application/pdf"
+      },
+      "openf1_documentation": "https://openf1.org/docs/#weather",
+      "formula1_static_archive_attempt": {
+        "url": "https://livetiming.formula1.com/static/2026/2026-11-29_Qatar_Grand_Prix/2026-11-28_Qualifying/WeatherData.jsonStream",
+        "http_status": 401
+      },
+      "conclusion": "Both sources cover the same scheduled 18:00 to 19:00 UTC qualifying session and use Celsius. Sensor/location or processing differences could not be established. FIA extrema cannot determine the median."
+    },
+    "observation_window_utc": [
+      "2026-11-28T18:00:31.989000+00:00",
+      "2026-11-28T18:59:32.163000+00:00"
+    ],
+    "source_review": [
+      {
+        "url": "https://raw.githubusercontent.com/br-g/openf1/main/src/openf1/services/ingestor_livetiming/core/processing/collections/weather.py",
+        "finding": "Public ingestor maps AirTemp directly as float from WeatherData, separate from TrackTemp. This does not establish FIA and feed sensor identity."
+      },
+      {
+        "url": "https://www.pitpass.com/84270/Russell-on-pole-in-Qatar",
+        "finding": "Rounded 23 C ahead of Q1; no source instrument or exact timestamp."
+      },
+      {
+        "url": "https://www.sofascore.com/news/george-russell-takes-qatar-gp-pole-as-mercedes-locks-out-the-front-row",
+        "finding": "22.1 C qualifying summary, without measurement time or provenance."
+      },
+      {
+        "url": "https://delta-trace.com/2026/lusail/qualifying/weather",
+        "finding": "Qualifying weather display uses OpenF1 and is not independent."
+      }
+    ],
+    "blocker": "No independent timestamped trackside air series or provider documentation explains the non-overlapping FIA and OpenF1 air ranges.",
+    "method": "Hold all packet features fixed except qualifying air temperature. Evaluate the captured median and each tenth of a degree across the FIA extrema as hypothetical sensitivity points.",
+    "scenarios": [
+      {
+        "assumption": "OpenF1 observed median (disputed)",
+        "qualifying_air_temp_c": 22.2,
+        "created_at_utc": "2026-11-29T06:05:30.275211+00:00",
+        "picks": [
+          "63",
+          "12",
+          "1"
+        ],
+        "scores": {
+          "63": 0.6854909381974171,
+          "12": 0.5505538189926119,
+          "1": 0.3018836556727564,
+          "81": 0.18484876012984833,
+          "6": 0.13359129002598982,
+          "3": 0.07182384458790543,
+          "16": 0.05102551855653878,
+          "41": 0.04745832198563073,
+          "44": 0.04256943309674184,
+          "30": 0.04247390856301506,
+          "87": 0.042233358734836364,
+          "10": 0.04181082352356876,
+          "51": 0.041170213028068336,
+          "5": 0.040654340012195325,
+          "43": 0.040654340012195325,
+          "11": 0.0405352923931477,
+          "14": 0.0405352923931477,
+          "18": 0.0405352923931477,
+          "23": 0.0405352923931477,
+          "27": 0.0405352923931477,
+          "55": 0.0405352923931477,
+          "77": 0.0405352923931477
+        }
+      },
+      {
+        "assumption": "Hypothetical FIA range point, not a measured median",
+        "qualifying_air_temp_c": 23.3,
+        "created_at_utc": "2026-11-29T06:05:30.630921+00:00",
+        "picks": [
+          "63",
+          "12",
+          "1"
+        ],
+        "scores": {
+          "63": 0.6837259797180512,
+          "12": 0.5487888605132459,
+          "1": 0.29987947109853813,
+          "81": 0.1844046204490083,
+          "6": 0.13486572368259453,
+          "3": 0.07120830503364142,
+          "16": 0.0512433123356081,
+          "41": 0.04767611576470005,
+          "44": 0.042787226875811164,
+          "30": 0.04269170234208439,
+          "87": 0.04245115251390569,
+          "10": 0.042028617302638085,
+          "51": 0.04138800680713766,
+          "5": 0.04087213379126465,
+          "43": 0.04087213379126465,
+          "11": 0.040753086172217026,
+          "14": 0.040753086172217026,
+          "18": 0.040753086172217026,
+          "23": 0.040753086172217026,
+          "27": 0.040753086172217026,
+          "55": 0.040753086172217026,
+          "77": 0.040753086172217026
+        }
+      },
+      {
+        "assumption": "Hypothetical FIA range point, not a measured median",
+        "qualifying_air_temp_c": 23.4,
+        "created_at_utc": "2026-11-29T06:05:31.014964+00:00",
+        "picks": [
+          "63",
+          "12",
+          "1"
+        ],
+        "scores": {
+          "63": 0.6837259797180512,
+          "12": 0.5487888605132459,
+          "1": 0.29987947109853813,
+          "81": 0.1844046204490083,
+          "6": 0.13486572368259453,
+          "3": 0.07120830503364142,
+          "16": 0.0512433123356081,
+          "41": 0.04767611576470005,
+          "44": 0.042787226875811164,
+          "30": 0.04269170234208439,
+          "87": 0.04245115251390569,
+          "10": 0.042028617302638085,
+          "51": 0.04138800680713766,
+          "5": 0.04087213379126465,
+          "43": 0.04087213379126465,
+          "11": 0.040753086172217026,
+          "14": 0.040753086172217026,
+          "18": 0.040753086172217026,
+          "23": 0.040753086172217026,
+          "27": 0.040753086172217026,
+          "55": 0.040753086172217026,
+          "77": 0.040753086172217026
+        }
+      },
+      {
+        "assumption": "Hypothetical FIA range point, not a measured median",
+        "qualifying_air_temp_c": 23.5,
+        "created_at_utc": "2026-11-29T06:05:31.477365+00:00",
+        "picks": [
+          "63",
+          "12",
+          "1"
+        ],
+        "scores": {
+          "63": 0.6837259797180512,
+          "12": 0.5487888605132459,
+          "1": 0.29987947109853813,
+          "81": 0.1844046204490083,
+          "6": 0.13486572368259453,
+          "3": 0.07120830503364142,
+          "16": 0.0512433123356081,
+          "41": 0.04767611576470005,
+          "44": 0.042787226875811164,
+          "30": 0.04269170234208439,
+          "87": 0.04245115251390569,
+          "10": 0.042028617302638085,
+          "51": 0.04138800680713766,
+          "5": 0.04087213379126465,
+          "43": 0.04087213379126465,
+          "11": 0.040753086172217026,
+          "14": 0.040753086172217026,
+          "18": 0.040753086172217026,
+          "23": 0.040753086172217026,
+          "27": 0.040753086172217026,
+          "55": 0.040753086172217026,
+          "77": 0.040753086172217026
+        }
+      },
+      {
+        "assumption": "Hypothetical FIA range point, not a measured median",
+        "qualifying_air_temp_c": 23.6,
+        "created_at_utc": "2026-11-29T06:05:31.859977+00:00",
+        "picks": [
+          "63",
+          "12",
+          "1"
+        ],
+        "scores": {
+          "63": 0.6837259797180512,
+          "12": 0.5487888605132459,
+          "1": 0.29987947109853813,
+          "81": 0.1844046204490083,
+          "6": 0.13486572368259453,
+          "3": 0.07120830503364142,
+          "16": 0.0512433123356081,
+          "41": 0.04767611576470005,
+          "44": 0.042787226875811164,
+          "30": 0.04269170234208439,
+          "87": 0.04245115251390569,
+          "10": 0.042028617302638085,
+          "51": 0.04138800680713766,
+          "5": 0.04087213379126465,
+          "43": 0.04087213379126465,
+          "11": 0.040753086172217026,
+          "14": 0.040753086172217026,
+          "18": 0.040753086172217026,
+          "23": 0.040753086172217026,
+          "27": 0.040753086172217026,
+          "55": 0.040753086172217026,
+          "77": 0.040753086172217026
+        }
+      },
+      {
+        "assumption": "Hypothetical FIA range point, not a measured median",
+        "qualifying_air_temp_c": 23.7,
+        "created_at_utc": "2026-11-29T06:05:32.228170+00:00",
+        "picks": [
+          "63",
+          "12",
+          "1"
+        ],
+        "scores": {
+          "63": 0.6837259797180512,
+          "12": 0.5487888605132459,
+          "1": 0.29987947109853813,
+          "81": 0.1844046204490083,
+          "6": 0.13486572368259453,
+          "3": 0.07120830503364142,
+          "16": 0.0512433123356081,
+          "41": 0.04767611576470005,
+          "44": 0.042787226875811164,
+          "30": 0.04269170234208439,
+          "87": 0.04245115251390569,
+          "10": 0.042028617302638085,
+          "51": 0.04138800680713766,
+          "5": 0.04087213379126465,
+          "43": 0.04087213379126465,
+          "11": 0.040753086172217026,
+          "14": 0.040753086172217026,
+          "18": 0.040753086172217026,
+          "23": 0.040753086172217026,
+          "27": 0.040753086172217026,
+          "55": 0.040753086172217026,
+          "77": 0.040753086172217026
+        }
+      },
+      {
+        "assumption": "Hypothetical FIA range point, not a measured median",
+        "qualifying_air_temp_c": 23.8,
+        "created_at_utc": "2026-11-29T06:05:32.640560+00:00",
+        "picks": [
+          "63",
+          "12",
+          "1"
+        ],
+        "scores": {
+          "63": 0.6837259797180512,
+          "12": 0.5487888605132459,
+          "1": 0.29987947109853813,
+          "81": 0.1844046204490083,
+          "6": 0.13486572368259453,
+          "3": 0.07120830503364142,
+          "16": 0.0512433123356081,
+          "41": 0.04767611576470005,
+          "44": 0.042787226875811164,
+          "30": 0.04269170234208439,
+          "87": 0.04245115251390569,
+          "10": 0.042028617302638085,
+          "51": 0.04138800680713766,
+          "5": 0.04087213379126465,
+          "43": 0.04087213379126465,
+          "11": 0.040753086172217026,
+          "14": 0.040753086172217026,
+          "18": 0.040753086172217026,
+          "23": 0.040753086172217026,
+          "27": 0.040753086172217026,
+          "55": 0.040753086172217026,
+          "77": 0.040753086172217026
+        }
+      }
+    ],
+    "ordered_top_three_changed": false,
+    "top_three_membership_changed": false
+  },
+  "sha256": "9d6e68539e0b8d462fd47b81b1bc6e720ad1a83176e8c99cbd27a47bc2cd5173"
+}

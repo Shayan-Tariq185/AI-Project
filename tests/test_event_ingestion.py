@@ -7,7 +7,8 @@ import pytest
 
 from f1_dashboard.contracts import utc
 from f1_dashboard.event_ingestion import (
-    classified_table, document_for, fia_documents, grid_rows, practice_pace, weather,
+    _entry_layout, classified_table, document_for, entry_roster, fia_documents, grid_rows,
+    pdf_layout, practice_pace, weather,
 )
 from f1_dashboard.event_records import classification, compare
 from f1_dashboard.event_sources import Capture, PublicSources, canonical, digest, publish
@@ -88,6 +89,43 @@ def test_publication_timezone_future_revision_and_grid():
                              "DRIVERS REQUIRED TO START FROM THE PIT LANE\n12 Driver C *\n"
                              "* PENALTIES\n")
     assert (numeric, pit) == ({33: 1, 44: 2}, {12})
+
+
+@pytest.mark.parametrize("raised, number", [(True, 42), (False, 427)])
+def test_entry_list_distinguishes_raised_footnotes_from_baseline_digits(raised, number):
+    class Page:
+        def extract_text(self, *, visitor_text):
+            for value, x, y, size in (
+                ("42", 10, 50, 12), ("7", 23, 53 if raised else 50, 8 if raised else 12),
+                ("ABC Example Driver GBR", 30, 50, 12),
+            ):
+                visitor_text(value, [1, 0, 0, 1, 0, 0], [1, 0, 0, 1, x, y], None, size)
+
+    other = "\n".join(f"{n}  A{chr(65 + n)}Z  Driver {n}  GBR" for n in range(1, 21))
+    layout = "No. TLA Driver Nat Team Constructor\n427  ABC Example Driver  GBR\n"
+    layout += "123²  XYZ Other Driver  GBR\n" + other
+    parsed = entry_roster(_entry_layout(Page(), layout))
+    assert set(parsed) == {*range(1, 21), number, 123}
+    assert parsed[number] == ("ABC", "Example Driver")
+    with pytest.raises(ValueError, match="duplicate"):
+        entry_roster(_entry_layout(Page(), layout + f"\n{number}  QRS Duplicate Driver  GBR"))
+
+
+def test_fia_layout_recovers_identity_from_plain_cover_page(monkeypatch):
+    class Cover:
+        def extract_text(self, *, extraction_mode="plain"):
+            return "2026 QATAR GRAND PRIX\nDocument 38" if extraction_mode == "plain" else ""
+
+    class Timings:
+        def extract_text(self, *, extraction_mode):
+            assert extraction_mode == "layout"
+            return "1   63   George RUSSELL"
+
+    monkeypatch.setattr("f1_dashboard.event_ingestion.PdfReader",
+                        lambda _: type("Pdf", (), {"pages": [Cover(), Timings()]})())
+    assert pdf_layout(capture("%PDF"), {"number": 38}) == (
+        "2026 QATAR GRAND PRIX\nDocument 38\n1   63   George RUSSELL"
+    )
 
 
 def test_weather_window_and_practice_validity():
