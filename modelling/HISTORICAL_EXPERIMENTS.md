@@ -33,6 +33,40 @@ Eligibility requires unique positive lap keys beyond the opening lap, recorded s
 
 The original M2 snapshot records 2,116 candidates and 216 session-boundary exceptions, leaving 1,900 in the earlier candidate cohort. It stays under its original production quarantine. The academic cache independently yields 7,053 eligible timing and input records across 40 weekends before the pace filter. Train/validation/test contain 1,928/1,215/983 laps on 19/12/9 weekends. Training one-hot encodes circuit and compound and scales numeric features. Validation selects linear versus quadratic age basis on repeat circuits. The LinearRegression estimator learns only from 2023. Validation has 344 unseen-circuit laps across Montreal, Shanghai and Imola, reported separately with a training-global-mean baseline. The test has nine repeated circuits. The former UI used marginal circuit ranges. The current UI uses an observed circuit/compound/integer-age combination and an inclusive temperature range based only on training rows for that exact combination. Interpolation inside that range remains allowed. The support restriction is feature-only and does not use the completed lap target. Validation and test cohorts are scored read-only with the shared `lap_rejection_reasons` function. The supplemental JSON distinguishes all repeat-circuit rows, the legacy bounds and joint UI subset, including rejection reasons and equal-row LR/circuit/global MAE and RMSE.
 
+### Rebuilding the lap estimator across machines
+
+The release used Windows CPython 3.14.7. Use `requirements-models.txt` for the
+model environment. The lock includes NumPy 2.3.5, SciPy 1.18.1, scikit-learn 1.8.0,
+pandas 2.3.3, joblib 1.5.3 and threadpoolctl 3.8.0. The release metadata records the
+model package versions. To capture the CPU kernels and thread counts for a
+specific run, use the same Python interpreter as the rebuild:
+
+```sh
+python -c "import platform, zlib, numpy, scipy, sklearn, threadpoolctl; print(platform.python_version(), zlib.ZLIB_RUNTIME_VERSION); print(threadpoolctl.threadpool_info())"
+```
+
+Both lap candidates use sparse SciPy LSQR through scikit-learn's LinearRegression
+with its pinned solver tolerance of `1e-6`. With the same 1,928 training rows and
+the same transformed matrix, switching the pinned OpenBLAS wheels from the
+Haswell to the Sandybridge kernel reproduced a maximum held-out lap prediction
+shift of 0.607 microseconds. Limiting the Haswell run to one BLAS thread still
+matched the release. CPU kernel selection can affect LSQR's floating-point
+iterations even with fixed package versions. Joblib's compressed bytes can also
+vary with zlib. The default WSL rebuild produced the same decompressed lap
+estimator as the original Windows build and a different compressed SHA-256.
+
+The frozen-results test permits 2 microseconds of absolute drift for rebuilt
+LR time metrics and `2e-5` for R². MAE, RMSE, median absolute error, bias and
+the absolute-error quantile can each shift by at most the largest pointwise
+prediction shift. For R², a prediction shift of at most `d` bounds the change
+by `(2*d*sum(abs(residuals)) + n*d**2) / TSS`, where TSS is the target's total
+sum of squares. At `d = 2e-6` seconds the largest bound over the frozen
+validation and test groups was `1.722e-5` on the Lusail test subset. Counts,
+support decisions, baselines, feature order, split IDs and model selection
+use exact comparisons. The loader still verifies the recorded raw-byte
+hashes, and `--verify` checks each saved estimator against its own validation
+and test predictions with a `1e-10` absolute tolerance.
+
 ## Artifacts and scope
 
 The snapshot manifest verifies raw bytes. Git checks out
