@@ -35,6 +35,17 @@ The original M2 snapshot records 2,116 candidates and 216 session-boundary excep
 
 ## Artifacts and scope
 
+The snapshot manifest verifies raw bytes. Git checks out
+`modelling/data/academic_history/grid_decisions.json` with LF even when
+`core.autocrlf=true`. For a checkout created before that rule, review
+`git diff -- modelling/data/academic_history/grid_decisions.json` first. If the
+file has no local edits to preserve, restore just its working copy with
+`git restore --worktree -- modelling/data/academic_history/grid_decisions.json`.
+The academic build writes its JSON and CSV outputs with CRLF on either OS and
+hashes the source manifest in the CRLF representation used for the original
+release. The input snapshot and artifact loader still verify their file bytes
+directly.
+
 Each stage exports `model.joblib`, `metadata.json` and validation/test predictions. RF also exports separate features and labels and a matched rank-only estimator. LR exports the flagged cohort. Metadata includes ordered features, target, split race IDs, coverage, model dependency versions, SHA-256 hashes and evaluation, including per-race RF hits and LR per-circuit and per-compound errors. Only load the local rebuild from this trusted workspace.
 
 Historical availability of finalized publications and observations, archival revision timing, reviewer signoff and v2 approvals remain open. The dashboard offers retrospective academic inference alongside the separately labeled demo and original rank-only replay.

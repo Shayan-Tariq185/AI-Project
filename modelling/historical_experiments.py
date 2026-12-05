@@ -1,5 +1,6 @@
 """Train and verify retrospective podium and practice-lap models."""
 import argparse
+from hashlib import sha256
 from importlib.metadata import version
 import json
 from pathlib import Path
@@ -25,10 +26,19 @@ from modelling.historical_data import DATA, KEYS, LAP_FEATURES, RF_FEATURES, bui
 OUTPUT = Path(__file__).resolve().parent / "artifacts" / "academic_v1"
 DEPENDENCIES = ("scikit-learn", "pandas", "numpy", "scipy", "joblib")
 SCHEMA = "academic-history-v1"
+RELEASE_NEWLINE = "\r\n"
 
 
 def write_json(path, payload):
-    path.write_text(json.dumps(payload, indent=2, allow_nan=False) + "\n", encoding="utf-8")
+    path.write_text(json.dumps(payload, indent=2, allow_nan=False) + "\n",
+                    encoding="utf-8", newline=RELEASE_NEWLINE)
+
+
+def source_manifest_digest():
+    # Preserve the provenance of the original Windows release on LF checkouts.
+    raw = (DATA / "manifest.json").read_bytes()
+    release_bytes = raw.replace(b"\r\n", b"\n").replace(b"\n", b"\r\n")
+    return sha256(release_bytes).hexdigest()
 
 
 def split_races(frame):
@@ -129,9 +139,10 @@ def train_rf(stage, frame, output):
                 "ablation_inputs": {name: inputs for name, (inputs, _) in ablations.items()},
                 "fixed_depth_leaf": [depth, leaf],
             })
-        rows.to_csv(output / f"{split}_predictions.csv", index=False)
-    frame[KEYS + ["race_start_utc", "driver_name", *features]].to_csv(output / "inputs.csv", index=False)
-    frame[KEYS + ["podium"]].to_csv(output / "labels.csv", index=False)
+        rows.to_csv(output / f"{split}_predictions.csv", index=False, lineterminator=RELEASE_NEWLINE)
+    frame[KEYS + ["race_start_utc", "driver_name", *features]].to_csv(
+        output / "inputs.csv", index=False, lineterminator=RELEASE_NEWLINE)
+    frame[KEYS + ["podium"]].to_csv(output / "labels.csv", index=False, lineterminator=RELEASE_NEWLINE)
     joblib.dump(models["rank_only_rf"], output / "matched_rank_only.joblib", compress=3)
     return models["rich_rf"], features, groups, results, tuning, {}
 
@@ -156,7 +167,7 @@ def lr_metrics(y, prediction):
 
 
 def train_lr(frame, output):
-    frame.to_csv(output / "lap_cohort_review.csv", index=False)
+    frame.to_csv(output / "lap_cohort_review.csv", index=False, lineterminator=RELEASE_NEWLINE)
     groups, splits = split_races(frame.loc[~frame.slow_for_review])
     train, validation = splits["train"], splits["validation"]
     support = train.groupby("circuit").agg(
@@ -198,7 +209,7 @@ def train_lr(frame, output):
             "by_circuit": {k: lr_metrics(g.duration_s, g.prediction_s) for k, g in evaluated.groupby("circuit")},
             "by_compound": {k: lr_metrics(g.duration_s, g.prediction_s) for k, g in evaluated.groupby("compound")},
         }
-        rows.to_csv(output / f"{split}_predictions.csv", index=False)
+        rows.to_csv(output / f"{split}_predictions.csv", index=False, lineterminator=RELEASE_NEWLINE)
         coverage[split] = {
             "legacy_marginal": evaluate_lap_support(rows, support),
             "joint_ui": evaluate_lap_support(rows, support, joint=joint),
@@ -248,7 +259,7 @@ def train(output):
                     "rows": len(table), "training_support": support, "tuning": tuning, "metrics": metrics,
                     "missing_counts": {k: int(v) for k, v in table[features].isna().sum().items()},
                     "python": platform.python_version(), "dependencies": {k: version(k) for k in DEPENDENCIES},
-                    "source_manifest_sha256": digest(DATA / "manifest.json"),
+                    "source_manifest_sha256": source_manifest_digest(),
                     "hashes": {p.name: digest(p) for p in sorted(root.iterdir())
                                if p.suffix in {".csv", ".joblib", ".json"} and p.name != "metadata.json"}}
         write_json(root / "metadata.json", manifest)
