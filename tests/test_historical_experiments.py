@@ -13,6 +13,33 @@ from modelling.historical_experiments import load_artifact, train, verify
 
 ROOT = Path(__file__).resolve().parents[1]
 
+# Sparse LSQR can take a slightly different floating-point path across BLAS
+# kernels even with identical inputs. See modelling/HISTORICAL_EXPERIMENTS.md.
+LAP_ERROR_ATOL_S = 2e-6
+LAP_R2_ATOL = 2e-5
+LAP_ERROR_FIELDS = {"mae", "rmse", "median_ae", "bias", "absolute_error_p90_s", "r2"}
+LAP_HELD_OUT_LR = {"supported_circuit_lr", "by_circuit", "by_compound", "absolute_error_p90_s"}
+
+
+def assert_rebuilt_lap_metrics(actual, frozen, path=()):
+    assert type(actual) is type(frozen), path
+    if isinstance(frozen, dict):
+        assert actual.keys() == frozen.keys(), path
+        for key, value in frozen.items():
+            assert_rebuilt_lap_metrics(actual[key], value, (*path, key))
+    elif isinstance(frozen, list):
+        assert len(actual) == len(frozen), path
+        for i, (observed, expected) in enumerate(zip(actual, frozen, strict=True)):
+            assert_rebuilt_lap_metrics(observed, expected, (*path, i))
+    elif (isinstance(frozen, float) and path[-1] in LAP_ERROR_FIELDS
+          and (path[:2] == ("tuning", "candidates")
+               or (len(path) >= 3 and path[0] == "metrics" and path[2] in LAP_HELD_OUT_LR)
+               or path[-2:-1] == ("lr",))):
+        atol = LAP_R2_ATOL if path[-1] == "r2" else LAP_ERROR_ATOL_S
+        assert actual == pytest.approx(frozen, abs=atol, rel=0), path
+    else:
+        assert actual == frozen, path
+
 
 @pytest.fixture(scope="module")
 def packages(tmp_path_factory):
@@ -127,9 +154,41 @@ def test_joint_support_and_frozen_metrics(packages):
     for stage in (*RF_FEATURES, "lap"):
         _, meta = load_artifact(packages, stage)
         frozen = json.loads((ROOT / "delivery" / "HELD_OUT_RESULTS.json").read_text())[stage]
-        assert frozen == {key: meta[key] for key in frozen}
+        rebuilt = {key: meta[key] for key in frozen}
         published = json.loads((ROOT / "delivery" / "SUPPLEMENTAL_EVALUATION.json").read_text())[stage]
-        assert published == json.loads((packages / stage / "supplemental_evaluation.json").read_text())
+        supplemental = json.loads((packages / stage / "supplemental_evaluation.json").read_text())
+        if stage == "lap":
+            assert_rebuilt_lap_metrics(rebuilt, frozen)
+            assert_rebuilt_lap_metrics(supplemental, published)
+        else:
+            assert rebuilt == frozen
+            assert supplemental == published
+
+
+def test_rebuilt_lap_metrics_accept_observed_lsqr_drift():
+    assert_rebuilt_lap_metrics(
+        {"metrics": {"test": {"by_circuit": {"Lusail": {"r2": -28.935956165802214}}}}},
+        {"metrics": {"test": {"by_circuit": {"Lusail": {"r2": -28.935952542972696}}}}},
+    )
+    assert_rebuilt_lap_metrics(
+        {"all_repeat_circuit": {"lr": {"bias": 0.5479135860806703}}},
+        {"all_repeat_circuit": {"lr": {"bias": 0.5479130160311493}}},
+    )
+
+
+@pytest.mark.parametrize(("path", "changed", "frozen"), [
+    (("accepted_only", "lr", "bias"), 0.000003, 0.0),
+    (("metrics", "test", "by_circuit", "Lusail", "r2"), -28.935, -28.936),
+    (("accepted_only", "circuit_mean", "mae"), 2.00000001, 2.0),
+    (("joint_ui", "accepted"), 37, 36),
+    (("joint_ui", "reasons"), {"changed_reason": 1}, {"original_reason": 1}),
+    (("tuning", "quadratic_age"), False, True),
+])
+def test_rebuilt_lap_metrics_reject_material_or_structural_changes(path, changed, frozen):
+    for key in reversed(path):
+        changed, frozen = {key: changed}, {key: frozen}
+    with pytest.raises(AssertionError):
+        assert_rebuilt_lap_metrics(changed, frozen)
 
 
 def test_joint_lap_boundary_rules():
