@@ -138,6 +138,12 @@ The new cache contains 2023–2024 data from public historical endpoints. It rep
 
 The source snapshot, code, saved model paths, recorded test predictions and build commands support offline inference after dependency installation. The source-only staging tree includes the editable report, slides, a demo script, exact Windows setup, tests and a verified file manifest. Model binaries and raw new provider captures are excluded. Confirm the required upload format with the course team.
 
+## Conclusion
+
+APEX runs two saved Random Forest podium models in Streamlit, one after qualifying and one after the starting grid is available. Each averaged 1.80 correct picks out of three per held-out race, compared with 1.70 for its matched qualifying-rank baseline. The saved Linear Regression estimates the duration of a clean, dry practice lap. Across the 983 repeat-circuit test laps, its mean absolute error was 2.721 seconds versus 2.438 seconds for the circuit-mean baseline. On the 36 laps accepted by the app's stricter input checks, the errors were 1.439 and 1.831 seconds, respectively. The small accepted subset limits how broadly that comparison applies.
+
+The local Streamlit app makes both prediction workflows reproducible from the packaged sources. The results describe a fixed 2023–2024 retrospective evaluation, with limited lap coverage and unresolved qualifying-weather evidence for the Qatar 2026 scenario. Overall, APEX demonstrates a complete machine learning workflow, from data preprocessing and model training to evaluation and interactive inference.
+
 ## Source references
 
 - [1] F1Archive public API, session timing, weather, qualifying, and classification records. [API reference](https://f1archive.org/api/docs)

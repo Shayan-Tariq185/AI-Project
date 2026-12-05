@@ -193,6 +193,19 @@ def test_immutable_publish_duplicate_and_closed_window(tmp_path):
         publish(tmp_path / "late.json", first, before=datetime(2020, 1, 1, tzinfo=timezone.utc))
     assert path.read_bytes() == first
 
+
+def test_immutable_publish_with_long_evidence_path(tmp_path):
+    path = tmp_path / ("provider-" + "p" * 110) / ("weekend-" + "w" * 110) / ("a" * 64 + ".json")
+    assert len(str(path)) > 260
+    original = b'{"evidence":"original"}\n'
+    assert publish(path, original) == path
+    assert publish(path, original) == path
+    with pytest.raises(ValueError, match="Refused to replace immutable file"):
+        publish(path, b'{"evidence":"changed"}\n')
+    assert path.read_bytes() == original
+    assert list(path.parent.iterdir()) == [path]
+
+
 def test_weekend_translates_two_separate_frozen_stages(monkeypatch):
     from f1_dashboard.event_ingestion import Weekend
     from f1_dashboard.academic_forecast import validate_packet

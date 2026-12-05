@@ -33,7 +33,7 @@ def brand():
 
 
 def sidebar_note():
-    st.html('<div class="sidebar-note"><span class="apex-pill">DEMO / EXPERIMENTAL</span><p>The forecast, archive and lap estimator use demo data. Experimental workspaces run historical podium and practice-lap models. Production inference is disabled.</p><div class="sidebar-signature">BUILT BY THE TEAM<br>M1 / SHAYAN · INTERFACE &amp; INTEGRATION</div></div>')
+    st.html('<div class="sidebar-note"><span class="apex-pill">DEMO / EXPERIMENTAL</span><p>Historical ML in the experimental workspaces. Synthetic examples in the demo screens. Production inference is disabled.</p><div class="sidebar-signature"><strong>THE APEX TEAM</strong><div><b>M1</b><span>Interface &amp; integration</span></div><div><b>M2</b><span>Data &amp; race inputs</span></div><div><b>M3</b><span>Models &amp; evaluation</span></div></div></div>')
 
 
 def topline(page):
@@ -41,8 +41,8 @@ def topline(page):
 
 
 def hero(eyebrow, first, second, description):
-    graphic = (ASSETS / "racecar.svg").read_text(encoding="utf-8")
-    st.html(f'<section class="apex-hero"><div><div class="apex-eyebrow">{escape(eyebrow)}</div><h1>{escape(first)}<br><span>{escape(second)}</span></h1><p>{escape(description)}</p></div><div class="hero-art">{graphic}<span class="hero-art-label">APEX / CONCEPT RACE CAR</span></div></section>')
+    graphic = base64.b64encode((ASSETS / "racecar.svg").read_bytes()).decode("ascii")
+    st.html(f'<section class="apex-hero"><div><div class="apex-eyebrow">{escape(eyebrow)}</div><h1>{escape(first)}<br><span>{escape(second)}</span></h1><p>{escape(description)}</p></div><div class="hero-art"><img src="data:image/svg+xml;base64,{graphic}" alt="" /><span class="hero-art-label">APEX / CONCEPT RACE CAR</span></div></section>')
 
 
 def section(title, note=""):
