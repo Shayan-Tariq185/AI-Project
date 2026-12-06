@@ -33,7 +33,7 @@ def brand():
 
 
 def sidebar_note():
-    st.html('<div class="sidebar-note"><span class="apex-pill">DEMO / EXPERIMENTAL</span><p>Historical ML in the experimental workspaces. Synthetic examples in the demo screens. Production inference is disabled.</p><div class="sidebar-signature"><strong>THE APEX TEAM</strong><div><b>M1</b><span>Interface &amp; integration</span></div><div><b>M2</b><span>Data &amp; race inputs</span></div><div><b>M3</b><span>Models &amp; evaluation</span></div></div></div>')
+    st.html('<div class="sidebar-note"><span class="apex-pill">DEMO / EXPERIMENTAL</span><p>Historical ML in the experimental workspaces. Synthetic examples in the demo screens. Production inference is disabled.</p><div class="sidebar-signature"><strong>THE APEX TEAM</strong><div><b>Shayan</b><span>Interface &amp; integration</span></div><div><b>Mahrukh</b><span>Data &amp; race inputs</span></div><div><b>Ahmad</b><span>Models &amp; evaluation</span></div></div></div>')
 
 
 def topline(page):
