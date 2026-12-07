@@ -32,11 +32,11 @@ def packet_template(stage, prospective):
 
 def render(st, *, prospective):
     kind = "Source-backed packet" if prospective else "User-entered scenario"
-    st.info(f"{kind} · experimental saved Random Forest. "
+    st.info(f"{kind} · trained saved Random Forest. "
             "Source evidence is supplied by the user and requires independent review.")
     if not prospective:
         st.caption("Scenario results are illustrative and cannot be saved as prospective forecasts.")
-    st.caption("For archived inputs and known outcomes, open Experimental podium stages.")
+    st.caption("For archived inputs and known outcomes, choose Historical race in Prediction inputs.")
     stage = STAGES[st.selectbox("Forecast stage", list(STAGES), key="packet_stage")]
     template = json.dumps(packet_template(stage, prospective), indent=2)
     st.download_button("Download blank event packet", template, file_name=f"{stage}.json",
@@ -56,7 +56,7 @@ def render(st, *, prospective):
             "I checked the event roster, documents and actual publication times.",
             key=f"review_{stage}_{archive.packet_digest(packet)}",
         )
-        run = st.button("Run experimental RF forecast", key="run_event_rf", disabled=not reviewed)
+        run = st.button("Run RF podium prediction", key="run_event_rf", disabled=not reviewed)
         selection = (stage, prospective, raw)
         if run:
             st.session_state["academic_forecast"] = (
@@ -70,18 +70,18 @@ def render(st, *, prospective):
         st.caption("Three unordered picks · uncalibrated scores")
         with st.expander("Driver scores and model identity"):
             st.json({"model_version": snapshot["model_version"], "scores": snapshot["scores"]})
-        if prospective and st.button("Save experimental forecast to archive", key="save_event_rf"):
+        if prospective and st.button("Save pre-race forecast to archive", key="save_event_rf"):
             if datetime.now(timezone.utc) >= utc(snapshot["race"]["start_utc"]):
                 raise ValueError("Race has started. The pre-race save window is closed.")
             archive.save_snapshot(snapshot)
             st.success("Saved locally. Compare an independently sourced result in Forecast archive.")
     except (OSError, ValueError, KeyError, TypeError, AttributeError) as error:
         st.session_state.pop("academic_forecast", None)
-        st.error(f"Experimental forecast unavailable · {error}")
+        st.error(f"Forecast unavailable · {error}")
 
 
 def render_result(st, record):
-    st.info("Experimental pre-race snapshot · source evidence provided by the operator.")
+    st.info("Saved pre-race RF forecast · source evidence provided by the operator.")
     if datetime.now(timezone.utc) <= utc(record["race"]["start_utc"]):
         st.caption("Result comparison opens after race start, once the official classification is published.")
         return

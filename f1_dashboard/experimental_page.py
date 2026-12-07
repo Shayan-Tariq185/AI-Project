@@ -4,9 +4,10 @@ from pathlib import Path
 from . import development_inference, ui
 
 
-def render(st) -> None:
-    ui.hero("05 / EXPERIMENTAL PODIUM", "A historical model.", "A transparent replay.",
-            "Explore a real sklearn model trained on historical 2024 qualifying ranks.")
+def render(st, *, show_hero: bool = True) -> None:
+    if show_hero:
+        ui.hero("05 / LEGACY PODIUM REPLAY", "A historical model.", "A transparent replay.",
+                "Explore a legacy sklearn model trained on historical 2024 qualifying ranks.")
     st.warning("Experimental model trained on historical FIA race results; not production-verified.")
     st.caption("Retrospective research only. It is not a live forecast, an approved Contract v2 model, "
                "or evidence of performance superiority.")

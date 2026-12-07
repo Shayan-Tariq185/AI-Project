@@ -14,9 +14,11 @@ ROOT = Path(__file__).resolve().parents[1]
 
 
 def run_to_experimental_page():
-    app = AppTest.from_file(str(ROOT / "app.py"), default_timeout=30).run()
-    app.radio(key="page").set_value("Experimental podium replay").run()
-    return app
+    # Legacy replay is retained as a module, outside primary application navigation.
+    return AppTest.from_string(
+        "import streamlit as st\nfrom f1_dashboard import experimental_page\nexperimental_page.render(st)",
+        default_timeout=30,
+    ).run()
 
 
 def test_custom_qualifying_order_runs_real_sklearn_callback():

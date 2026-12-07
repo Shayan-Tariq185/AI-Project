@@ -104,7 +104,7 @@ def load_scenario():
 
 
 def render(st):
-    ui.section("Qatar Grand Prix · Lusail", "Qatar 2026 — Experimental scenario")
+    ui.section("Qatar Grand Prix · Lusail", "Qatar 2026 — Saved RF weather scenario")
     st.warning("Offline model scenario; qualifying air-temperature sources disagree (FIA vs OpenF1); "
                "not a verified prospective forecast.")
     try:

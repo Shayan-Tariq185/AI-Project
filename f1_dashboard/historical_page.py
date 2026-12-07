@@ -32,7 +32,7 @@ def _render_podium(st):
                                  key=f"drivers_{stage}_{race}")
         weather = st.data_editor(rows[weather_fields].iloc[:1], hide_index=True,
                                  key=f"weather_{stage}_{race}")
-        run = st.form_submit_button("Predict experimental podium", type="primary")
+        run = st.form_submit_button("Predict podium", type="primary")
     if run:
         combined = drivers.assign(**weather.iloc[0].to_dict())
         inference = podium_inputs(combined, stage)
@@ -86,7 +86,7 @@ def _render_lap(st):
         temperature = st.number_input("Track temperature (°C)", min_value=low, max_value=high,
                                       value=(low + high) / 2, step=0.1, disabled=low == high,
                                       key=f"temp_{circuit}_{compound}_{age}")
-        run = st.form_submit_button("Predict experimental lap time", type="primary")
+        run = st.form_submit_button("Predict lap time", type="primary")
     if run:
         inputs = lap_input(support, circuit, compound, age, temperature, joint=joint)
         seconds = float(model.predict(inputs)[0])
@@ -107,16 +107,17 @@ def _render_lap(st):
 
 def render(st, stage):
     if stage == "lap":
-        ui.hero("EXPERIMENTAL", "Practice lap time.", "Dry flying laps.",
+        ui.hero("02 / LAP-TIME PREDICTION", "Practice lap time.", "Dry flying laps.",
                 "Historical Linear Regression with circuit, compound, tyre age and track temperature.")
         render_page = _render_lap
     else:
-        ui.hero("EXPERIMENTAL", "Historical podium.", "Two pre-race stages.",
+        ui.hero("01 / PODIUM PREDICTION", "Historical podium.", "Two pre-race stages.",
                 "Run a fitted Random Forest on qualifying, practice and weather, with official grid inputs at the later stage.")
         render_page = _render_podium
-    st.warning("Academic development model. Retrospective source publication timing remains unverified.")
+    st.caption("Saved academic model · historical evaluation. Archived publication timing remains unverified; "
+               "this replay is not evidence of a forecast saved before the original race.")
     try:
         render_page(st)
     except (OSError, ValueError, KeyError, TypeError, StreamlitAPIException) as error:
-        st.error(f"Experimental inference unavailable · {error}")
+        st.error(f"Model inference unavailable · {error}")
         st.code(REBUILD, language="powershell")

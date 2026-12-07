@@ -89,18 +89,18 @@ def stage_page(route, path, monkeypatch):
 
 
 def test_both_podium_stages_in_the_dashboard(packages, monkeypatch):
-    app = stage_page("Experimental podium stages", packages, monkeypatch)
+    app = stage_page("Podium prediction", packages, monkeypatch)
     for stage in ("Post-qualifying", "Post-grid"):
         app.selectbox(key="historical_stage").select(stage).run()
-        next(item for item in app.button if item.label == "Predict experimental podium").click().run()
+        next(item for item in app.button if item.label == "Predict podium").click().run()
         assert not app.exception and not app.error
         assert any("Three unordered picks" in item.value for item in app.caption)
         assert any("Matches against archived actual podium" in item.value for item in app.markdown)
 
 
 def test_practice_lap_dashboard_and_input_change(packages, monkeypatch):
-    app = stage_page("Experimental lap regression", packages, monkeypatch)
-    submit = lambda: next(item for item in app.button if item.label == "Predict experimental lap time")
+    app = stage_page("Lap-time prediction", packages, monkeypatch)
+    submit = lambda: next(item for item in app.button if item.label == "Predict lap time")
     submit().click().run()
     assert not app.exception and not app.error
     previous = app.metric[0].value
@@ -118,7 +118,7 @@ def test_tampered_package_fails_closed(packages, tmp_path, monkeypatch):
     shutil.copytree(packages / "lap", root)
     with (root / "model.joblib").open("ab") as model:
         model.write(b"changed")
-    app = stage_page("Experimental lap regression", tmp_path, monkeypatch)
+    app = stage_page("Lap-time prediction", tmp_path, monkeypatch)
     assert not app.exception and not app.metric
     assert any("hash mismatch" in item.value for item in app.error)
 
@@ -313,8 +313,8 @@ def test_packet_forecast_apptest(packages, monkeypatch, tmp_path):
     app.radio(key="page").set_value("Forecast archive").run()
     assert not app.exception and not app.error
     assert app.subheader[0].value == "Test-only event"
-    assert any("Experimental pre-race snapshot" in item.value for item in app.info)
-    assert any("Experimental podium pick" in item.proto.body for item in app.get("html"))
+    assert any("Saved pre-race RF forecast" in item.value for item in app.info)
+    assert any("RF podium pick" in item.proto.body for item in app.get("html"))
 
 def test_provider_sealed_prospective_and_revised_result(packages, tmp_path, monkeypatch):
     import json

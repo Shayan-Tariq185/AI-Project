@@ -6,24 +6,24 @@ The APEX interface uses a racing-inspired dark theme, locally bundled Barlow Con
 
 ## Features
 
-- **Experimental podium stages** runs fitted Random Forests with editable historical inputs and three unordered picks. The post-grid stage adds official grid slots and explicit pit-lane status.
-- **Experimental lap regression** predicts a clean dry practice lap in seconds from circuit, compound, tyre age and track temperature. The page shows held-out error context.
-- **Podium forecast** offers synthetic demos, manually prepared source-backed upcoming packets and user-entered saved-RF scenarios. Retrospective replays remain in their historical workspaces.
-- **Forecast archive** supports saved prospective academic packets and a separate official result comparison. **Lap-time estimator** retains its illustrative formula.
+- **Podium prediction** (default) runs the fitted Post-qualifying and Post-grid Random Forests on historical 2023–2024 races with editable pre-race inputs and three unordered picks. It also supports manually prepared **Source-backed upcoming packet**, **User-entered RF scenario**, and **Public event ingestion** workflows.
+- **Lap-time prediction** runs the trained Linear Regression to predict clean, dry practice-lap duration in seconds from circuit, compound, tyre age and track temperature, with held-out error context.
+- **Forecast archive** stores timestamped prospective pre-race forecasts, supports official result comparison, and keeps the **fictional Sample Grand Prix** behind an explicit opt-in toggle.
+- **About the models** explains both algorithms, held-out results and limitations. Archived Qatar sensitivity research and technical integration status are secondary expanders.
 
-## Prototype status
+## Application scope
 
-**Public provider capture is request-driven and production inference remains unapproved.** The synthetic forecast and fictional archive entry are still available. A separate **Experimental podium replay** runs the real saved development RandomForestClassifier on historical qualifying-rank inputs. It is clearly marked retrospective and unverified for production. The selector uses a small static calendar snapshot checked on **13 November 2026**: Las Vegas, Qatar and Abu Dhabi. Dates/start times come from the [official calendar](https://www.formula1.com/en/racing/2026) and [official local start times](https://www.formula1.com/en/latest/article/official-grand-prix-start-times-for-2026-f1-season-confirmed.2UgPfArqH76tzlOYh21jSG). Race dates are venue-local; timestamps are UTC. Refresh this fixture before a later demo. It is not a full/live calendar.
+The default **Podium prediction → Historical race** screen and **Lap-time prediction** screen run the saved academic models. The sidebar contains only these two prediction tasks, **Forecast archive**, and **About the models**. Older synthetic prediction screens and the optional rank-only replay are no longer part of the application navigation. Their supporting modules remain available for regression checks and research.
 
-The forecast page starts at **Awaiting qualifying data.** Change **Demo readiness scenario** to demonstrate qualifying-ready, official-grid-ready or missing-weather states. These scenarios do not report actual readiness. Practice is optional. An illustrative heuristic selects three drivers; no calibrated probabilities or predicted finishing positions are produced. Equal-sized cards display names alphabetically, never P1/P2/P3.
+These are retrospective 2023–2024 models with held-out evaluation, not proof of a forecast captured before a live race. Public provider capture remains request-driven. Genuine upcoming forecasts require verified event inputs and a pre-race save. The separate Contract v2 production integration remains unapproved; that does not disable academic inference.
 
-The archive includes a **fictional Sample Grand Prix**, fictional result and a **2 / 3** match example. Academic saves remain pending until an independently sourced result is supplied for comparison. Snapshots persist across local app restarts under ignored `data/saved_forecasts/`; download JSON for a portable copy. Hosted local storage may be ephemeral and must be replaced with durable shared storage for deployment. Official classification comparison accepts a manually entered packet. The app does not retrieve or authenticate results. The lap formula has no measured test error; the UI says so.
+The archive starts with actual saved records, or an honest empty state. Its fictional Sample Grand Prix and 2 / 3 comparison appear only when **Show fictional archive example** is checked. Forecasts persist locally under ignored `data/saved_forecasts/`; JSON downloads provide portable copies. Manual official-result packets and provider-reconciled records remain separate. Provider access may be unavailable or incomplete.
 
-M3's modelling code and `integration_adapter.py` are included under `modelling/`. **Integration status** retains the fail-closed production bridge. The academic models have separate schemas, artifacts and pages. See [M3 handoff](docs/M3_HANDOFF.md) and [academic feature contracts](modelling/HISTORICAL_EXPERIMENTS.md).
+The dated Qatar sensitivity study remains a read-only research example under **About the models → Archived research**. Source timing limitations, uncalibrated RF scores and the lap model's restricted input support remain visible.
 
 ## Use a saved RF for an upcoming event
 
-1. Open **Podium forecast → Source-backed upcoming packet**, select the stage and download the blank JSON packet. Fill it manually and paste the result. **User-entered RF scenario** uses the same model and feature checks without source review or prospective archiving. Use **Experimental podium stages** for historical replays.
+1. Open **Podium prediction → Source-backed upcoming packet**, select the stage and download the blank JSON packet. Fill it manually and paste the result. **User-entered RF scenario** uses the same model and feature checks without source review or prospective archiving. Use **Podium prediction → Historical race** for historical replays.
 2. Use an official schedule, complete qualifying-entry or final-start roster, final normal qualifying classification, qualifying-session air/track temperatures and observed rainfall. Supply pace gaps in seconds, rainfall as 0/1, and keep rank/gap null together for unclassified drivers. Practice is optional. Supply its source entry if any practice feature is available. Include all drivers in the stage roster, including pit-lane starters. Add grid slot and binary pit-lane status only post-grid. Pit-lane rows have a null slot.
 3. Each source entry records its HTTPS URL, latest observation time and publication time in UTC. Check these against the actual event documents. Every included source must be published by the cutoff, and inference and saving must occur before race start. A missing packet shows **Awaiting verified upcoming data**. The app validates the packet and timestamps mechanically. The operator checks authenticity and completeness.
 4. Save before race start. The local snapshot records the full packet, picks, scores, creation time, stage and SHA-256 model identity. Later, in **Forecast archive**, paste the separate FIA or Formula 1 classification packet using the same race ID, start time and driver numbers. A comparison leaves the snapshot intact.
@@ -32,7 +32,7 @@ See the [event packet contract](docs/INTEGRATION.md#academic-event-packets) and 
 
 ## Public-provider evidence and result reconciliation
 
-Choose **Podium forecast → Public event ingestion** to check Qatar or Abu Dhabi and request a stage explicitly. The adapter compares official Formula 1 schedule metadata with OpenF1 meeting/session IDs and Jolpica round/circuit/start data. It fetches FIA final document revisions and official classified tables for qualifying, grid and results. Series that lack a publisher timestamp remain marked capture-only. If authentication is required or evidence disagrees, the route explains the blocker.
+Choose **Podium prediction → Public event ingestion** to check Qatar or Abu Dhabi and request a stage explicitly. The adapter compares official Formula 1 schedule metadata with OpenF1 meeting/session IDs and Jolpica round/circuit/start data. It fetches FIA final document revisions and official classified tables for qualifying, grid and results. Series that lack a publisher timestamp remain marked capture-only. If authentication is required or evidence disagrees, the route explains the blocker.
 
 ```cmd
 .venv\Scripts\python.exe -m f1_dashboard.event_cli status --event qatar
@@ -101,15 +101,15 @@ Behavior checks:
 
 | Member | Ownership |
 | --- | --- |
-| M1 — Shayan | Streamlit interface, data/model integration, deployment, live demo |
-| M2 | OpenF1 practice, qualifying, weather, race results, laps and tire stints; Jolpica historical starting grids; FIA published final grid for upcoming races; driver/lap datasets |
-| M3 | Separate podium and lap-time models, training/evaluation, saved artifacts, prediction functions, input/output contracts and metrics |
+| M1 — Shayan | Streamlit interface, data/model integration, local demo |
+| M2 — Mahrukh | OpenF1 practice, qualifying, weather, race results, laps and tire stints; Jolpica historical starting grids; FIA published final grid for upcoming races; driver/lap datasets |
+| M3 — Ahmad | Separate podium and lap-time models, training/evaluation, saved artifacts, prediction functions, input/output contracts and metrics |
 
-**[docs/INTEGRATION.md](docs/INTEGRATION.md)** specifies the proposed handoff, units, missingness, evaluation and forecast cutoff rules. Agree on exact feature definitions before replacing demo adapters.
+**[docs/INTEGRATION.md](docs/INTEGRATION.md)** specifies the proposed handoff, units, missingness, evaluation and forecast cutoff rules. The academic prediction screens use their documented stage-specific feature contracts.
 
 | File | Purpose |
 | --- | --- |
-| `app.py` | Forecast and archive modes, lap demo, Integration status and three experimental workspaces |
+| `app.py` | Primary trained-model navigation (`Podium prediction`, `Lap-time prediction`, `Forecast archive`, `About the models`) and secondary research/status expanders |
 | `f1_dashboard/ui.py`, `assets/` | Shared UI components, theme, original illustration and local fonts/licenses |
 | `f1_dashboard/demo.py` | Replaceable calendar, synthetic inputs and archive/result fixtures |
 | `f1_dashboard/predictions.py` | Replaceable demo prediction functions |

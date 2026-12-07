@@ -33,11 +33,13 @@ def brand():
 
 
 def sidebar_note():
-    st.html('<div class="sidebar-note"><span class="apex-pill">DEMO / EXPERIMENTAL</span><p>Historical ML in the experimental workspaces. Synthetic examples in the demo screens. Production inference is disabled.</p><div class="sidebar-signature"><strong>THE APEX TEAM</strong><div><b>Shayan</b><span>Interface &amp; integration</span></div><div><b>Mahrukh</b><span>Data &amp; race inputs</span></div><div><b>Ahmad</b><span>Models &amp; evaluation</span></div></div></div>')
+    st.html('<div class="sidebar-note"><span class="apex-pill">TRAINED MODELS</span><p>Historical race analysis and dry practice-lap estimates. Explore predictions with their measured error and scope.</p><div class="sidebar-signature"><strong>THE APEX TEAM</strong><div><b>Shayan</b><span>Interface &amp; integration</span></div><div><b>Mahrukh</b><span>Data &amp; race inputs</span></div><div><b>Ahmad</b><span>Models &amp; evaluation</span></div></div></div>')
 
 
 def topline(page):
-    st.html(f'<div class="apex-topline"><div class="apex-breadcrumb">PADDOCK &nbsp;/&nbsp; <strong>{escape(page.upper())}</strong></div><span class="apex-pill">OFFLINE DEMO</span></div>')
+    label = {"Podium prediction": "RANDOM FOREST", "Lap-time prediction": "LINEAR REGRESSION",
+             "Forecast archive": "FORECAST RECORDS", "About the models": "MODEL GUIDE"}.get(page, "APEX")
+    st.html(f'<div class="apex-topline"><div class="apex-breadcrumb">PADDOCK &nbsp;/&nbsp; <strong>{escape(page.upper())}</strong></div><span class="apex-pill">{label}</span></div>')
 
 
 def hero(eyebrow, first, second, description):
@@ -72,7 +74,7 @@ def readiness_cards(inputs):
 
 def picks_cards(picks, names, *, experimental=False):
     cards = []
-    label = "Experimental podium pick" if experimental else "Demo podium pick"
+    label = "RF podium pick" if experimental else "Demo podium pick"
     for code in sorted(picks, key=lambda value: names[value]):
         first, _, last = names[code].rpartition(" ")
         cards.append(f'<article class="driver-card" aria-label="{label}: {escape(names[code], quote=True)}"><div class="driver-watermark" aria-hidden="true">{escape(code)}</div><small>{label.upper()} / UNORDERED</small><div class="driver-first">{escape(first)}</div><div class="driver-last">{escape(last)}</div><div class="driver-bottom"><b>{escape(code)}</b><span>TOP-THREE SET</span></div></article>')
@@ -97,8 +99,10 @@ def pipeline_cards(rows):
     st.html('<div class="pipeline-grid">' + "".join(cards) + '</div>')
 
 
-def footer(*, experimental=False, packet=False):
-    scope = "HISTORICAL ACADEMIC INFERENCE" if experimental else "DEMO INPUTS &amp; OUTPUTS · NOT LIVE"
-    if packet:
-        scope = "EXPERIMENTAL EVENT PACKET INFERENCE"
+def footer(*, experimental=False, packet=False, scope=None):
+    if scope is None:
+        scope = "TRAINED ACADEMIC MODELS · HISTORICAL REPLAY" if experimental else "DEMO INPUTS & OUTPUTS · NOT LIVE"
+        if packet:
+            scope = "TRAINED ACADEMIC MODELS · EVENT PACKETS"
+    scope = escape(scope)
     st.html(f'<footer class="apex-footer"><span><strong>APEX</strong> &nbsp; / &nbsp; AI2002</span><span>QUALIFYING → GRID → PODIUM</span><span>{scope}</span></footer>')

@@ -14,7 +14,8 @@ MODE = "Qatar 2026 — Experimental scenario"
 
 def open_scenario():
     app = AppTest.from_file(str(APP), default_timeout=30).run()
-    return app.selectbox(key="forecast_mode").select(MODE).run()
+    app.radio(key="page").set_value("About the models").run()
+    return app.checkbox(key="show_qatar_study").check().run()
 
 
 def test_saved_scenario_is_read_only_and_preserves_packet_mode(monkeypatch):
@@ -30,14 +31,15 @@ def test_saved_scenario_is_read_only_and_preserves_packet_mode(monkeypatch):
     assert any("not a verified prospective forecast" in item.value for item in app.warning)
     assert any(record["created_utc"] in item.value for item in app.caption)
     cards = next(item.proto.body for item in app.get("html") if "driver-grid" in item.proto.body)
-    assert cards.count("Experimental podium pick:") == 3
+    assert cards.count("RF podium pick:") == 3
     for name in ("George Russell", "Kimi Antonelli", "Lando Norris"):
-        assert f"Experimental podium pick: {name}" in cards
+        assert f"RF podium pick: {name}" in cards
     rows = app.dataframe[0].value
     assert rows["Air temperature (°C)"].tolist() == [c["qualifying_air_temp_c"] for c in record["scenarios"]]
     assert rows["Top-three set vs. OpenF1"].tolist() == ["Same"] * len(record["scenarios"])
     assert not app.button
 
+    app.radio(key="page").set_value("Podium prediction").run()
     app.selectbox(key="forecast_mode").select("Source-backed upcoming packet").run()
     assert not app.exception and not app.error
     assert app.text_area(key="event_packet").value == ""

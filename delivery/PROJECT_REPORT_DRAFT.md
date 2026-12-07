@@ -1,12 +1,14 @@
 # AI2002 F1 Race Prediction and Analytics Dashboard
 
-Final project report · 28 November 2026 · APEX
+Final project report · 5 December 2026 · APEX
 
 ## Objectives and scope
 
 We built two supervised learning workflows for Formula 1. A Random Forest ranks race entrants for three unordered podium picks after qualifying or after the grid is known. Linear Regression estimates the duration of a clean dry practice flying lap from four predictors. APEX exposes both workflows through Streamlit and retains the earlier synthetic demonstrations and gated production integration.
 
-We found no official course brief or rubric in the checkout. The evaluation follows the project requirements and modelling contracts in the repository. The intended production release remains a separate approval process.
+Formula 1 spectators and student analysts need a clear way to relate pre-race performance to podium outcomes and to explore how circuit, tyre use and track temperature relate to lap duration. Raw timing and weather records are spread across sources and require consistent processing. APEX addresses this problem through an interactive dashboard that presents three unordered podium picks and an estimated clean, dry practice-lap duration, together with measured error and scope limitations.
+
+This project follows Path A: Software-Based AI Application. Its core functions use fitted Random Forest classifiers and a Linear Regression model through a locally running Streamlit interface. The objectives are to construct reproducible historical datasets, evaluate the models on chronologically held-out events, support understandable interactive inference, and preserve pre-race forecasts for later comparison when verified upcoming-event inputs are available. Historical evaluation, synthetic demonstrations and prospective event evidence are presented separately.
 
 ## Architecture and model flow
 
@@ -31,6 +33,10 @@ The original M2 lap handoff logged 2,116 candidates and 216 boundary exceptions,
 The academic LR uses four supportable input concepts in place of the full thirteen-feature Contract v2 path. Driver, rolling pace and other context would require stronger historical guarantees and join coverage. The academic contract documents precise fields and joins. [Academic feature contracts](../modelling/HISTORICAL_EXPERIMENTS.md)
 
 ## Algorithms and split
+
+Random Forest is appropriate for driver-level tabular classification because podium membership can depend on nonlinear relationships and interactions among pace, qualifying position, weather and starting-grid information. Each decision tree learns feature-based splits from training examples; the forest combines their outputs into a driver score. Selecting the three highest-scoring drivers produces an unordered podium set. The scores are not calibrated probabilities, and the method does not predict exact finishing positions. Matched rank-only models and simple ranking rules test whether the richer features add practical value.
+
+Linear Regression provides an interpretable baseline for a continuous target measured in seconds. It learns coefficients for encoded circuit and compound categories and scaled numerical inputs. A quadratic tyre-age basis permits curvature while the final estimator remains linear in its fitted coefficients. This makes the relationship between inputs and output easier to inspect than a more complex regressor. Its suitability is assessed against training-only circuit and global means; the results show that it does not outperform the circuit-mean baseline on the full repeat-circuit test cohort.
 
 | Workflow | Train (2023) | Validation (early 2024) | Test (late 2024) |
 |---|---|---|---|
@@ -118,7 +124,9 @@ Users select a supported circuit/compound and provide tyre age and temperature w
 
 The primary Podium forecast offers source-backed upcoming packet entry and a separate user-entered RF scenario, alongside the preserved synthetic demo. The packet requires a full stage roster, qualifying pace gap and rank and qualifying-session weather. Post-grid also requires a published final grid and pit-lane disposition. Practice is optional with provenance for any supplied values. Operator-provided observation and publication times must be at or before the cutoff, and inference and saving must precede race start. An independent operator-supplied FIA or Formula 1 result packet can be compared later without editing the original snapshot. A separate provider mode performs retrieval and cross-checking. A genuine prospective race demonstration and independent release approval remain open. Scenarios and retrospective replays cannot be archived as upcoming forecasts.
 
-Acceptance covered the original dashboard and gates, actual model inference in Streamlit AppTest, hash tamper rejection, whole-weekend chronology, the M2 validator and M3 adapter/model tests. The acceptance record lists exact runs and clean-build evidence. [Final two-model acceptance](FINAL_TWO_MODEL_ACCEPTANCE.md)
+Windows verification on the numerical-reproducibility revision completed with 268 tests passed, 22 subtests passed, one test skipped, and no failures or errors. The skipped test requires the separately rebuilt legacy rank-only Random Forest artifact; it does not cover the two richer podium models or the practice-lap model. The model rebuild and saved validation/test prediction-parity checks passed for all three academic models. After the subsequent presentation-only UI changes, seven Streamlit app-flow tests passed; the complete suite was not rerun after that UI revision.
+
+Manual checks confirmed post-qualifying and post-grid inference for the held-out 2024 Dutch Grand Prix. Both selected Norris, Verstappen and Piastri and matched two of the three archived podium finishers; the stages produced different scores. The practice-lap form returned 99.189 seconds for Austin, HARD tyres, age one lap and 37.90 degrees Celsius, then 99.332 seconds for age two laps and 38.15 degrees Celsius. The fictional archive displayed its timestamps and a two-of-three comparison. These checks demonstrate local interaction and historical inference, not a genuine forecast captured before a live race.
 
 ## Public ingestion and evidence reconciliation
 
@@ -136,7 +144,7 @@ The machine-readable release gate report verifies source and artifact hashes, ac
 
 The new cache contains 2023–2024 data from public historical endpoints. It represents a fixed snapshot with observed times and digest-verified retrieval, plus official archived grid tables. Contract v2 requires reviewed source publication times, roster and identity anchors and approvals. These conditions remain outstanding. Drivers, circuit surfaces, car development and weather can change across seasons. The lap results are conditional on a clean, fast and dry completed lap. Fuel load, driver effects and track evolution are unmodelled.
 
-The source snapshot, code, saved model paths, recorded test predictions and build commands support offline inference after dependency installation. The source-only staging tree includes the editable report, slides, a demo script, exact Windows setup, tests and a verified file manifest. Model binaries and raw new provider captures are excluded. Confirm the required upload format with the course team.
+The project is demonstrated through a locally running Streamlit application, consistent with the instructor's clarification that Streamlit Community Cloud hosting is not required. The final group submission consists of one ZIP uploaded to Google Classroom containing runnable source code, this report, presentation slides, evaluation evidence and setup instructions. The source snapshot and documented commands support rebuilding the academic models after dependency installation. Generated model binaries, raw new provider captures, virtual environments, secrets and unrelated working folders are excluded from the source-only package.
 
 ## Conclusion
 

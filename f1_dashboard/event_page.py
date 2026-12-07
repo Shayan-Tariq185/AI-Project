@@ -8,7 +8,7 @@ from f1_dashboard.event_sources import PublicSources
 
 
 def render(st):
-    st.info("Public-provider pipeline · experimental saved RF · production approval pending")
+    st.info("Public-provider pipeline · saved academic Random Forest · verified pre-race evidence required")
     event = st.selectbox("Published race weekend", list(EVENTS),
                          format_func=lambda key: EVENTS[key]["fia"])
     stage = st.selectbox("Public forecast stage", ("post_qualifying", "post_grid"))
